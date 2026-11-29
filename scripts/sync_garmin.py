@@ -117,6 +117,7 @@ def main():
     activities = fetch_recent_activities(token)
 
     added = 0
+    skipped_types = {}
     for act in activities:
         garmin_id = str(act.get("activityId") or act.get("id"))
         if garmin_id in existing_ids:
@@ -126,7 +127,9 @@ def main():
         sport = GARMIN_TYPE_MAP.get(raw_type)
         if not sport:
             # Unrecognized Garmin activity type -- not one of the tracked
-            # sports, so it's skipped rather than guessed at.
+            # sports, so it's skipped rather than guessed at. Logged below
+            # so the real type names can be added to GARMIN_TYPE_MAP.
+            skipped_types[raw_type] = skipped_types.get(raw_type, 0) + 1
             continue
 
         start = act.get("startTimeLocal") or act.get("startTimeGMT") or ""
@@ -144,6 +147,10 @@ def main():
     data["lastSync"] = datetime.now(timezone.utc).isoformat()
     save_data(data)
     print(f"Sync complete. Added {added} new activity(ies).")
+    if skipped_types:
+        print("Skipped activity types not in GARMIN_TYPE_MAP (add these to fix):")
+        for t, count in sorted(skipped_types.items(), key=lambda x: -x[1]):
+            print(f"  '{t}': seen {count} time(s)")
 
 
 if __name__ == "__main__":
