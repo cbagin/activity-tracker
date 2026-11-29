@@ -1,4 +1,243 @@
 {
-  "lastSync": null,
-  "entries": []
+  "lastSync": "2026-11-29T23:53:34.719174+00:00",
+  "entries": [
+    {
+      "id": "garmin-25239067298",
+      "date": "2026-11-29",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25239067298"
+    },
+    {
+      "id": "garmin-25238657710",
+      "date": "2026-11-29",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "25238657710"
+    },
+    {
+      "id": "garmin-25229704620",
+      "date": "2026-11-25",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25229704620"
+    },
+    {
+      "id": "garmin-25176832481",
+      "date": "2026-11-23",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "25176832481"
+    },
+    {
+      "id": "garmin-25155180235",
+      "date": "2026-11-21",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25155180235"
+    },
+    {
+      "id": "garmin-25154890075",
+      "date": "2026-11-21",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25154890075"
+    },
+    {
+      "id": "garmin-25113805581",
+      "date": "2026-11-17",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "25113805581"
+    },
+    {
+      "id": "garmin-25112252541",
+      "date": "2026-11-15",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25112252541"
+    },
+    {
+      "id": "garmin-25083885647",
+      "date": "2026-11-13",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25083885647"
+    },
+    {
+      "id": "garmin-25083885146",
+      "date": "2026-11-13",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25083885146"
+    },
+    {
+      "id": "garmin-25083884588",
+      "date": "2026-11-12",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25083884588"
+    },
+    {
+      "id": "garmin-25036139277",
+      "date": "2026-11-10",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25036139277"
+    },
+    {
+      "id": "garmin-25035747647",
+      "date": "2026-11-10",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "25035747647"
+    },
+    {
+      "id": "garmin-24988449754",
+      "date": "2026-11-06",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24988449754"
+    },
+    {
+      "id": "garmin-24981908091",
+      "date": "2026-11-05",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24981908091"
+    },
+    {
+      "id": "garmin-24981877900",
+      "date": "2026-11-05",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24981877900"
+    },
+    {
+      "id": "garmin-24957852199",
+      "date": "2026-11-03",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24957852199"
+    },
+    {
+      "id": "garmin-24957202232",
+      "date": "2026-11-03",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24957202232"
+    },
+    {
+      "id": "garmin-24933234223",
+      "date": "2026-11-01",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "24933234223"
+    },
+    {
+      "id": "garmin-24920356152",
+      "date": "2026-10-31",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24920356152"
+    },
+    {
+      "id": "garmin-24895465487",
+      "date": "2026-10-29",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24895465487"
+    },
+    {
+      "id": "garmin-24887164666",
+      "date": "2026-10-28",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24887164666"
+    },
+    {
+      "id": "garmin-24864250283",
+      "date": "2026-10-26",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24864250283"
+    },
+    {
+      "id": "garmin-24861126685",
+      "date": "2026-10-26",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24861126685"
+    },
+    {
+      "id": "garmin-24860731722",
+      "date": "2026-10-26",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24860731722"
+    },
+    {
+      "id": "garmin-24839037553",
+      "date": "2026-10-24",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24839037553"
+    },
+    {
+      "id": "garmin-24829331464",
+      "date": "2026-10-23",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24829331464"
+    },
+    {
+      "id": "garmin-24829331081",
+      "date": "2026-10-23",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24829331081"
+    },
+    {
+      "id": "garmin-24809363055",
+      "date": "2026-10-21",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24809363055"
+    },
+    {
+      "id": "garmin-24792962789",
+      "date": "2026-10-20",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "24792962789"
+    },
+    {
+      "id": "garmin-24786855600",
+      "date": "2026-10-19",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24786855600"
+    },
+    {
+      "id": "garmin-24786855177",
+      "date": "2026-10-19",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24786855177"
+    },
+    {
+      "id": "garmin-24786854728",
+      "date": "2026-10-18",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24786854728"
+    },
+    {
+      "id": "garmin-24786854094",
+      "date": "2026-10-18",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24786854094"
+    }
+  ]
 }
