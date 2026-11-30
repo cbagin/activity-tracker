@@ -25,10 +25,13 @@ DATA_FILE = os.path.join(os.path.dirname(__file__), "..", "data", "entries.json"
 TOKEN_ENDPOINT = "https://personal.connectapi.garmin.com/personalapitoken-service/personal-api/personal-api-key/token"
 ACTIVITIES_ENDPOINT = "https://personal.connectapi.garmin.com/activitylist-service/activities/search/activities"
 
-# Maps Garmin's activityType keys to this tracker's sport ids.
-# Garmin's exact key strings may differ slightly (check a real response and
-# adjust) -- these are the commonly documented ones.
-GARMIN_TYPE_MAP = {
+# Aliases: Garmin sometimes has multiple internal names for one real sport
+# (or an oddly-versioned one, like tennis_v2). List those here to merge them
+# onto the sport id you actually use. Anything Garmin sends that ISN'T
+# listed here is NOT dropped -- it becomes its own new sport automatically,
+# using a cleaned-up version of Garmin's name (see prettify() on the site
+# side). Add to this list over time as you spot more aliases worth merging.
+SPORT_ALIASES = {
     "running": "run",
     "trail_running": "run",
     "treadmill_running": "run",
@@ -39,16 +42,10 @@ GARMIN_TYPE_MAP = {
     "swimming": "swim",
     "lap_swimming": "swim",
     "open_water_swimming": "swim",
-    "basketball": "basketball",
-    "volleyball": "volleyball",
     "beach_volleyball": "volleyball",
-    "pickleball": "pickleball",
-    "padel": "padel",
-    "tennis": "tennis",
-    "golf": "golf",
+    "tennis_v2": "tennis",
     "strength_training": "weightlifting",
     "indoor_cardio": "weightlifting",
-    "soccer": "soccer",
     "hiking": "hike",
     "resort_skiing_snowboarding_ws": "ski",
     "backcountry_skiing": "ski",
@@ -68,18 +65,27 @@ def get_access_token(personal_key: str) -> str:
     return resp.text.strip()
 
 
-def fetch_recent_activities(access_token: str, limit: int = 50):
-    """Fetch the most recent activities. There's no confirmed date-filter
-    param on this endpoint, so we just pull the latest page each run and
-    let the garmin_id dedupe in main() skip ones we've already synced."""
-    resp = requests.get(
-        ACTIVITIES_ENDPOINT,
-        headers={"Authorization": f"Bearer {access_token}"},
-        params={"start": 0, "limit": limit},
-        timeout=30,
-    )
-    resp.raise_for_status()
-    return resp.json()  # expected: a list of activity summary objects
+def fetch_recent_activities(access_token: str, page_size: int = 50, max_pages: int = 20):
+    """Pages through activities (Garmin returns 50 per page) until it runs
+    out of activities or hits max_pages. 20 pages = up to 1000 activities,
+    plenty to backfill full history once; cheap enough to run every sync
+    since dedupe in main() skips anything already saved."""
+    all_activities = []
+    for page in range(max_pages):
+        resp = requests.get(
+            ACTIVITIES_ENDPOINT,
+            headers={"Authorization": f"Bearer {access_token}"},
+            params={"start": page * page_size, "limit": page_size},
+            timeout=30,
+        )
+        resp.raise_for_status()
+        batch = resp.json()
+        if not batch:
+            break
+        all_activities.extend(batch)
+        if len(batch) < page_size:
+            break  # last page was partial, nothing more to fetch
+    return all_activities
 
 
 def extract_type_key(activity: dict) -> str:
@@ -117,20 +123,18 @@ def main():
     activities = fetch_recent_activities(token)
 
     added = 0
-    skipped_types = {}
+    new_types_seen = {}
     for act in activities:
         garmin_id = str(act.get("activityId") or act.get("id"))
         if garmin_id in existing_ids:
             continue  # already synced, skip
 
         raw_type = extract_type_key(act)
-        sport = GARMIN_TYPE_MAP.get(raw_type)
-        if not sport:
-            # Unrecognized Garmin activity type -- not one of the tracked
-            # sports, so it's skipped rather than guessed at. Logged below
-            # so the real type names can be added to GARMIN_TYPE_MAP.
-            skipped_types[raw_type] = skipped_types.get(raw_type, 0) + 1
-            continue
+        if not raw_type:
+            continue  # no activity type at all -- nothing to log as
+        sport = SPORT_ALIASES.get(raw_type, raw_type)
+        if raw_type not in SPORT_ALIASES:
+            new_types_seen[raw_type] = new_types_seen.get(raw_type, 0) + 1
 
         start = act.get("startTimeLocal") or act.get("startTimeGMT") or ""
         date = start[:10] if start else datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -147,9 +151,9 @@ def main():
     data["lastSync"] = datetime.now(timezone.utc).isoformat()
     save_data(data)
     print(f"Sync complete. Added {added} new activity(ies).")
-    if skipped_types:
-        print("Skipped activity types not in GARMIN_TYPE_MAP (add these to fix):")
-        for t, count in sorted(skipped_types.items(), key=lambda x: -x[1]):
+    if new_types_seen:
+        print("New Garmin activity types added as their own sport (add to SPORT_ALIASES to rename/merge instead):")
+        for t, count in sorted(new_types_seen.items(), key=lambda x: -x[1]):
             print(f"  '{t}': seen {count} time(s)")
 
 
