@@ -129,7 +129,10 @@
     padding:10px;
   }
   .backdate-row.open{display:flex;}
-  .backdate-row select, .backdate-row input[type=date]{
+  .backdate-row input[type=number]{
+    width:64px;
+  }
+  .backdate-row select, .backdate-row input[type=date], .backdate-row input[type=number]{
     font-family:inherit;
     font-size:13px;
     padding:6px 8px;
@@ -228,6 +231,31 @@
   .freq-fill{height:100%; border-radius:1px; background:var(--tint);}
   .freq-count{text-align:right; font-size:13px; color:var(--ink-soft);}
 
+  /* ---- Averages ---- */
+  .avg-table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+  }
+  .avg-table th{
+    text-align:left;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:0.06em;
+    color:var(--ink-soft);
+    font-weight:700;
+    padding:0 0 8px;
+    border-bottom:1px solid var(--hairline);
+  }
+  .avg-table th.num, .avg-table td.num{text-align:right;}
+  .avg-table td{
+    padding:7px 0;
+    border-bottom:1px solid var(--hairline);
+  }
+  .avg-table tr:last-child td{border-bottom:none;}
+  .avg-sport{display:flex; align-items:center; gap:8px; font-weight:600;}
+  .avg-muted{color:var(--ink-soft);}
+
   /* ---- Recent log ---- */
   .log-list{
     display:flex;
@@ -311,12 +339,20 @@
   </section>
 
   <section>
+    <div class="section-head"><h2>Averages</h2></div>
+    <div id="avgTable"></div>
+  </section>
+
+  <section>
     <div class="section-head"><h2>Recent activity</h2></div>
     <div class="log-list" id="logList"></div>
     <button class="backdate-toggle" id="backdateToggle">+ add manual entry</button>
     <div class="backdate-row" id="backdateRow">
       <select id="backdateSport"></select>
       <input type="date" id="backdateDate">
+      <input type="number" id="backdateDuration" placeholder="min" min="0" step="1">
+      <input type="number" id="backdateDistance" placeholder="miles" min="0" step="0.1">
+      <input type="number" id="backdateCalories" placeholder="cal" min="0" step="1">
       <button class="add" id="backdateAdd">Add</button>
     </div>
   </section>
@@ -435,8 +471,11 @@ function saveManualEntries(){
   }
 }
 
-function logOnDate(sportId, dateStr){
-  manualEntries.push({id:'manual-'+uid(), sport:sportId, date:dateStr, source:'manual'});
+function logOnDate(sportId, dateStr, durationMin=null, distanceMi=null, calories=null){
+  manualEntries.push({
+    id:'manual-'+uid(), sport:sportId, date:dateStr, source:'manual',
+    durationMin, distanceMi, calories,
+  });
   saveManualEntries();
   mergeEntries();
   render();
@@ -532,6 +571,50 @@ function buildFrequency(){
   });
 }
 
+function buildAverages(){
+  const el = document.getElementById('avgTable');
+  const sportDefs = allSportIds().map(getSportDef);
+  const rows = sportDefs.map(s=>{
+    const matches = entries.filter(e=>e.sport===s.id);
+    const durations = matches.map(e=>e.durationMin).filter(v=>typeof v==='number');
+    const distances = matches.map(e=>e.distanceMi).filter(v=>typeof v==='number');
+    const calorieVals = matches.map(e=>e.calories).filter(v=>typeof v==='number');
+    const avg = arr => arr.length ? arr.reduce((a,b)=>a+b,0)/arr.length : null;
+    return {
+      s,
+      count: matches.length,
+      avgDuration: avg(durations),
+      avgDistance: avg(distances),
+      avgCalories: avg(calorieVals),
+    };
+  }).filter(r => r.count>0 && (r.avgDuration!==null || r.avgDistance!==null || r.avgCalories!==null))
+    .sort((a,b)=>b.count-a.count);
+
+  if(rows.length===0){
+    el.innerHTML = '<div class="empty-note">No duration, distance, or calorie data yet — this fills in as Garmin activities sync (or you fill it in on a manual entry).</div>';
+    return;
+  }
+
+  const fmt = (v, unit, decimals=0) => v===null ? '<span class="avg-muted">—</span>' : v.toFixed(decimals)+' '+unit;
+
+  el.innerHTML = `<table class="avg-table">
+    <thead><tr>
+      <th>Sport</th>
+      <th class="num">Avg duration</th>
+      <th class="num">Avg distance</th>
+      <th class="num">Avg calories</th>
+    </tr></thead>
+    <tbody>
+      ${rows.map(r => `<tr>
+        <td><div class="avg-sport"><span class="dot" style="background:${r.s.color}"></span>${r.s.label}</div></td>
+        <td class="num">${fmt(r.avgDuration, 'min')}</td>
+        <td class="num">${fmt(r.avgDistance, 'mi', 1)}</td>
+        <td class="num">${fmt(r.avgCalories, 'cal')}</td>
+      </tr>`).join('')}
+    </tbody>
+  </table>`;
+}
+
 function buildLogList(){
   const el = document.getElementById('logList');
   if(entries.length===0){
@@ -583,6 +666,7 @@ function render(){
   buildBackdateSelect();
   buildComeback();
   buildFrequency();
+  buildAverages();
   buildLogList();
   buildWeekTally();
   buildFooter();
@@ -596,7 +680,18 @@ document.getElementById('backdateAdd').addEventListener('click', ()=>{
   const sportId = document.getElementById('backdateSport').value;
   const dateVal = document.getElementById('backdateDate').value;
   if(!dateVal) return;
-  logOnDate(sportId, dateVal);
+  const durationVal = document.getElementById('backdateDuration').value;
+  const distanceVal = document.getElementById('backdateDistance').value;
+  const caloriesVal = document.getElementById('backdateCalories').value;
+  logOnDate(
+    sportId, dateVal,
+    durationVal ? parseFloat(durationVal) : null,
+    distanceVal ? parseFloat(distanceVal) : null,
+    caloriesVal ? parseFloat(caloriesVal) : null
+  );
+  document.getElementById('backdateDuration').value = '';
+  document.getElementById('backdateDistance').value = '';
+  document.getElementById('backdateCalories').value = '';
 });
 document.getElementById('exportBtn').addEventListener('click', ()=>{
   if(entries.length===0){
@@ -604,8 +699,8 @@ document.getElementById('exportBtn').addEventListener('click', ()=>{
     return;
   }
   const sorted = entries.slice().sort((a,b)=> a.date.localeCompare(b.date));
-  const header = 'date,sport,source\n';
-  const rows = sorted.map(e => `${e.date},${getSportDef(e.sport).label},${e.source || 'manual'}`).join('\n');
+  const header = 'date,sport,source,duration_min,distance_mi,calories\n';
+  const rows = sorted.map(e => `${e.date},${getSportDef(e.sport).label},${e.source || 'manual'},${e.durationMin ?? ''},${e.distanceMi ?? ''},${e.calories ?? ''}`).join('\n');
   const csv = header + rows;
   const blob = new Blob([csv], {type:'text/csv;charset=utf-8;'});
   const url = URL.createObjectURL(blob);
@@ -633,5 +728,3 @@ document.getElementById('periodToggle').addEventListener('click', (ev)=>{
 </script>
 </body>
 </html>
-
-
