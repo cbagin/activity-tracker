@@ -107,45 +107,6 @@
     padding:14px 0;
   }
 
-  /* ---- Sport grid (log today) ---- */
-  .sport-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fill, minmax(150px, 1fr));
-    gap:8px;
-  }
-  .tile{
-    background:var(--panel);
-    border:1px solid var(--hairline);
-    border-left:5px solid var(--tint, var(--ink));
-    border-radius:var(--radius);
-    padding:11px 12px;
-    text-align:left;
-    cursor:pointer;
-    font-family:inherit;
-    display:flex;
-    flex-direction:column;
-    gap:2px;
-    position:relative;
-    transition:transform 0.08s ease, box-shadow 0.08s ease;
-  }
-  .tile:hover{box-shadow:0 2px 0 var(--hairline);}
-  .tile:active{transform:translateY(1px);}
-  .tile .name{font-weight:700; font-size:15px;}
-  .tile .meta{font-size:12px; color:var(--ink-soft);}
-  .tile.just-logged::after{
-    content:"logged";
-    position:absolute;
-    top:8px; right:10px;
-    font-size:11px;
-    color:var(--tint, var(--ink));
-    font-weight:700;
-    opacity:0;
-    animation:flash 1.1s ease forwards;
-  }
-  @keyframes flash{
-    0%{opacity:1;} 70%{opacity:1;} 100%{opacity:0;}
-  }
-
   .backdate-toggle{
     margin-top:12px;
     font-size:13px;
@@ -325,8 +286,8 @@
 
   <header>
     <div>
-      <h1 class="display">FIELD LOG</h1>
-      <p>Every run, rally, and rep — logged in one tap.</p>
+      <h1 class="display">Activity Tracker</h1>
+      <p>Every run, rally, and rep — synced from Garmin automatically.</p>
       <p class="sync-status" id="syncStatus"></p>
     </div>
     <div class="week-tally">
@@ -335,22 +296,6 @@
       <button class="export-btn" id="exportBtn">Export CSV</button>
     </div>
   </header>
-
-  <section>
-    <div class="section-head"><h2>Log today</h2></div>
-    <div class="sport-grid" id="sportGrid"></div>
-    <button class="backdate-toggle" id="backdateToggle">+ log a session for another day</button>
-    <div class="backdate-row" id="backdateRow">
-      <select id="backdateSport"></select>
-      <input type="date" id="backdateDate">
-      <button class="add" id="backdateAdd">Add</button>
-    </div>
-  </section>
-
-  <section>
-    <div class="section-head"><h2>Due for a comeback</h2></div>
-    <div id="comebackList"></div>
-  </section>
 
   <section>
     <div class="section-head">
@@ -368,6 +313,17 @@
   <section>
     <div class="section-head"><h2>Recent activity</h2></div>
     <div class="log-list" id="logList"></div>
+    <button class="backdate-toggle" id="backdateToggle">+ add manual entry</button>
+    <div class="backdate-row" id="backdateRow">
+      <select id="backdateSport"></select>
+      <input type="date" id="backdateDate">
+      <button class="add" id="backdateAdd">Add</button>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-head"><h2>Due for a comeback</h2></div>
+    <div id="comebackList"></div>
   </section>
 
   <footer id="footerNote"></footer>
@@ -398,7 +354,13 @@ const MANUAL_KEY = 'fieldlog_manual_entries';
 // dropped). These two helpers make those presentable without needing a
 // manual color/label added every time -- getSportDef() is the single
 // place everything else should look sports up through.
+// Sport ids where simple title-casing produces the wrong look (acronyms,
+// mainly). Add to this as you spot more.
+const DISPLAY_OVERRIDES = {
+  hiit: 'HIIT',
+};
 function prettifySportId(id){
+  if(DISPLAY_OVERRIDES[id]) return DISPLAY_OVERRIDES[id];
   return id.split('_').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
 }
 function colorForSportId(id){
@@ -473,17 +435,6 @@ function saveManualEntries(){
   }
 }
 
-function logToday(sportId, tileEl){
-  manualEntries.push({id:'manual-'+uid(), sport:sportId, date:todayStr(), source:'manual'});
-  saveManualEntries();
-  mergeEntries();
-  render();
-  if(tileEl){
-    tileEl.classList.remove('just-logged');
-    void tileEl.offsetWidth;
-    tileEl.classList.add('just-logged');
-  }
-}
 function logOnDate(sportId, dateStr){
   manualEntries.push({id:'manual-'+uid(), sport:sportId, date:dateStr, source:'manual'});
   saveManualEntries();
@@ -513,25 +464,12 @@ function allSportIds(){
   return Array.from(ids);
 }
 
-function buildSportGrid(){
-  const grid = document.getElementById('sportGrid');
-  grid.innerHTML = '';
-  const last = lastDoneMap();
-  SPORTS.forEach(s=>{
-    const btn = document.createElement('button');
-    btn.className = 'tile';
-    btn.style.setProperty('--tint', s.color);
-    const lastDate = last[s.id];
-    const metaText = lastDate ? (daysAgo(lastDate)===0 ? 'done today' : daysAgo(lastDate)+'d ago') : 'never logged';
-    btn.innerHTML = `<span class="name">${s.label}</span><span class="meta">${metaText}</span>`;
-    btn.addEventListener('click', ()=>logToday(s.id, btn));
-    grid.appendChild(btn);
-  });
-}
-
 function buildBackdateSelect(){
   const sel = document.getElementById('backdateSport');
-  sel.innerHTML = SPORTS.map(s=>`<option value="${s.id}">${s.label}</option>`).join('');
+  const prevValue = sel.value;
+  const defs = allSportIds().map(getSportDef).sort((a,b)=>a.label.localeCompare(b.label));
+  sel.innerHTML = defs.map(s=>`<option value="${s.id}">${s.label}</option>`).join('');
+  if(prevValue && defs.some(s=>s.id===prevValue)) sel.value = prevValue;
   document.getElementById('backdateDate').value = todayStr();
   document.getElementById('backdateDate').max = todayStr();
 }
@@ -597,7 +535,7 @@ function buildFrequency(){
 function buildLogList(){
   const el = document.getElementById('logList');
   if(entries.length===0){
-    el.innerHTML = '<div class="empty-note">Nothing logged yet — tap a sport above to add your first session.</div>';
+    el.innerHTML = '<div class="empty-note">Nothing logged yet — waiting on the next Garmin sync, or add a manual entry below.</div>';
     return;
   }
   const sorted = entries.slice().sort((a,b)=> b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
@@ -642,7 +580,7 @@ function buildSyncStatus(){
 }
 
 function render(){
-  buildSportGrid();
+  buildBackdateSelect();
   buildComeback();
   buildFrequency();
   buildLogList();
@@ -687,7 +625,6 @@ document.getElementById('periodToggle').addEventListener('click', (ev)=>{
 });
 
 (async function init(){
-  buildBackdateSelect();
   loadManualEntries();
   await loadGarminEntries();
   mergeEntries();
@@ -696,4 +633,5 @@ document.getElementById('periodToggle').addEventListener('click', (ev)=>{
 </script>
 </body>
 </html>
+
 
