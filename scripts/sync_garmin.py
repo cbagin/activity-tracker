@@ -103,6 +103,23 @@ def extract_type_key(activity: dict) -> str:
     return ""
 
 
+def extract_metrics(activity: dict):
+    """Pull duration/distance/calories out of an activity summary, trying
+    several possible key names since the exact shape of the new Personal
+    API's response isn't fully confirmed yet. Returns None for any metric
+    that genuinely isn't present (e.g. distance on a weightlifting
+    session) rather than guessing. Units: minutes, miles, kcal."""
+    duration_sec = activity.get("duration") or activity.get("elapsedDuration") or activity.get("movingDuration")
+    distance_m = activity.get("distance")
+    calories = activity.get("calories")
+
+    duration_min = round(duration_sec / 60, 1) if isinstance(duration_sec, (int, float)) else None
+    distance_mi = round(distance_m / 1609.34, 2) if isinstance(distance_m, (int, float)) and distance_m > 0 else None
+    calories_val = round(calories) if isinstance(calories, (int, float)) else None
+
+    return duration_min, distance_mi, calories_val
+
+
 def load_data():
     with open(DATA_FILE, "r") as f:
         return json.load(f)
@@ -127,6 +144,8 @@ def main():
 
     added = 0
     new_types_seen = {}
+    missing_duration = 0
+    missing_calories = 0
     for act in activities:
         garmin_id = str(act.get("activityId") or act.get("id"))
         if garmin_id in existing_ids:
@@ -142,18 +161,30 @@ def main():
         start = act.get("startTimeLocal") or act.get("startTimeGMT") or ""
         date = start[:10] if start else datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
+        duration_min, distance_mi, calories = extract_metrics(act)
+        if duration_min is None:
+            missing_duration += 1
+        if calories is None:
+            missing_calories += 1
+
         data["entries"].append({
             "id": f"garmin-{garmin_id}",
             "date": date,
             "sport": sport,
             "source": "garmin",
             "garminId": garmin_id,
+            "durationMin": duration_min,
+            "distanceMi": distance_mi,
+            "calories": calories,
         })
         added += 1
 
     data["lastSync"] = datetime.now(timezone.utc).isoformat()
     save_data(data)
     print(f"Sync complete. Added {added} new activity(ies).")
+    if added and (missing_duration == added or missing_calories == added):
+        print("Note: some metrics came back empty for every new activity this run.")
+        print(f"Sample raw field names from one activity: {sorted(activities[0].keys())}")
     if new_types_seen:
         print("New Garmin activity types added as their own sport (add to SPORT_ALIASES to rename/merge instead):")
         for t, count in sorted(new_types_seen.items(), key=lambda x: -x[1]):
@@ -162,5 +193,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
