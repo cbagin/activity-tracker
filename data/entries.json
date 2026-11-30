@@ -1,5 +1,7825 @@
 {
-  "lastSync": "2026-11-30T10:57:12.920553+00:00",
+  "lastSync": "2026-11-30T19:23:20.339898+00:00",
   "entries": [
+    {
+      "id": "garmin-25239067298",
+      "date": "2026-11-29",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25239067298",
+      "durationMin": 49.3,
+      "distanceMi": 0.87,
+      "calories": 627
+    },
+    {
+      "id": "garmin-25238657710",
+      "date": "2026-11-29",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "25238657710",
+      "durationMin": 60.1,
+      "distanceMi": null,
+      "calories": 517
+    },
+    {
+      "id": "garmin-25229704941",
+      "date": "2026-11-25",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "25229704941",
+      "durationMin": 56.3,
+      "distanceMi": 0.26,
+      "calories": 404
+    },
+    {
+      "id": "garmin-25229704620",
+      "date": "2026-11-25",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25229704620",
+      "durationMin": 96.8,
+      "distanceMi": 0.71,
+      "calories": 716
+    },
+    {
+      "id": "garmin-25229704206",
+      "date": "2026-11-25",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "25229704206",
+      "durationMin": 58.6,
+      "distanceMi": null,
+      "calories": 421
+    },
+    {
+      "id": "garmin-25229703877",
+      "date": "2026-11-24",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "25229703877",
+      "durationMin": 63.2,
+      "distanceMi": 0.61,
+      "calories": 575
+    },
+    {
+      "id": "garmin-25176832481",
+      "date": "2026-11-23",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "25176832481",
+      "durationMin": 30.1,
+      "distanceMi": 3.44,
+      "calories": 388
+    },
+    {
+      "id": "garmin-25155180235",
+      "date": "2026-11-21",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25155180235",
+      "durationMin": 33.0,
+      "distanceMi": 0.51,
+      "calories": 468
+    },
+    {
+      "id": "garmin-25154890075",
+      "date": "2026-11-21",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25154890075",
+      "durationMin": 39.0,
+      "distanceMi": 0.37,
+      "calories": 355
+    },
+    {
+      "id": "garmin-25136865164",
+      "date": "2026-11-19",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "25136865164",
+      "durationMin": 53.1,
+      "distanceMi": null,
+      "calories": 433
+    },
+    {
+      "id": "garmin-25126331176",
+      "date": "2026-11-18",
+      "sport": "bouldering",
+      "source": "garmin",
+      "garminId": "25126331176",
+      "durationMin": 62.0,
+      "distanceMi": null,
+      "calories": 428
+    },
+    {
+      "id": "garmin-25113805581",
+      "date": "2026-11-17",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "25113805581",
+      "durationMin": 50.8,
+      "distanceMi": null,
+      "calories": 167
+    },
+    {
+      "id": "garmin-25112252541",
+      "date": "2026-11-15",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25112252541",
+      "durationMin": 150.0,
+      "distanceMi": null,
+      "calories": 2400
+    },
+    {
+      "id": "garmin-25083885647",
+      "date": "2026-11-13",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25083885647",
+      "durationMin": 20.6,
+      "distanceMi": 0.08,
+      "calories": 241
+    },
+    {
+      "id": "garmin-25083885146",
+      "date": "2026-11-13",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25083885146",
+      "durationMin": 36.3,
+      "distanceMi": 0.13,
+      "calories": 345
+    },
+    {
+      "id": "garmin-25083884588",
+      "date": "2026-11-12",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25083884588",
+      "durationMin": 40.5,
+      "distanceMi": 0.15,
+      "calories": 514
+    },
+    {
+      "id": "garmin-25050293390",
+      "date": "2026-11-11",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "25050293390",
+      "durationMin": 46.9,
+      "distanceMi": 1.35,
+      "calories": 445
+    },
+    {
+      "id": "garmin-25036139277",
+      "date": "2026-11-10",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "25036139277",
+      "durationMin": 38.7,
+      "distanceMi": 0.3,
+      "calories": 475
+    },
+    {
+      "id": "garmin-25035747647",
+      "date": "2026-11-10",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "25035747647",
+      "durationMin": 48.0,
+      "distanceMi": null,
+      "calories": 325
+    },
+    {
+      "id": "garmin-25033882162",
+      "date": "2026-11-10",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "25033882162",
+      "durationMin": 48.0,
+      "distanceMi": 0.23,
+      "calories": 366
+    },
+    {
+      "id": "garmin-24988449754",
+      "date": "2026-11-06",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24988449754",
+      "durationMin": 80.2,
+      "distanceMi": 0.91,
+      "calories": 835
+    },
+    {
+      "id": "garmin-24981908091",
+      "date": "2026-11-05",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24981908091",
+      "durationMin": 5.5,
+      "distanceMi": 0.54,
+      "calories": 59
+    },
+    {
+      "id": "garmin-24981877900",
+      "date": "2026-11-05",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24981877900",
+      "durationMin": 13.9,
+      "distanceMi": 2.3,
+      "calories": 211
+    },
+    {
+      "id": "garmin-24981616038",
+      "date": "2026-11-05",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "24981616038",
+      "durationMin": 48.5,
+      "distanceMi": null,
+      "calories": 535
+    },
+    {
+      "id": "garmin-24957852199",
+      "date": "2026-11-03",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24957852199",
+      "durationMin": 65.3,
+      "distanceMi": 0.43,
+      "calories": 781
+    },
+    {
+      "id": "garmin-24957202232",
+      "date": "2026-11-03",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24957202232",
+      "durationMin": 39.2,
+      "distanceMi": null,
+      "calories": 297
+    },
+    {
+      "id": "garmin-24945867831",
+      "date": "2026-11-02",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24945867831",
+      "durationMin": 63.9,
+      "distanceMi": 1.93,
+      "calories": 621
+    },
+    {
+      "id": "garmin-24933234223",
+      "date": "2026-11-01",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "24933234223",
+      "durationMin": 219.1,
+      "distanceMi": 43.48,
+      "calories": 1940
+    },
+    {
+      "id": "garmin-24922088669",
+      "date": "2026-10-31",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24922088669",
+      "durationMin": 100.9,
+      "distanceMi": 2.55,
+      "calories": 840
+    },
+    {
+      "id": "garmin-24920356152",
+      "date": "2026-10-31",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24920356152",
+      "durationMin": 79.1,
+      "distanceMi": 1.63,
+      "calories": 953
+    },
+    {
+      "id": "garmin-24895465487",
+      "date": "2026-10-29",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24895465487",
+      "durationMin": 56.4,
+      "distanceMi": 0.93,
+      "calories": 588
+    },
+    {
+      "id": "garmin-24894494209",
+      "date": "2026-10-29",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24894494209",
+      "durationMin": 44.0,
+      "distanceMi": 0.11,
+      "calories": 267
+    },
+    {
+      "id": "garmin-24894493657",
+      "date": "2026-10-29",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24894493657",
+      "durationMin": 42.9,
+      "distanceMi": 0.23,
+      "calories": 338
+    },
+    {
+      "id": "garmin-24887164666",
+      "date": "2026-10-28",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24887164666",
+      "durationMin": 128.6,
+      "distanceMi": 0.73,
+      "calories": 1146
+    },
+    {
+      "id": "garmin-24882569267",
+      "date": "2026-10-28",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24882569267",
+      "durationMin": 72.5,
+      "distanceMi": 1.96,
+      "calories": 388
+    },
+    {
+      "id": "garmin-24864250283",
+      "date": "2026-10-26",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24864250283",
+      "durationMin": 37.7,
+      "distanceMi": 0.7,
+      "calories": 492
+    },
+    {
+      "id": "garmin-24861126685",
+      "date": "2026-10-26",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24861126685",
+      "durationMin": 27.9,
+      "distanceMi": 0.31,
+      "calories": 372
+    },
+    {
+      "id": "garmin-24860731722",
+      "date": "2026-10-26",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24860731722",
+      "durationMin": 54.6,
+      "distanceMi": null,
+      "calories": 407
+    },
+    {
+      "id": "garmin-24850865720",
+      "date": "2026-10-25",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24850865720",
+      "durationMin": 69.0,
+      "distanceMi": 2.27,
+      "calories": 607
+    },
+    {
+      "id": "garmin-24839037553",
+      "date": "2026-10-24",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24839037553",
+      "durationMin": 91.8,
+      "distanceMi": 1.35,
+      "calories": 997
+    },
+    {
+      "id": "garmin-24829331464",
+      "date": "2026-10-23",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24829331464",
+      "durationMin": 54.0,
+      "distanceMi": null,
+      "calories": 344
+    },
+    {
+      "id": "garmin-24829331081",
+      "date": "2026-10-23",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24829331081",
+      "durationMin": 41.4,
+      "distanceMi": 0.23,
+      "calories": 409
+    },
+    {
+      "id": "garmin-24829330751",
+      "date": "2026-10-22",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24829330751",
+      "durationMin": 83.7,
+      "distanceMi": 2.17,
+      "calories": 766
+    },
+    {
+      "id": "garmin-24809363055",
+      "date": "2026-10-21",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24809363055",
+      "durationMin": 76.6,
+      "distanceMi": 1.2,
+      "calories": 901
+    },
+    {
+      "id": "garmin-24807948981",
+      "date": "2026-10-21",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24807948981",
+      "durationMin": 59.7,
+      "distanceMi": 1.75,
+      "calories": 575
+    },
+    {
+      "id": "garmin-24792962789",
+      "date": "2026-10-20",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "24792962789",
+      "durationMin": 62.8,
+      "distanceMi": 14.69,
+      "calories": 550
+    },
+    {
+      "id": "garmin-24786855600",
+      "date": "2026-10-19",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24786855600",
+      "durationMin": 44.5,
+      "distanceMi": 0.38,
+      "calories": 599
+    },
+    {
+      "id": "garmin-24786855177",
+      "date": "2026-10-19",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24786855177",
+      "durationMin": 62.7,
+      "distanceMi": null,
+      "calories": 448
+    },
+    {
+      "id": "garmin-24786854728",
+      "date": "2026-10-18",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24786854728",
+      "durationMin": 22.2,
+      "distanceMi": 3.09,
+      "calories": 340
+    },
+    {
+      "id": "garmin-24786854094",
+      "date": "2026-10-18",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24786854094",
+      "durationMin": 6.9,
+      "distanceMi": 0.7,
+      "calories": 80
+    },
+    {
+      "id": "garmin-24786853670",
+      "date": "2026-10-17",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "24786853670",
+      "durationMin": 133.0,
+      "distanceMi": 5.24,
+      "calories": 561
+    },
+    {
+      "id": "garmin-24786905395",
+      "date": "2026-10-16",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24786905395",
+      "durationMin": 54.9,
+      "distanceMi": 1.54,
+      "calories": 470
+    },
+    {
+      "id": "garmin-24786851795",
+      "date": "2026-10-15",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24786851795",
+      "durationMin": 62.8,
+      "distanceMi": 0.21,
+      "calories": 508
+    },
+    {
+      "id": "garmin-24786851341",
+      "date": "2026-10-15",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24786851341",
+      "durationMin": 31.0,
+      "distanceMi": 3.74,
+      "calories": 433
+    },
+    {
+      "id": "garmin-24786850673",
+      "date": "2026-10-14",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24786850673",
+      "durationMin": 81.8,
+      "distanceMi": 0.88,
+      "calories": 830
+    },
+    {
+      "id": "garmin-24786850205",
+      "date": "2026-10-14",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24786850205",
+      "durationMin": 43.7,
+      "distanceMi": null,
+      "calories": 382
+    },
+    {
+      "id": "garmin-24690092891",
+      "date": "2026-10-11",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24690092891",
+      "durationMin": 72.1,
+      "distanceMi": 2.04,
+      "calories": 735
+    },
+    {
+      "id": "garmin-24688906258",
+      "date": "2026-10-11",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "24688906258",
+      "durationMin": 164.5,
+      "distanceMi": 42.0,
+      "calories": 1528
+    },
+    {
+      "id": "garmin-24680813811",
+      "date": "2026-10-10",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24680813811",
+      "durationMin": 104.6,
+      "distanceMi": 1.29,
+      "calories": 1137
+    },
+    {
+      "id": "garmin-24680833970",
+      "date": "2026-10-09",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24680833970",
+      "durationMin": 62.2,
+      "distanceMi": null,
+      "calories": 332
+    },
+    {
+      "id": "garmin-24680813368",
+      "date": "2026-10-08",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24680813368",
+      "durationMin": 32.1,
+      "distanceMi": 3.65,
+      "calories": 413
+    },
+    {
+      "id": "garmin-24680812997",
+      "date": "2026-10-08",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24680812997",
+      "durationMin": 31.1,
+      "distanceMi": 0.77,
+      "calories": 243
+    },
+    {
+      "id": "garmin-24680812745",
+      "date": "2026-10-07",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24680812745",
+      "durationMin": 55.4,
+      "distanceMi": 1.05,
+      "calories": 418
+    },
+    {
+      "id": "garmin-24680812421",
+      "date": "2026-10-06",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24680812421",
+      "durationMin": 64.0,
+      "distanceMi": 0.36,
+      "calories": 676
+    },
+    {
+      "id": "garmin-24680812169",
+      "date": "2026-10-06",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24680812169",
+      "durationMin": 32.8,
+      "distanceMi": 4.38,
+      "calories": 440
+    },
+    {
+      "id": "garmin-24608559901",
+      "date": "2026-10-04",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24608559901",
+      "durationMin": 76.1,
+      "distanceMi": 1.67,
+      "calories": 621
+    },
+    {
+      "id": "garmin-24605610983",
+      "date": "2026-10-04",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24605610983",
+      "durationMin": 73.0,
+      "distanceMi": 1.38,
+      "calories": 483
+    },
+    {
+      "id": "garmin-24594751454",
+      "date": "2026-10-03",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24594751454",
+      "durationMin": 41.5,
+      "distanceMi": null,
+      "calories": 284
+    },
+    {
+      "id": "garmin-24593264480",
+      "date": "2026-10-03",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24593264480",
+      "durationMin": 94.7,
+      "distanceMi": 1.55,
+      "calories": 1065
+    },
+    {
+      "id": "garmin-24582346381",
+      "date": "2026-10-02",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24582346381",
+      "durationMin": 65.4,
+      "distanceMi": 2.02,
+      "calories": 605
+    },
+    {
+      "id": "garmin-24568428506",
+      "date": "2026-10-01",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24568428506",
+      "durationMin": 54.3,
+      "distanceMi": 0.21,
+      "calories": 487
+    },
+    {
+      "id": "garmin-24561638045",
+      "date": "2026-09-30",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24561638045",
+      "durationMin": 107.6,
+      "distanceMi": 1.73,
+      "calories": 1218
+    },
+    {
+      "id": "garmin-24556135030",
+      "date": "2026-09-30",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24556135030",
+      "durationMin": 45.9,
+      "distanceMi": 0.26,
+      "calories": 576
+    },
+    {
+      "id": "garmin-24548677027",
+      "date": "2026-09-29",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24548677027",
+      "durationMin": 69.4,
+      "distanceMi": 0.69,
+      "calories": 823
+    },
+    {
+      "id": "garmin-24543217456",
+      "date": "2026-09-29",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24543217456",
+      "durationMin": 34.0,
+      "distanceMi": 4.43,
+      "calories": 468
+    },
+    {
+      "id": "garmin-24530716177",
+      "date": "2026-09-28",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24530716177",
+      "durationMin": 62.2,
+      "distanceMi": 1.82,
+      "calories": 581
+    },
+    {
+      "id": "garmin-24523340770",
+      "date": "2026-09-27",
+      "sport": "volleyball",
+      "source": "garmin",
+      "garminId": "24523340770",
+      "durationMin": 50.3,
+      "distanceMi": 0.97,
+      "calories": 474
+    },
+    {
+      "id": "garmin-24522984483",
+      "date": "2026-09-27",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24522984483",
+      "durationMin": 49.8,
+      "distanceMi": null,
+      "calories": 308
+    },
+    {
+      "id": "garmin-24520109299",
+      "date": "2026-09-27",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24520109299",
+      "durationMin": 36.0,
+      "distanceMi": 4.03,
+      "calories": 442
+    },
+    {
+      "id": "garmin-24508462032",
+      "date": "2026-09-26",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24508462032",
+      "durationMin": 117.2,
+      "distanceMi": 1.75,
+      "calories": 1136
+    },
+    {
+      "id": "garmin-24499122127",
+      "date": "2026-09-25",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24499122127",
+      "durationMin": 58.5,
+      "distanceMi": 1.34,
+      "calories": 559
+    },
+    {
+      "id": "garmin-24497470833",
+      "date": "2026-09-25",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24497470833",
+      "durationMin": 30.0,
+      "distanceMi": 3.62,
+      "calories": 415
+    },
+    {
+      "id": "garmin-24495426428",
+      "date": "2026-09-25",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24495426428",
+      "durationMin": 61.6,
+      "distanceMi": null,
+      "calories": 429
+    },
+    {
+      "id": "garmin-24485727893",
+      "date": "2026-09-24",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24485727893",
+      "durationMin": 75.7,
+      "distanceMi": 2.3,
+      "calories": 919
+    },
+    {
+      "id": "garmin-24476642131",
+      "date": "2026-09-23",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24476642131",
+      "durationMin": 76.2,
+      "distanceMi": 1.03,
+      "calories": 936
+    },
+    {
+      "id": "garmin-24473026284",
+      "date": "2026-09-23",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24473026284",
+      "durationMin": 53.7,
+      "distanceMi": 1.25,
+      "calories": 647
+    },
+    {
+      "id": "garmin-24471231241",
+      "date": "2026-09-23",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "24471231241",
+      "durationMin": 140.9,
+      "distanceMi": 28.09,
+      "calories": 1200
+    },
+    {
+      "id": "garmin-24463574016",
+      "date": "2026-09-22",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24463574016",
+      "durationMin": 54.9,
+      "distanceMi": 0.61,
+      "calories": 641
+    },
+    {
+      "id": "garmin-24449720622",
+      "date": "2026-09-21",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24449720622",
+      "durationMin": 82.5,
+      "distanceMi": 2.23,
+      "calories": 728
+    },
+    {
+      "id": "garmin-24448014055",
+      "date": "2026-09-21",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24448014055",
+      "durationMin": 17.9,
+      "distanceMi": 2.3,
+      "calories": 247
+    },
+    {
+      "id": "garmin-24447389233",
+      "date": "2026-09-21",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24447389233",
+      "durationMin": 52.6,
+      "distanceMi": null,
+      "calories": 398
+    },
+    {
+      "id": "garmin-24435996549",
+      "date": "2026-09-20",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24435996549",
+      "durationMin": 62.7,
+      "distanceMi": 1.53,
+      "calories": 450
+    },
+    {
+      "id": "garmin-24435995526",
+      "date": "2026-09-19",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24435995526",
+      "durationMin": 55.4,
+      "distanceMi": null,
+      "calories": 436
+    },
+    {
+      "id": "garmin-24436060638",
+      "date": "2026-09-17",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24436060638",
+      "durationMin": 85.2,
+      "distanceMi": 2.32,
+      "calories": 1072
+    },
+    {
+      "id": "garmin-24435994889",
+      "date": "2026-09-16",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24435994889",
+      "durationMin": 68.3,
+      "distanceMi": null,
+      "calories": 490
+    },
+    {
+      "id": "garmin-24435994249",
+      "date": "2026-09-15",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24435994249",
+      "durationMin": 55.7,
+      "distanceMi": 1.39,
+      "calories": 500
+    },
+    {
+      "id": "garmin-24435993236",
+      "date": "2026-09-14",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24435993236",
+      "durationMin": 26.1,
+      "distanceMi": 3.08,
+      "calories": 349
+    },
+    {
+      "id": "garmin-24435992062",
+      "date": "2026-09-13",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24435992062",
+      "durationMin": 105.0,
+      "distanceMi": null,
+      "calories": 738
+    },
+    {
+      "id": "garmin-24435991297",
+      "date": "2026-09-12",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24435991297",
+      "durationMin": 85.3,
+      "distanceMi": 0.68,
+      "calories": 903
+    },
+    {
+      "id": "garmin-24435990520",
+      "date": "2026-09-10",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24435990520",
+      "durationMin": 61.0,
+      "distanceMi": 6.94,
+      "calories": 812
+    },
+    {
+      "id": "garmin-24299912246",
+      "date": "2026-09-09",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24299912246",
+      "durationMin": 104.9,
+      "distanceMi": 1.58,
+      "calories": 766
+    },
+    {
+      "id": "garmin-24285189250",
+      "date": "2026-09-08",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24285189250",
+      "durationMin": 45.1,
+      "distanceMi": 5.01,
+      "calories": 596
+    },
+    {
+      "id": "garmin-24265051168",
+      "date": "2026-09-06",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "24265051168",
+      "durationMin": 177.1,
+      "distanceMi": 3.84,
+      "calories": 878
+    },
+    {
+      "id": "garmin-24261245365",
+      "date": "2026-09-06",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24261245365",
+      "durationMin": 34.7,
+      "distanceMi": 4.08,
+      "calories": 486
+    },
+    {
+      "id": "garmin-24253905090",
+      "date": "2026-09-05",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24253905090",
+      "durationMin": 66.2,
+      "distanceMi": 1.95,
+      "calories": 591
+    },
+    {
+      "id": "garmin-24238071396",
+      "date": "2026-09-04",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24238071396",
+      "durationMin": 43.3,
+      "distanceMi": 1.67,
+      "calories": 497
+    },
+    {
+      "id": "garmin-24237117135",
+      "date": "2026-09-04",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24237117135",
+      "durationMin": 71.3,
+      "distanceMi": 8.01,
+      "calories": 885
+    },
+    {
+      "id": "garmin-24228097713",
+      "date": "2026-09-03",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24228097713",
+      "durationMin": 15.9,
+      "distanceMi": 0.25,
+      "calories": 189
+    },
+    {
+      "id": "garmin-24227985014",
+      "date": "2026-09-03",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24227985014",
+      "durationMin": 50.3,
+      "distanceMi": null,
+      "calories": 359
+    },
+    {
+      "id": "garmin-24216664044",
+      "date": "2026-09-02",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24216664044",
+      "durationMin": 44.1,
+      "distanceMi": 4.88,
+      "calories": 549
+    },
+    {
+      "id": "garmin-24203034368",
+      "date": "2026-09-01",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24203034368",
+      "durationMin": 61.6,
+      "distanceMi": null,
+      "calories": 583
+    },
+    {
+      "id": "garmin-24203033875",
+      "date": "2026-08-31",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24203033875",
+      "durationMin": 29.2,
+      "distanceMi": 3.54,
+      "calories": 413
+    },
+    {
+      "id": "garmin-24203032916",
+      "date": "2026-08-31",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24203032916",
+      "durationMin": 60.7,
+      "distanceMi": null,
+      "calories": 432
+    },
+    {
+      "id": "garmin-24203032392",
+      "date": "2026-08-30",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24203032392",
+      "durationMin": 68.2,
+      "distanceMi": 1.69,
+      "calories": 596
+    },
+    {
+      "id": "garmin-24203031289",
+      "date": "2026-08-29",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "24203031289",
+      "durationMin": 64.6,
+      "distanceMi": null,
+      "calories": 442
+    },
+    {
+      "id": "garmin-24203030772",
+      "date": "2026-08-28",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24203030772",
+      "durationMin": 85.4,
+      "distanceMi": 2.62,
+      "calories": 851
+    },
+    {
+      "id": "garmin-24203029582",
+      "date": "2026-08-28",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24203029582",
+      "durationMin": 65.1,
+      "distanceMi": null,
+      "calories": 699
+    },
+    {
+      "id": "garmin-24203029041",
+      "date": "2026-08-26",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24203029041",
+      "durationMin": 114.5,
+      "distanceMi": 1.56,
+      "calories": 1369
+    },
+    {
+      "id": "garmin-24203028262",
+      "date": "2026-08-26",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "24203028262",
+      "durationMin": 23.5,
+      "distanceMi": 0.41,
+      "calories": 194
+    },
+    {
+      "id": "garmin-24203027391",
+      "date": "2026-08-26",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24203027391",
+      "durationMin": 97.4,
+      "distanceMi": 2.81,
+      "calories": 886
+    },
+    {
+      "id": "garmin-24203026044",
+      "date": "2026-08-25",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24203026044",
+      "durationMin": 30.2,
+      "distanceMi": 3.58,
+      "calories": 407
+    },
+    {
+      "id": "garmin-24203025287",
+      "date": "2026-08-25",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24203025287",
+      "durationMin": 78.0,
+      "distanceMi": 2.48,
+      "calories": 728
+    },
+    {
+      "id": "garmin-24203023815",
+      "date": "2026-08-25",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24203023815",
+      "durationMin": 59.9,
+      "distanceMi": null,
+      "calories": 415
+    },
+    {
+      "id": "garmin-24095348527",
+      "date": "2026-08-24",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24095348527",
+      "durationMin": 50.1,
+      "distanceMi": null,
+      "calories": 350
+    },
+    {
+      "id": "garmin-24090489167",
+      "date": "2026-08-23",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24090489167",
+      "durationMin": 50.6,
+      "distanceMi": 1.72,
+      "calories": 661
+    },
+    {
+      "id": "garmin-24085888798",
+      "date": "2026-08-23",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24085888798",
+      "durationMin": 50.1,
+      "distanceMi": 5.21,
+      "calories": 629
+    },
+    {
+      "id": "garmin-24074038070",
+      "date": "2026-08-22",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24074038070",
+      "durationMin": 73.6,
+      "distanceMi": null,
+      "calories": 441
+    },
+    {
+      "id": "garmin-24061943122",
+      "date": "2026-08-21",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "24061943122",
+      "durationMin": 9.6,
+      "distanceMi": 0.43,
+      "calories": 125
+    },
+    {
+      "id": "garmin-24061796308",
+      "date": "2026-08-21",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24061796308",
+      "durationMin": 10.2,
+      "distanceMi": 0.25,
+      "calories": 118
+    },
+    {
+      "id": "garmin-24061795745",
+      "date": "2026-08-21",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "24061795745",
+      "durationMin": 68.2,
+      "distanceMi": 1.89,
+      "calories": 695
+    },
+    {
+      "id": "garmin-24059395167",
+      "date": "2026-08-21",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "24059395167",
+      "durationMin": 55.1,
+      "distanceMi": null,
+      "calories": 441
+    },
+    {
+      "id": "garmin-24045229215",
+      "date": "2026-08-20",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "24045229215",
+      "durationMin": 51.5,
+      "distanceMi": 5.64,
+      "calories": 627
+    },
+    {
+      "id": "garmin-24022586293",
+      "date": "2026-08-18",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "24022586293",
+      "durationMin": 361.0,
+      "distanceMi": 71.02,
+      "calories": 3317
+    },
+    {
+      "id": "garmin-24008179213",
+      "date": "2026-08-17",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "24008179213",
+      "durationMin": 174.8,
+      "distanceMi": 44.83,
+      "calories": 1556
+    },
+    {
+      "id": "garmin-24008175092",
+      "date": "2026-08-16",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "24008175092",
+      "durationMin": 140.5,
+      "distanceMi": 33.88,
+      "calories": 1230
+    },
+    {
+      "id": "garmin-24008170828",
+      "date": "2026-08-15",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "24008170828",
+      "durationMin": 353.6,
+      "distanceMi": 35.16,
+      "calories": 2227
+    },
+    {
+      "id": "garmin-23973340220",
+      "date": "2026-08-14",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "23973340220",
+      "durationMin": 240.7,
+      "distanceMi": 57.85,
+      "calories": 2158
+    },
+    {
+      "id": "garmin-23973335389",
+      "date": "2026-08-13",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "23973335389",
+      "durationMin": 184.1,
+      "distanceMi": 26.18,
+      "calories": 1474
+    },
+    {
+      "id": "garmin-23973331156",
+      "date": "2026-08-12",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23973331156",
+      "durationMin": 48.5,
+      "distanceMi": 5.42,
+      "calories": 603
+    },
+    {
+      "id": "garmin-23973329148",
+      "date": "2026-08-10",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23973329148",
+      "durationMin": 38.1,
+      "distanceMi": null,
+      "calories": 206
+    },
+    {
+      "id": "garmin-23973328475",
+      "date": "2026-08-10",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23973328475",
+      "durationMin": 34.7,
+      "distanceMi": 1.95,
+      "calories": 364
+    },
+    {
+      "id": "garmin-23973694481",
+      "date": "2026-08-08",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23973694481",
+      "durationMin": 51.0,
+      "distanceMi": 5.59,
+      "calories": 637
+    },
+    {
+      "id": "garmin-23973326249",
+      "date": "2026-08-07",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23973326249",
+      "durationMin": 56.2,
+      "distanceMi": null,
+      "calories": 421
+    },
+    {
+      "id": "garmin-23973325496",
+      "date": "2026-08-06",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23973325496",
+      "durationMin": 76.1,
+      "distanceMi": null,
+      "calories": 541
+    },
+    {
+      "id": "garmin-23973692137",
+      "date": "2026-08-05",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23973692137",
+      "durationMin": 310.6,
+      "distanceMi": 10.37,
+      "calories": 1205
+    },
+    {
+      "id": "garmin-23973324491",
+      "date": "2026-08-04",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23973324491",
+      "durationMin": 29.0,
+      "distanceMi": null,
+      "calories": 213
+    },
+    {
+      "id": "garmin-23973323847",
+      "date": "2026-08-03",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "23973323847",
+      "durationMin": 90.0,
+      "distanceMi": 2.36,
+      "calories": 864
+    },
+    {
+      "id": "garmin-23973321909",
+      "date": "2026-08-03",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23973321909",
+      "durationMin": 17.3,
+      "distanceMi": null,
+      "calories": 96
+    },
+    {
+      "id": "garmin-23973321348",
+      "date": "2026-08-02",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23973321348",
+      "durationMin": 41.1,
+      "distanceMi": null,
+      "calories": 282
+    },
+    {
+      "id": "garmin-23973320578",
+      "date": "2026-08-02",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23973320578",
+      "durationMin": 80.2,
+      "distanceMi": null,
+      "calories": 700
+    },
+    {
+      "id": "garmin-23973319675",
+      "date": "2026-08-01",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23973319675",
+      "durationMin": 65.3,
+      "distanceMi": null,
+      "calories": 374
+    },
+    {
+      "id": "garmin-23973316903",
+      "date": "2026-07-31",
+      "sport": "golf",
+      "source": "garmin",
+      "garminId": "23973316903",
+      "durationMin": 199.0,
+      "distanceMi": 5.76,
+      "calories": 644
+    },
+    {
+      "id": "garmin-23973313438",
+      "date": "2026-07-31",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "23973313438",
+      "durationMin": 49.8,
+      "distanceMi": 0.29,
+      "calories": 433
+    },
+    {
+      "id": "garmin-23973312335",
+      "date": "2026-07-30",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23973312335",
+      "durationMin": 3.9,
+      "distanceMi": 0.35,
+      "calories": 46
+    },
+    {
+      "id": "garmin-23973311735",
+      "date": "2026-07-30",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23973311735",
+      "durationMin": 58.5,
+      "distanceMi": null,
+      "calories": 601
+    },
+    {
+      "id": "garmin-23973308804",
+      "date": "2026-07-28",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23973308804",
+      "durationMin": 84.3,
+      "distanceMi": 6.67,
+      "calories": 892
+    },
+    {
+      "id": "garmin-23973318788",
+      "date": "2026-07-26",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "23973318788",
+      "durationMin": 64.9,
+      "distanceMi": 2.38,
+      "calories": 710
+    },
+    {
+      "id": "garmin-23728112372",
+      "date": "2026-07-25",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "23728112372",
+      "durationMin": 64.2,
+      "distanceMi": null,
+      "calories": 468
+    },
+    {
+      "id": "garmin-23715367393",
+      "date": "2026-07-24",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23715367393",
+      "durationMin": 43.7,
+      "distanceMi": 5.02,
+      "calories": 560
+    },
+    {
+      "id": "garmin-23703654871",
+      "date": "2026-07-23",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23703654871",
+      "durationMin": 69.5,
+      "distanceMi": null,
+      "calories": 393
+    },
+    {
+      "id": "garmin-23703654708",
+      "date": "2026-07-22",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23703654708",
+      "durationMin": 62.5,
+      "distanceMi": null,
+      "calories": 588
+    },
+    {
+      "id": "garmin-23703654575",
+      "date": "2026-07-20",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23703654575",
+      "durationMin": 33.7,
+      "distanceMi": 3.77,
+      "calories": 442
+    },
+    {
+      "id": "garmin-23666023661",
+      "date": "2026-07-20",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23666023661",
+      "durationMin": 73.8,
+      "distanceMi": null,
+      "calories": 470
+    },
+    {
+      "id": "garmin-23644396891",
+      "date": "2026-07-18",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23644396891",
+      "durationMin": 30.8,
+      "distanceMi": 3.54,
+      "calories": 386
+    },
+    {
+      "id": "garmin-23634551921",
+      "date": "2026-07-17",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23634551921",
+      "durationMin": 40.1,
+      "distanceMi": 1.66,
+      "calories": 179
+    },
+    {
+      "id": "garmin-23632188813",
+      "date": "2026-07-17",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23632188813",
+      "durationMin": 39.3,
+      "distanceMi": 4.23,
+      "calories": 471
+    },
+    {
+      "id": "garmin-23624000999",
+      "date": "2026-07-16",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23624000999",
+      "durationMin": 230.5,
+      "distanceMi": 8.2,
+      "calories": 1063
+    },
+    {
+      "id": "garmin-23623997162",
+      "date": "2026-07-15",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23623997162",
+      "durationMin": 432.7,
+      "distanceMi": 12.47,
+      "calories": 2195
+    },
+    {
+      "id": "garmin-23596474998",
+      "date": "2026-07-14",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23596474998",
+      "durationMin": 66.4,
+      "distanceMi": null,
+      "calories": 568
+    },
+    {
+      "id": "garmin-23583541806",
+      "date": "2026-07-13",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23583541806",
+      "durationMin": 51.6,
+      "distanceMi": 6.23,
+      "calories": 695
+    },
+    {
+      "id": "garmin-23560021147",
+      "date": "2026-07-11",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23560021147",
+      "durationMin": 57.4,
+      "distanceMi": 6.26,
+      "calories": 735
+    },
+    {
+      "id": "garmin-23560017512",
+      "date": "2026-07-09",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "23560017512",
+      "durationMin": 44.4,
+      "distanceMi": 1.47,
+      "calories": 468
+    },
+    {
+      "id": "garmin-23560016213",
+      "date": "2026-07-09",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23560016213",
+      "durationMin": 39.2,
+      "distanceMi": null,
+      "calories": 364
+    },
+    {
+      "id": "garmin-23560027921",
+      "date": "2026-07-08",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23560027921",
+      "durationMin": 39.6,
+      "distanceMi": 4.37,
+      "calories": 486
+    },
+    {
+      "id": "garmin-23560026150",
+      "date": "2026-07-08",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23560026150",
+      "durationMin": 211.3,
+      "distanceMi": 8.11,
+      "calories": 1108
+    },
+    {
+      "id": "garmin-23560009883",
+      "date": "2026-07-07",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "23560009883",
+      "durationMin": 56.9,
+      "distanceMi": 0.33,
+      "calories": 598
+    },
+    {
+      "id": "garmin-23560009115",
+      "date": "2026-07-07",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23560009115",
+      "durationMin": 250.5,
+      "distanceMi": 8.13,
+      "calories": 1413
+    },
+    {
+      "id": "garmin-23560004509",
+      "date": "2026-07-06",
+      "sport": "pickleball",
+      "source": "garmin",
+      "garminId": "23560004509",
+      "durationMin": 81.6,
+      "distanceMi": 1.41,
+      "calories": 587
+    },
+    {
+      "id": "garmin-23479775040",
+      "date": "2026-07-04",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23479775040",
+      "durationMin": 134.7,
+      "distanceMi": 5.46,
+      "calories": 710
+    },
+    {
+      "id": "garmin-23477907454",
+      "date": "2026-07-04",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23477907454",
+      "durationMin": 21.5,
+      "distanceMi": 2.19,
+      "calories": 266
+    },
+    {
+      "id": "garmin-23467737764",
+      "date": "2026-07-03",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "23467737764",
+      "durationMin": 15.4,
+      "distanceMi": 0.09,
+      "calories": 183
+    },
+    {
+      "id": "garmin-23467530042",
+      "date": "2026-07-03",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23467530042",
+      "durationMin": 48.1,
+      "distanceMi": null,
+      "calories": 405
+    },
+    {
+      "id": "garmin-23466079105",
+      "date": "2026-07-03",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23466079105",
+      "durationMin": 110.8,
+      "distanceMi": 4.3,
+      "calories": 511
+    },
+    {
+      "id": "garmin-23457418219",
+      "date": "2026-07-02",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23457418219",
+      "durationMin": 37.4,
+      "distanceMi": 4.01,
+      "calories": 469
+    },
+    {
+      "id": "garmin-23453814132",
+      "date": "2026-07-02",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "23453814132",
+      "durationMin": 63.3,
+      "distanceMi": null,
+      "calories": 451
+    },
+    {
+      "id": "garmin-23448027156",
+      "date": "2026-07-01",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "23448027156",
+      "durationMin": 71.3,
+      "distanceMi": 0.61,
+      "calories": 673
+    },
+    {
+      "id": "garmin-23433775221",
+      "date": "2026-06-30",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23433775221",
+      "durationMin": 53.3,
+      "distanceMi": 6.15,
+      "calories": 686
+    },
+    {
+      "id": "garmin-23433771781",
+      "date": "2026-06-30",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23433771781",
+      "durationMin": 38.2,
+      "distanceMi": null,
+      "calories": 305
+    },
+    {
+      "id": "garmin-23433770524",
+      "date": "2026-06-30",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23433770524",
+      "durationMin": 7.1,
+      "distanceMi": 0.78,
+      "calories": 87
+    },
+    {
+      "id": "garmin-23423892302",
+      "date": "2026-06-29",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23423892302",
+      "durationMin": 11.8,
+      "distanceMi": 1.08,
+      "calories": 131
+    },
+    {
+      "id": "garmin-23423722415",
+      "date": "2026-06-29",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "23423722415",
+      "durationMin": 48.1,
+      "distanceMi": 0.8,
+      "calories": 462
+    },
+    {
+      "id": "garmin-23423277127",
+      "date": "2026-06-29",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "23423277127",
+      "durationMin": 33.1,
+      "distanceMi": 0.2,
+      "calories": 395
+    },
+    {
+      "id": "garmin-23423276764",
+      "date": "2026-06-29",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23423276764",
+      "durationMin": 32.4,
+      "distanceMi": null,
+      "calories": 390
+    },
+    {
+      "id": "garmin-23409354698",
+      "date": "2026-06-28",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "23409354698",
+      "durationMin": 62.6,
+      "distanceMi": null,
+      "calories": 299
+    },
+    {
+      "id": "garmin-23408178931",
+      "date": "2026-06-28",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23408178931",
+      "durationMin": 38.2,
+      "distanceMi": 4.37,
+      "calories": 445
+    },
+    {
+      "id": "garmin-23386502035",
+      "date": "2026-06-26",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "23386502035",
+      "durationMin": 51.1,
+      "distanceMi": 2.02,
+      "calories": 650
+    },
+    {
+      "id": "garmin-23384678241",
+      "date": "2026-06-26",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23384678241",
+      "durationMin": 67.2,
+      "distanceMi": null,
+      "calories": 531
+    },
+    {
+      "id": "garmin-23356968707",
+      "date": "2026-06-23",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23356968707",
+      "durationMin": 313.6,
+      "distanceMi": 7.75,
+      "calories": 1713
+    },
+    {
+      "id": "garmin-23335324607",
+      "date": "2026-06-21",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "23335324607",
+      "durationMin": 370.4,
+      "distanceMi": 73.54,
+      "calories": 3156
+    },
+    {
+      "id": "garmin-23330899109",
+      "date": "2026-06-19",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23330899109",
+      "durationMin": 48.5,
+      "distanceMi": 5.53,
+      "calories": 695
+    },
+    {
+      "id": "garmin-23330897365",
+      "date": "2026-06-16",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23330897365",
+      "durationMin": 28.5,
+      "distanceMi": 3.0,
+      "calories": 362
+    },
+    {
+      "id": "garmin-23330896102",
+      "date": "2026-06-11",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23330896102",
+      "durationMin": 274.6,
+      "distanceMi": 9.41,
+      "calories": 1463
+    },
+    {
+      "id": "garmin-23330891553",
+      "date": "2026-06-10",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23330891553",
+      "durationMin": 378.9,
+      "distanceMi": 9.35,
+      "calories": 2192
+    },
+    {
+      "id": "garmin-23330886053",
+      "date": "2026-06-09",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23330886053",
+      "durationMin": 234.2,
+      "distanceMi": 6.58,
+      "calories": 1289
+    },
+    {
+      "id": "garmin-23330882265",
+      "date": "2026-06-08",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23330882265",
+      "durationMin": 163.7,
+      "distanceMi": 4.49,
+      "calories": 983
+    },
+    {
+      "id": "garmin-23330879172",
+      "date": "2026-06-08",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23330879172",
+      "durationMin": 251.6,
+      "distanceMi": 7.22,
+      "calories": 1441
+    },
+    {
+      "id": "garmin-23330873993",
+      "date": "2026-06-07",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "23330873993",
+      "durationMin": 263.8,
+      "distanceMi": 8.23,
+      "calories": 1386
+    },
+    {
+      "id": "garmin-23152094688",
+      "date": "2026-06-05",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23152094688",
+      "durationMin": 45.5,
+      "distanceMi": null,
+      "calories": 362
+    },
+    {
+      "id": "garmin-23152093688",
+      "date": "2026-06-04",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "23152093688",
+      "durationMin": 36.3,
+      "distanceMi": 1.46,
+      "calories": 422
+    },
+    {
+      "id": "garmin-23152092419",
+      "date": "2026-06-04",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23152092419",
+      "durationMin": 27.5,
+      "distanceMi": 3.16,
+      "calories": 361
+    },
+    {
+      "id": "garmin-23154122537",
+      "date": "2026-06-04",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "23154122537",
+      "durationMin": 90.2,
+      "distanceMi": 19.83,
+      "calories": 739
+    },
+    {
+      "id": "garmin-23152089472",
+      "date": "2026-06-03",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "23152089472",
+      "durationMin": 62.0,
+      "distanceMi": null,
+      "calories": 370
+    },
+    {
+      "id": "garmin-23152088418",
+      "date": "2026-06-03",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23152088418",
+      "durationMin": 60.9,
+      "distanceMi": null,
+      "calories": 542
+    },
+    {
+      "id": "garmin-23152154348",
+      "date": "2026-06-02",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "23152154348",
+      "durationMin": 42.5,
+      "distanceMi": 1.51,
+      "calories": 467
+    },
+    {
+      "id": "garmin-23152412049",
+      "date": "2026-06-02",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "23152412049",
+      "durationMin": 110.1,
+      "distanceMi": 25.75,
+      "calories": 900
+    },
+    {
+      "id": "garmin-23152086661",
+      "date": "2026-06-01",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23152086661",
+      "durationMin": 43.7,
+      "distanceMi": 5.12,
+      "calories": 591
+    },
+    {
+      "id": "garmin-23152084646",
+      "date": "2026-05-31",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23152084646",
+      "durationMin": 61.5,
+      "distanceMi": null,
+      "calories": 352
+    },
+    {
+      "id": "garmin-23152407658",
+      "date": "2026-05-31",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "23152407658",
+      "durationMin": 62.7,
+      "distanceMi": null,
+      "calories": 503
+    },
+    {
+      "id": "garmin-23152406280",
+      "date": "2026-05-29",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23152406280",
+      "durationMin": 45.8,
+      "distanceMi": 5.39,
+      "calories": 625
+    },
+    {
+      "id": "garmin-23152148948",
+      "date": "2026-05-28",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23152148948",
+      "durationMin": 18.1,
+      "distanceMi": null,
+      "calories": 224
+    },
+    {
+      "id": "garmin-23152148092",
+      "date": "2026-05-28",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23152148092",
+      "durationMin": 29.4,
+      "distanceMi": null,
+      "calories": 269
+    },
+    {
+      "id": "garmin-23152403713",
+      "date": "2026-05-27",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23152403713",
+      "durationMin": 54.8,
+      "distanceMi": 6.16,
+      "calories": 715
+    },
+    {
+      "id": "garmin-23152146601",
+      "date": "2026-05-25",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23152146601",
+      "durationMin": 41.2,
+      "distanceMi": 5.17,
+      "calories": 580
+    },
+    {
+      "id": "garmin-23152144456",
+      "date": "2026-05-24",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "23152144456",
+      "durationMin": 12.2,
+      "distanceMi": null,
+      "calories": 179
+    },
+    {
+      "id": "garmin-23152073309",
+      "date": "2026-05-24",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23152073309",
+      "durationMin": 39.5,
+      "distanceMi": null,
+      "calories": 326
+    },
+    {
+      "id": "garmin-23152072224",
+      "date": "2026-05-22",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23152072224",
+      "durationMin": 31.1,
+      "distanceMi": 3.38,
+      "calories": 388
+    },
+    {
+      "id": "garmin-23152070184",
+      "date": "2026-05-20",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "23152070184",
+      "durationMin": 5.2,
+      "distanceMi": 0.56,
+      "calories": 62
+    },
+    {
+      "id": "garmin-23152068739",
+      "date": "2026-05-20",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "23152068739",
+      "durationMin": 7.9,
+      "distanceMi": null,
+      "calories": 75
+    },
+    {
+      "id": "garmin-23152066780",
+      "date": "2026-05-20",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "23152066780",
+      "durationMin": 36.9,
+      "distanceMi": null,
+      "calories": 286
+    },
+    {
+      "id": "garmin-22918967686",
+      "date": "2026-05-17",
+      "sport": "multi_sport",
+      "source": "garmin",
+      "garminId": "22918967686",
+      "durationMin": 349.0,
+      "distanceMi": 62.38,
+      "calories": 3109
+    },
+    {
+      "id": "garmin-22918965115",
+      "date": "2026-05-16",
+      "sport": "multi_sport",
+      "source": "garmin",
+      "garminId": "22918965115",
+      "durationMin": 178.6,
+      "distanceMi": 32.14,
+      "calories": 1790
+    },
+    {
+      "id": "garmin-22918964013",
+      "date": "2026-05-16",
+      "sport": "multi_sport",
+      "source": "garmin",
+      "garminId": "22918964013",
+      "durationMin": 185.4,
+      "distanceMi": 32.45,
+      "calories": 2013
+    },
+    {
+      "id": "garmin-22918962888",
+      "date": "2026-05-15",
+      "sport": "multi_sport",
+      "source": "garmin",
+      "garminId": "22918962888",
+      "durationMin": 23.8,
+      "distanceMi": 3.8,
+      "calories": 254
+    },
+    {
+      "id": "garmin-22918962547",
+      "date": "2026-05-14",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22918962547",
+      "durationMin": 20.9,
+      "distanceMi": null,
+      "calories": 226
+    },
+    {
+      "id": "garmin-22918962416",
+      "date": "2026-05-12",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22918962416",
+      "durationMin": 12.7,
+      "distanceMi": 1.46,
+      "calories": 183
+    },
+    {
+      "id": "garmin-22918962250",
+      "date": "2026-05-12",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22918962250",
+      "durationMin": 25.1,
+      "distanceMi": null,
+      "calories": 338
+    },
+    {
+      "id": "garmin-22918962085",
+      "date": "2026-05-11",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "22918962085",
+      "durationMin": 47.1,
+      "distanceMi": 0.91,
+      "calories": 401
+    },
+    {
+      "id": "garmin-22919348088",
+      "date": "2026-05-10",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22919348088",
+      "durationMin": 56.1,
+      "distanceMi": 6.58,
+      "calories": 762
+    },
+    {
+      "id": "garmin-22919347505",
+      "date": "2026-05-09",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22919347505",
+      "durationMin": 30.3,
+      "distanceMi": 3.58,
+      "calories": 388
+    },
+    {
+      "id": "garmin-22919347031",
+      "date": "2026-05-09",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22919347031",
+      "durationMin": 152.8,
+      "distanceMi": 27.28,
+      "calories": 1075
+    },
+    {
+      "id": "garmin-22918961670",
+      "date": "2026-05-08",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22918961670",
+      "durationMin": 66.5,
+      "distanceMi": null,
+      "calories": 423
+    },
+    {
+      "id": "garmin-22918961486",
+      "date": "2026-05-07",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22918961486",
+      "durationMin": 51.5,
+      "distanceMi": 5.8,
+      "calories": 615
+    },
+    {
+      "id": "garmin-22918960899",
+      "date": "2026-05-06",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22918960899",
+      "durationMin": 24.5,
+      "distanceMi": 2.62,
+      "calories": 306
+    },
+    {
+      "id": "garmin-22918960643",
+      "date": "2026-05-06",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22918960643",
+      "durationMin": 45.4,
+      "distanceMi": null,
+      "calories": 554
+    },
+    {
+      "id": "garmin-22725273019",
+      "date": "2026-05-01",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22725273019",
+      "durationMin": 59.5,
+      "distanceMi": 7.03,
+      "calories": 825
+    },
+    {
+      "id": "garmin-22719089581",
+      "date": "2026-04-30",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22719089581",
+      "durationMin": 65.4,
+      "distanceMi": null,
+      "calories": 510
+    },
+    {
+      "id": "garmin-22701803045",
+      "date": "2026-04-29",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22701803045",
+      "durationMin": 18.6,
+      "distanceMi": 2.16,
+      "calories": 245
+    },
+    {
+      "id": "garmin-22701509829",
+      "date": "2026-04-29",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22701509829",
+      "durationMin": 62.2,
+      "distanceMi": null,
+      "calories": 772
+    },
+    {
+      "id": "garmin-22689342799",
+      "date": "2026-04-28",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22689342799",
+      "durationMin": 30.1,
+      "distanceMi": 3.42,
+      "calories": 409
+    },
+    {
+      "id": "garmin-22689005298",
+      "date": "2026-04-28",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22689005298",
+      "durationMin": 45.5,
+      "distanceMi": null,
+      "calories": 409
+    },
+    {
+      "id": "garmin-22676991443",
+      "date": "2026-04-27",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22676991443",
+      "durationMin": 61.7,
+      "distanceMi": null,
+      "calories": 707
+    },
+    {
+      "id": "garmin-22666531405",
+      "date": "2026-04-26",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22666531405",
+      "durationMin": 50.4,
+      "distanceMi": 5.87,
+      "calories": 616
+    },
+    {
+      "id": "garmin-22641899425",
+      "date": "2026-04-24",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "22641899425",
+      "durationMin": 51.6,
+      "distanceMi": 1.21,
+      "calories": 490
+    },
+    {
+      "id": "garmin-22630642729",
+      "date": "2026-04-23",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22630642729",
+      "durationMin": 44.8,
+      "distanceMi": null,
+      "calories": 319
+    },
+    {
+      "id": "garmin-22622674540",
+      "date": "2026-04-22",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "22622674540",
+      "durationMin": 30.5,
+      "distanceMi": 0.21,
+      "calories": 372
+    },
+    {
+      "id": "garmin-22622240254",
+      "date": "2026-04-22",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22622240254",
+      "durationMin": 15.1,
+      "distanceMi": null,
+      "calories": 184
+    },
+    {
+      "id": "garmin-22621931044",
+      "date": "2026-04-22",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "22621931044",
+      "durationMin": 32.1,
+      "distanceMi": 0.63,
+      "calories": 297
+    },
+    {
+      "id": "garmin-22618294949",
+      "date": "2026-04-22",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22618294949",
+      "durationMin": 15.6,
+      "distanceMi": 1.89,
+      "calories": 205
+    },
+    {
+      "id": "garmin-22618069098",
+      "date": "2026-04-22",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22618069098",
+      "durationMin": 90.3,
+      "distanceMi": null,
+      "calories": 978
+    },
+    {
+      "id": "garmin-22607191154",
+      "date": "2026-04-21",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607191154",
+      "durationMin": 40.4,
+      "distanceMi": 4.62,
+      "calories": 517
+    },
+    {
+      "id": "garmin-22607189388",
+      "date": "2026-04-21",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22607189388",
+      "durationMin": 15.2,
+      "distanceMi": null,
+      "calories": 173
+    },
+    {
+      "id": "garmin-22607188753",
+      "date": "2026-04-20",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "22607188753",
+      "durationMin": 18.0,
+      "distanceMi": 0.11,
+      "calories": 169
+    },
+    {
+      "id": "garmin-22607188109",
+      "date": "2026-04-20",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22607188109",
+      "durationMin": 27.7,
+      "distanceMi": null,
+      "calories": 182
+    },
+    {
+      "id": "garmin-22607187446",
+      "date": "2026-04-20",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "22607187446",
+      "durationMin": 42.9,
+      "distanceMi": 0.91,
+      "calories": 382
+    },
+    {
+      "id": "garmin-22607186724",
+      "date": "2026-04-19",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607186724",
+      "durationMin": 49.8,
+      "distanceMi": 5.25,
+      "calories": 628
+    },
+    {
+      "id": "garmin-22607184874",
+      "date": "2026-04-19",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22607184874",
+      "durationMin": 75.8,
+      "distanceMi": null,
+      "calories": 957
+    },
+    {
+      "id": "garmin-22607184096",
+      "date": "2026-04-18",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "22607184096",
+      "durationMin": 35.6,
+      "distanceMi": 0.57,
+      "calories": 337
+    },
+    {
+      "id": "garmin-22607183295",
+      "date": "2026-04-18",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607183295",
+      "durationMin": 31.2,
+      "distanceMi": 3.7,
+      "calories": 449
+    },
+    {
+      "id": "garmin-22607182231",
+      "date": "2026-04-18",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22607182231",
+      "durationMin": 59.6,
+      "distanceMi": null,
+      "calories": 864
+    },
+    {
+      "id": "garmin-22607181473",
+      "date": "2026-04-16",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22607181473",
+      "durationMin": 30.1,
+      "distanceMi": null,
+      "calories": 413
+    },
+    {
+      "id": "garmin-22607180810",
+      "date": "2026-04-13",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607180810",
+      "durationMin": 30.1,
+      "distanceMi": 3.59,
+      "calories": 415
+    },
+    {
+      "id": "garmin-22607179795",
+      "date": "2026-04-12",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22607179795",
+      "durationMin": 46.3,
+      "distanceMi": null,
+      "calories": 504
+    },
+    {
+      "id": "garmin-22607179091",
+      "date": "2026-04-11",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607179091",
+      "durationMin": 28.8,
+      "distanceMi": 3.4,
+      "calories": 406
+    },
+    {
+      "id": "garmin-22607177596",
+      "date": "2026-04-11",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22607177596",
+      "durationMin": 45.6,
+      "distanceMi": null,
+      "calories": 643
+    },
+    {
+      "id": "garmin-22607176848",
+      "date": "2026-04-08",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607176848",
+      "durationMin": 30.3,
+      "distanceMi": 3.53,
+      "calories": 367
+    },
+    {
+      "id": "garmin-22607175786",
+      "date": "2026-04-06",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "22607175786",
+      "durationMin": 7.5,
+      "distanceMi": null,
+      "calories": 99
+    },
+    {
+      "id": "garmin-22607175258",
+      "date": "2026-04-06",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22607175258",
+      "durationMin": 37.7,
+      "distanceMi": null,
+      "calories": 248
+    },
+    {
+      "id": "garmin-22607174641",
+      "date": "2026-04-05",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607174641",
+      "durationMin": 10.2,
+      "distanceMi": 1.24,
+      "calories": 138
+    },
+    {
+      "id": "garmin-22607173935",
+      "date": "2026-04-05",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22607173935",
+      "durationMin": 15.5,
+      "distanceMi": null,
+      "calories": 216
+    },
+    {
+      "id": "garmin-22607173327",
+      "date": "2026-04-05",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22607173327",
+      "durationMin": 30.5,
+      "distanceMi": null,
+      "calories": 301
+    },
+    {
+      "id": "garmin-22607172636",
+      "date": "2026-04-04",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607172636",
+      "durationMin": 24.1,
+      "distanceMi": 3.01,
+      "calories": 346
+    },
+    {
+      "id": "garmin-22610696369",
+      "date": "2026-04-04",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22610696369",
+      "durationMin": 186.1,
+      "distanceMi": 42.39,
+      "calories": 1564
+    },
+    {
+      "id": "garmin-22607170734",
+      "date": "2026-03-31",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607170734",
+      "durationMin": 30.9,
+      "distanceMi": 3.29,
+      "calories": 392
+    },
+    {
+      "id": "garmin-22607169331",
+      "date": "2026-03-29",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "22607169331",
+      "durationMin": 59.7,
+      "distanceMi": 1.97,
+      "calories": 723
+    },
+    {
+      "id": "garmin-22607167700",
+      "date": "2026-03-29",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22607167700",
+      "durationMin": 15.6,
+      "distanceMi": null,
+      "calories": 228
+    },
+    {
+      "id": "garmin-22607167084",
+      "date": "2026-03-29",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22607167084",
+      "durationMin": 47.7,
+      "distanceMi": null,
+      "calories": 390
+    },
+    {
+      "id": "garmin-22607166316",
+      "date": "2026-03-28",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607166316",
+      "durationMin": 33.1,
+      "distanceMi": 3.74,
+      "calories": 420
+    },
+    {
+      "id": "garmin-22607165318",
+      "date": "2026-03-28",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22607165318",
+      "durationMin": 40.4,
+      "distanceMi": null,
+      "calories": 530
+    },
+    {
+      "id": "garmin-22607164680",
+      "date": "2026-03-28",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22607164680",
+      "durationMin": 16.7,
+      "distanceMi": null,
+      "calories": 196
+    },
+    {
+      "id": "garmin-22607164057",
+      "date": "2026-03-21",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607164057",
+      "durationMin": 19.0,
+      "distanceMi": 1.66,
+      "calories": 247
+    },
+    {
+      "id": "garmin-22607161848",
+      "date": "2026-03-21",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22607161848",
+      "durationMin": 77.8,
+      "distanceMi": 8.05,
+      "calories": 979
+    },
+    {
+      "id": "garmin-22184283630",
+      "date": "2026-03-15",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22184283630",
+      "durationMin": 30.0,
+      "distanceMi": 3.21,
+      "calories": 380
+    },
+    {
+      "id": "garmin-22183822665",
+      "date": "2026-03-15",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22183822665",
+      "durationMin": 90.0,
+      "distanceMi": null,
+      "calories": 1025
+    },
+    {
+      "id": "garmin-22173832224",
+      "date": "2026-03-14",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "22173832224",
+      "durationMin": 56.0,
+      "distanceMi": 0.15,
+      "calories": 688
+    },
+    {
+      "id": "garmin-22172517125",
+      "date": "2026-03-14",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22172517125",
+      "durationMin": 8.0,
+      "distanceMi": null,
+      "calories": 105
+    },
+    {
+      "id": "garmin-22172416650",
+      "date": "2026-03-14",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22172416650",
+      "durationMin": 37.4,
+      "distanceMi": null,
+      "calories": 299
+    },
+    {
+      "id": "garmin-22158902001",
+      "date": "2026-03-13",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22158902001",
+      "durationMin": 30.7,
+      "distanceMi": 3.39,
+      "calories": 384
+    },
+    {
+      "id": "garmin-22158568104",
+      "date": "2026-03-13",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22158568104",
+      "durationMin": 5.3,
+      "distanceMi": null,
+      "calories": 49
+    },
+    {
+      "id": "garmin-22137228610",
+      "date": "2026-03-11",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22137228610",
+      "durationMin": 45.4,
+      "distanceMi": null,
+      "calories": 595
+    },
+    {
+      "id": "garmin-22133285741",
+      "date": "2026-03-10",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "22133285741",
+      "durationMin": 10.0,
+      "distanceMi": null,
+      "calories": 144
+    },
+    {
+      "id": "garmin-22133285549",
+      "date": "2026-03-10",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22133285549",
+      "durationMin": 33.6,
+      "distanceMi": null,
+      "calories": 309
+    },
+    {
+      "id": "garmin-22918965611",
+      "date": "2026-03-07",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22918965611",
+      "durationMin": 44.4,
+      "distanceMi": 6.07,
+      "calories": 720
+    },
+    {
+      "id": "garmin-22070068319",
+      "date": "2026-03-05",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22070068319",
+      "durationMin": 15.1,
+      "distanceMi": 1.82,
+      "calories": 219
+    },
+    {
+      "id": "garmin-22069909374",
+      "date": "2026-03-05",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22069909374",
+      "durationMin": 18.2,
+      "distanceMi": null,
+      "calories": 215
+    },
+    {
+      "id": "garmin-22030439643",
+      "date": "2026-03-01",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22030439643",
+      "durationMin": 33.6,
+      "distanceMi": 4.21,
+      "calories": 446
+    },
+    {
+      "id": "garmin-22028300187",
+      "date": "2026-03-01",
+      "sport": "ski",
+      "source": "garmin",
+      "garminId": "22028300187",
+      "durationMin": 119.8,
+      "distanceMi": 10.47,
+      "calories": 384
+    },
+    {
+      "id": "garmin-22019702018",
+      "date": "2026-02-28",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "22019702018",
+      "durationMin": 13.7,
+      "distanceMi": 0.26,
+      "calories": 116
+    },
+    {
+      "id": "garmin-22019701707",
+      "date": "2026-02-28",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "22019701707",
+      "durationMin": 9.7,
+      "distanceMi": 0.25,
+      "calories": 101
+    },
+    {
+      "id": "garmin-22019701500",
+      "date": "2026-02-27",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22019701500",
+      "durationMin": 38.8,
+      "distanceMi": null,
+      "calories": 312
+    },
+    {
+      "id": "garmin-22019701290",
+      "date": "2026-02-26",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22019701290",
+      "durationMin": 43.1,
+      "distanceMi": 5.01,
+      "calories": 524
+    },
+    {
+      "id": "garmin-22019700919",
+      "date": "2026-02-25",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22019700919",
+      "durationMin": 45.9,
+      "distanceMi": null,
+      "calories": 575
+    },
+    {
+      "id": "garmin-22019700682",
+      "date": "2026-02-24",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "22019700682",
+      "durationMin": 10.7,
+      "distanceMi": null,
+      "calories": 160
+    },
+    {
+      "id": "garmin-22019700532",
+      "date": "2026-02-24",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22019700532",
+      "durationMin": 31.0,
+      "distanceMi": 3.69,
+      "calories": 430
+    },
+    {
+      "id": "garmin-22019700176",
+      "date": "2026-02-24",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22019700176",
+      "durationMin": 7.4,
+      "distanceMi": null,
+      "calories": 73
+    },
+    {
+      "id": "garmin-22019700033",
+      "date": "2026-02-22",
+      "sport": "ski",
+      "source": "garmin",
+      "garminId": "22019700033",
+      "durationMin": 29.1,
+      "distanceMi": 2.05,
+      "calories": 228
+    },
+    {
+      "id": "garmin-22019699593",
+      "date": "2026-02-22",
+      "sport": "ski",
+      "source": "garmin",
+      "garminId": "22019699593",
+      "durationMin": 26.0,
+      "distanceMi": 1.1,
+      "calories": 219
+    },
+    {
+      "id": "garmin-22019699261",
+      "date": "2026-02-21",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22019699261",
+      "durationMin": 33.5,
+      "distanceMi": null,
+      "calories": 261
+    },
+    {
+      "id": "garmin-22019699080",
+      "date": "2026-02-21",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "22019699080",
+      "durationMin": 35.8,
+      "distanceMi": null,
+      "calories": 439
+    },
+    {
+      "id": "garmin-22019698858",
+      "date": "2026-02-20",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "22019698858",
+      "durationMin": 33.4,
+      "distanceMi": 4.34,
+      "calories": 472
+    },
+    {
+      "id": "garmin-22019698284",
+      "date": "2026-02-19",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "22019698284",
+      "durationMin": 53.3,
+      "distanceMi": null,
+      "calories": 394
+    },
+    {
+      "id": "garmin-21913096556",
+      "date": "2026-02-18",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21913096556",
+      "durationMin": 15.1,
+      "distanceMi": null,
+      "calories": 213
+    },
+    {
+      "id": "garmin-21913010207",
+      "date": "2026-02-18",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21913010207",
+      "durationMin": 20.2,
+      "distanceMi": null,
+      "calories": 250
+    },
+    {
+      "id": "garmin-21906901455",
+      "date": "2026-02-18",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21906901455",
+      "durationMin": 30.3,
+      "distanceMi": 3.65,
+      "calories": 391
+    },
+    {
+      "id": "garmin-21889476656",
+      "date": "2026-02-16",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21889476656",
+      "durationMin": 18.7,
+      "distanceMi": null,
+      "calories": 147
+    },
+    {
+      "id": "garmin-21889223193",
+      "date": "2026-02-16",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21889223193",
+      "durationMin": 10.6,
+      "distanceMi": null,
+      "calories": 136
+    },
+    {
+      "id": "garmin-21889107821",
+      "date": "2026-02-16",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "21889107821",
+      "durationMin": 5.2,
+      "distanceMi": null,
+      "calories": 31
+    },
+    {
+      "id": "garmin-21879718201",
+      "date": "2026-02-15",
+      "sport": "ski",
+      "source": "garmin",
+      "garminId": "21879718201",
+      "durationMin": 53.4,
+      "distanceMi": 1.83,
+      "calories": 407
+    },
+    {
+      "id": "garmin-21877550580",
+      "date": "2026-02-15",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21877550580",
+      "durationMin": 35.6,
+      "distanceMi": 4.22,
+      "calories": 458
+    },
+    {
+      "id": "garmin-21867311282",
+      "date": "2026-02-14",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21867311282",
+      "durationMin": 12.0,
+      "distanceMi": null,
+      "calories": 179
+    },
+    {
+      "id": "garmin-21867159280",
+      "date": "2026-02-14",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21867159280",
+      "durationMin": 15.6,
+      "distanceMi": null,
+      "calories": 205
+    },
+    {
+      "id": "garmin-21866962398",
+      "date": "2026-02-14",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21866962398",
+      "durationMin": 30.1,
+      "distanceMi": null,
+      "calories": 150
+    },
+    {
+      "id": "garmin-21859868164",
+      "date": "2026-02-13",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21859868164",
+      "durationMin": 28.3,
+      "distanceMi": 3.24,
+      "calories": 396
+    },
+    {
+      "id": "garmin-21859684854",
+      "date": "2026-02-13",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21859684854",
+      "durationMin": 16.5,
+      "distanceMi": null,
+      "calories": 182
+    },
+    {
+      "id": "garmin-21818960491",
+      "date": "2026-02-09",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21818960491",
+      "durationMin": 7.7,
+      "distanceMi": null,
+      "calories": 105
+    },
+    {
+      "id": "garmin-21818900822",
+      "date": "2026-02-09",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "21818900822",
+      "durationMin": 5.2,
+      "distanceMi": null,
+      "calories": 53
+    },
+    {
+      "id": "garmin-21818900481",
+      "date": "2026-02-09",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21818900481",
+      "durationMin": 20.0,
+      "distanceMi": null,
+      "calories": 240
+    },
+    {
+      "id": "garmin-21736573873",
+      "date": "2026-02-01",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21736573873",
+      "durationMin": 49.4,
+      "distanceMi": 5.1,
+      "calories": 603
+    },
+    {
+      "id": "garmin-21736573515",
+      "date": "2026-01-30",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21736573515",
+      "durationMin": 47.9,
+      "distanceMi": 5.12,
+      "calories": 595
+    },
+    {
+      "id": "garmin-21690497616",
+      "date": "2026-01-28",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21690497616",
+      "durationMin": 46.0,
+      "distanceMi": null,
+      "calories": 551
+    },
+    {
+      "id": "garmin-21679653994",
+      "date": "2026-01-27",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21679653994",
+      "durationMin": 32.1,
+      "distanceMi": 3.86,
+      "calories": 402
+    },
+    {
+      "id": "garmin-21661795249",
+      "date": "2026-01-25",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21661795249",
+      "durationMin": 76.0,
+      "distanceMi": null,
+      "calories": 479
+    },
+    {
+      "id": "garmin-21652472798",
+      "date": "2026-01-24",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21652472798",
+      "durationMin": 42.5,
+      "distanceMi": 5.08,
+      "calories": 596
+    },
+    {
+      "id": "garmin-21639414673",
+      "date": "2026-01-23",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21639414673",
+      "durationMin": 35.3,
+      "distanceMi": 3.96,
+      "calories": 436
+    },
+    {
+      "id": "garmin-21634902719",
+      "date": "2026-01-22",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21634902719",
+      "durationMin": 45.4,
+      "distanceMi": null,
+      "calories": 529
+    },
+    {
+      "id": "garmin-21634902393",
+      "date": "2026-01-21",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21634902393",
+      "durationMin": 26.7,
+      "distanceMi": 3.14,
+      "calories": 354
+    },
+    {
+      "id": "garmin-21634901502",
+      "date": "2026-01-20",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21634901502",
+      "durationMin": 45.2,
+      "distanceMi": null,
+      "calories": 615
+    },
+    {
+      "id": "garmin-21589894141",
+      "date": "2026-01-18",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21589894141",
+      "durationMin": 40.9,
+      "distanceMi": 4.2,
+      "calories": 501
+    },
+    {
+      "id": "garmin-21583167316",
+      "date": "2026-01-15",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21583167316",
+      "durationMin": 12.3,
+      "distanceMi": null,
+      "calories": 174
+    },
+    {
+      "id": "garmin-21583166973",
+      "date": "2026-01-15",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21583166973",
+      "durationMin": 44.8,
+      "distanceMi": null,
+      "calories": 540
+    },
+    {
+      "id": "garmin-21583166532",
+      "date": "2026-01-14",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21583166532",
+      "durationMin": 44.9,
+      "distanceMi": null,
+      "calories": 422
+    },
+    {
+      "id": "garmin-21583166109",
+      "date": "2026-01-14",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21583166109",
+      "durationMin": 28.7,
+      "distanceMi": 3.25,
+      "calories": 386
+    },
+    {
+      "id": "garmin-21583165530",
+      "date": "2026-01-13",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21583165530",
+      "durationMin": 20.8,
+      "distanceMi": null,
+      "calories": 301
+    },
+    {
+      "id": "garmin-21583164713",
+      "date": "2026-01-13",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21583164713",
+      "durationMin": 46.1,
+      "distanceMi": null,
+      "calories": 582
+    },
+    {
+      "id": "garmin-21583164303",
+      "date": "2026-01-12",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21583164303",
+      "durationMin": 20.1,
+      "distanceMi": 2.15,
+      "calories": 219
+    },
+    {
+      "id": "garmin-21584273991",
+      "date": "2026-01-11",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21584273991",
+      "durationMin": 15.0,
+      "distanceMi": null,
+      "calories": 184
+    },
+    {
+      "id": "garmin-21584273295",
+      "date": "2026-01-11",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21584273295",
+      "durationMin": 17.5,
+      "distanceMi": null,
+      "calories": 122
+    },
+    {
+      "id": "garmin-21584272519",
+      "date": "2026-01-10",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "21584272519",
+      "durationMin": 76.3,
+      "distanceMi": 0.21,
+      "calories": 785
+    },
+    {
+      "id": "garmin-21584271483",
+      "date": "2026-01-09",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21584271483",
+      "durationMin": 13.4,
+      "distanceMi": null,
+      "calories": 202
+    },
+    {
+      "id": "garmin-21584270761",
+      "date": "2026-01-09",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21584270761",
+      "durationMin": 25.3,
+      "distanceMi": 2.72,
+      "calories": 356
+    },
+    {
+      "id": "garmin-21584269556",
+      "date": "2026-01-08",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21584269556",
+      "durationMin": 68.3,
+      "distanceMi": null,
+      "calories": 482
+    },
+    {
+      "id": "garmin-21584268272",
+      "date": "2026-01-08",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21584268272",
+      "durationMin": 10.1,
+      "distanceMi": null,
+      "calories": 119
+    },
+    {
+      "id": "garmin-21584267574",
+      "date": "2026-01-06",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "21584267574",
+      "durationMin": 31.1,
+      "distanceMi": 0.2,
+      "calories": 283
+    },
+    {
+      "id": "garmin-21584266631",
+      "date": "2026-01-06",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21584266631",
+      "durationMin": 15.1,
+      "distanceMi": 1.6,
+      "calories": 192
+    },
+    {
+      "id": "garmin-21589846637",
+      "date": "2026-01-05",
+      "sport": "ski",
+      "source": "garmin",
+      "garminId": "21589846637",
+      "durationMin": 222.5,
+      "distanceMi": 24.71,
+      "calories": 1080
+    },
+    {
+      "id": "garmin-21589841856",
+      "date": "2026-01-04",
+      "sport": "ski",
+      "source": "garmin",
+      "garminId": "21589841856",
+      "durationMin": 242.3,
+      "distanceMi": 22.95,
+      "calories": 1240
+    },
+    {
+      "id": "garmin-21584263710",
+      "date": "2026-01-03",
+      "sport": "ski",
+      "source": "garmin",
+      "garminId": "21584263710",
+      "durationMin": 173.5,
+      "distanceMi": 13.85,
+      "calories": 933
+    },
+    {
+      "id": "garmin-21584259597",
+      "date": "2026-01-02",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "21584259597",
+      "durationMin": 65.7,
+      "distanceMi": null,
+      "calories": 311
+    },
+    {
+      "id": "garmin-21584258422",
+      "date": "2026-01-02",
+      "sport": "ski",
+      "source": "garmin",
+      "garminId": "21584258422",
+      "durationMin": 150.4,
+      "distanceMi": 8.9,
+      "calories": 913
+    },
+    {
+      "id": "garmin-21405153311",
+      "date": "2025-12-31",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21405153311",
+      "durationMin": 36.1,
+      "distanceMi": null,
+      "calories": 453
+    },
+    {
+      "id": "garmin-21396139919",
+      "date": "2025-12-30",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21396139919",
+      "durationMin": 41.8,
+      "distanceMi": null,
+      "calories": 314
+    },
+    {
+      "id": "garmin-21385483688",
+      "date": "2025-12-29",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21385483688",
+      "durationMin": 13.4,
+      "distanceMi": 1.5,
+      "calories": 168
+    },
+    {
+      "id": "garmin-21385349322",
+      "date": "2025-12-29",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "21385349322",
+      "durationMin": 49.1,
+      "distanceMi": null,
+      "calories": 447
+    },
+    {
+      "id": "garmin-21377070377",
+      "date": "2025-12-28",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21377070377",
+      "durationMin": 11.7,
+      "distanceMi": 1.37,
+      "calories": 142
+    },
+    {
+      "id": "garmin-21377070322",
+      "date": "2025-12-28",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21377070322",
+      "durationMin": 48.6,
+      "distanceMi": null,
+      "calories": 426
+    },
+    {
+      "id": "garmin-21343197398",
+      "date": "2025-12-24",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21343197398",
+      "durationMin": 31.3,
+      "distanceMi": 3.39,
+      "calories": 407
+    },
+    {
+      "id": "garmin-21318743542",
+      "date": "2025-12-21",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21318743542",
+      "durationMin": 5.0,
+      "distanceMi": null,
+      "calories": 75
+    },
+    {
+      "id": "garmin-21318720135",
+      "date": "2025-12-21",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21318720135",
+      "durationMin": 17.3,
+      "distanceMi": 2.01,
+      "calories": 253
+    },
+    {
+      "id": "garmin-21318631918",
+      "date": "2025-12-21",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "21318631918",
+      "durationMin": 6.6,
+      "distanceMi": null,
+      "calories": 96
+    },
+    {
+      "id": "garmin-21318596845",
+      "date": "2025-12-21",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21318596845",
+      "durationMin": 16.1,
+      "distanceMi": null,
+      "calories": 174
+    },
+    {
+      "id": "garmin-21293976595",
+      "date": "2025-12-18",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21293976595",
+      "durationMin": 31.2,
+      "distanceMi": null,
+      "calories": 380
+    },
+    {
+      "id": "garmin-21289737585",
+      "date": "2025-12-18",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21289737585",
+      "durationMin": 9.3,
+      "distanceMi": 1.04,
+      "calories": 126
+    },
+    {
+      "id": "garmin-21289649424",
+      "date": "2025-12-18",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21289649424",
+      "durationMin": 9.9,
+      "distanceMi": null,
+      "calories": 133
+    },
+    {
+      "id": "garmin-21281581588",
+      "date": "2025-12-17",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21281581588",
+      "durationMin": 66.0,
+      "distanceMi": null,
+      "calories": 472
+    },
+    {
+      "id": "garmin-21277096820",
+      "date": "2025-12-16",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21277096820",
+      "durationMin": 89.4,
+      "distanceMi": 5.95,
+      "calories": 812
+    },
+    {
+      "id": "garmin-21263646277",
+      "date": "2025-12-15",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21263646277",
+      "durationMin": 30.2,
+      "distanceMi": null,
+      "calories": 437
+    },
+    {
+      "id": "garmin-21263426063",
+      "date": "2025-12-15",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21263426063",
+      "durationMin": 40.6,
+      "distanceMi": null,
+      "calories": 433
+    },
+    {
+      "id": "garmin-21256600871",
+      "date": "2025-12-14",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21256600871",
+      "durationMin": 30.5,
+      "distanceMi": 3.51,
+      "calories": 413
+    },
+    {
+      "id": "garmin-21256253244",
+      "date": "2025-12-14",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21256253244",
+      "durationMin": 47.9,
+      "distanceMi": null,
+      "calories": 617
+    },
+    {
+      "id": "garmin-21255054008",
+      "date": "2025-12-13",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21255054008",
+      "durationMin": 10.2,
+      "distanceMi": null,
+      "calories": 154
+    },
+    {
+      "id": "garmin-21255052789",
+      "date": "2025-12-13",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "21255052789",
+      "durationMin": 9.3,
+      "distanceMi": null,
+      "calories": 127
+    },
+    {
+      "id": "garmin-21255051383",
+      "date": "2025-12-13",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21255051383",
+      "durationMin": 46.8,
+      "distanceMi": null,
+      "calories": 413
+    },
+    {
+      "id": "garmin-21255048701",
+      "date": "2025-12-12",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21255048701",
+      "durationMin": 5.3,
+      "distanceMi": null,
+      "calories": 77
+    },
+    {
+      "id": "garmin-21255047155",
+      "date": "2025-12-12",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21255047155",
+      "durationMin": 25.1,
+      "distanceMi": 3.07,
+      "calories": 339
+    },
+    {
+      "id": "garmin-21229256221",
+      "date": "2025-12-11",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21229256221",
+      "durationMin": 55.1,
+      "distanceMi": null,
+      "calories": 670
+    },
+    {
+      "id": "garmin-21220175538",
+      "date": "2025-12-10",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21220175538",
+      "durationMin": 10.3,
+      "distanceMi": null,
+      "calories": 152
+    },
+    {
+      "id": "garmin-21220081728",
+      "date": "2025-12-10",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21220081728",
+      "durationMin": 17.3,
+      "distanceMi": 1.99,
+      "calories": 196
+    },
+    {
+      "id": "garmin-21219928514",
+      "date": "2025-12-10",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21219928514",
+      "durationMin": 28.3,
+      "distanceMi": null,
+      "calories": 287
+    },
+    {
+      "id": "garmin-21219662242",
+      "date": "2025-12-10",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21219662242",
+      "durationMin": 13.8,
+      "distanceMi": null,
+      "calories": 109
+    },
+    {
+      "id": "garmin-21175020823",
+      "date": "2025-12-05",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21175020823",
+      "durationMin": 30.9,
+      "distanceMi": 2.96,
+      "calories": 391
+    },
+    {
+      "id": "garmin-21174784113",
+      "date": "2025-12-05",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21174784113",
+      "durationMin": 36.2,
+      "distanceMi": null,
+      "calories": 374
+    },
+    {
+      "id": "garmin-21133706917",
+      "date": "2025-11-30",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "21133706917",
+      "durationMin": 10.1,
+      "distanceMi": null,
+      "calories": 147
+    },
+    {
+      "id": "garmin-21133624920",
+      "date": "2025-11-30",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21133624920",
+      "durationMin": 19.6,
+      "distanceMi": 2.39,
+      "calories": 294
+    },
+    {
+      "id": "garmin-21133458290",
+      "date": "2025-11-30",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21133458290",
+      "durationMin": 49.2,
+      "distanceMi": null,
+      "calories": 538
+    },
+    {
+      "id": "garmin-21126678278",
+      "date": "2025-11-29",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21126678278",
+      "durationMin": 45.1,
+      "distanceMi": null,
+      "calories": 569
+    },
+    {
+      "id": "garmin-21115471393",
+      "date": "2025-11-28",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21115471393",
+      "durationMin": 62.3,
+      "distanceMi": null,
+      "calories": 543
+    },
+    {
+      "id": "garmin-21105270477",
+      "date": "2025-11-27",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21105270477",
+      "durationMin": 21.6,
+      "distanceMi": 2.99,
+      "calories": 320
+    },
+    {
+      "id": "garmin-21095459483",
+      "date": "2025-11-26",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21095459483",
+      "durationMin": 65.5,
+      "distanceMi": null,
+      "calories": 507
+    },
+    {
+      "id": "garmin-21085998793",
+      "date": "2025-11-25",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21085998793",
+      "durationMin": 58.7,
+      "distanceMi": null,
+      "calories": 602
+    },
+    {
+      "id": "garmin-21077718862",
+      "date": "2025-11-24",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21077718862",
+      "durationMin": 16.2,
+      "distanceMi": 2.08,
+      "calories": 236
+    },
+    {
+      "id": "garmin-21059759806",
+      "date": "2025-11-22",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21059759806",
+      "durationMin": 45.3,
+      "distanceMi": null,
+      "calories": 589
+    },
+    {
+      "id": "garmin-21051098981",
+      "date": "2025-11-21",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21051098981",
+      "durationMin": 13.4,
+      "distanceMi": 1.36,
+      "calories": 173
+    },
+    {
+      "id": "garmin-21051098402",
+      "date": "2025-11-21",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21051098402",
+      "durationMin": 22.1,
+      "distanceMi": 3.16,
+      "calories": 360
+    },
+    {
+      "id": "garmin-21051097661",
+      "date": "2025-11-21",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21051097661",
+      "durationMin": 13.8,
+      "distanceMi": 1.44,
+      "calories": 168
+    },
+    {
+      "id": "garmin-21042675637",
+      "date": "2025-11-20",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "21042675637",
+      "durationMin": 30.5,
+      "distanceMi": null,
+      "calories": 415
+    },
+    {
+      "id": "garmin-21007726881",
+      "date": "2025-11-16",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "21007726881",
+      "durationMin": 30.9,
+      "distanceMi": 3.56,
+      "calories": 423
+    },
+    {
+      "id": "garmin-21007176096",
+      "date": "2025-11-16",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21007176096",
+      "durationMin": 2.3,
+      "distanceMi": null,
+      "calories": 26
+    },
+    {
+      "id": "garmin-21007136831",
+      "date": "2025-11-16",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "21007136831",
+      "durationMin": 16.3,
+      "distanceMi": null,
+      "calories": 157
+    },
+    {
+      "id": "garmin-20997803166",
+      "date": "2025-11-15",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "20997803166",
+      "durationMin": 15.3,
+      "distanceMi": null,
+      "calories": 255
+    },
+    {
+      "id": "garmin-20997594526",
+      "date": "2025-11-15",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "20997594526",
+      "durationMin": 46.1,
+      "distanceMi": null,
+      "calories": 490
+    },
+    {
+      "id": "garmin-20977287494",
+      "date": "2025-11-13",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20977287494",
+      "durationMin": 46.9,
+      "distanceMi": null,
+      "calories": 540
+    },
+    {
+      "id": "garmin-20967556485",
+      "date": "2025-11-12",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "20967556485",
+      "durationMin": 10.1,
+      "distanceMi": null,
+      "calories": 145
+    },
+    {
+      "id": "garmin-20967462263",
+      "date": "2025-11-12",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20967462263",
+      "durationMin": 31.2,
+      "distanceMi": null,
+      "calories": 283
+    },
+    {
+      "id": "garmin-20967129783",
+      "date": "2025-11-12",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20967129783",
+      "durationMin": 31.3,
+      "distanceMi": 3.35,
+      "calories": 389
+    },
+    {
+      "id": "garmin-20966642848",
+      "date": "2025-11-10",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "20966642848",
+      "durationMin": 105.4,
+      "distanceMi": 0.3,
+      "calories": 1123
+    },
+    {
+      "id": "garmin-20966640777",
+      "date": "2025-11-10",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20966640777",
+      "durationMin": 45.1,
+      "distanceMi": null,
+      "calories": 624
+    },
+    {
+      "id": "garmin-20940235203",
+      "date": "2025-11-09",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "20940235203",
+      "durationMin": 22.9,
+      "distanceMi": null,
+      "calories": 291
+    },
+    {
+      "id": "garmin-20939957507",
+      "date": "2025-11-09",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20939957507",
+      "durationMin": 32.7,
+      "distanceMi": 3.69,
+      "calories": 443
+    },
+    {
+      "id": "garmin-20930241623",
+      "date": "2025-11-08",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20930241623",
+      "durationMin": 29.8,
+      "distanceMi": null,
+      "calories": 317
+    },
+    {
+      "id": "garmin-20929537516",
+      "date": "2025-11-08",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20929537516",
+      "durationMin": 60.4,
+      "distanceMi": null,
+      "calories": 789
+    },
+    {
+      "id": "garmin-20918757524",
+      "date": "2025-11-07",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20918757524",
+      "durationMin": 25.4,
+      "distanceMi": 2.75,
+      "calories": 295
+    },
+    {
+      "id": "garmin-20899586242",
+      "date": "2025-11-05",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20899586242",
+      "durationMin": 31.4,
+      "distanceMi": null,
+      "calories": 417
+    },
+    {
+      "id": "garmin-20805493112",
+      "date": "2025-10-26",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20805493112",
+      "durationMin": 10.2,
+      "distanceMi": 1.18,
+      "calories": 129
+    },
+    {
+      "id": "garmin-20805398920",
+      "date": "2025-10-26",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "20805398920",
+      "durationMin": 5.5,
+      "distanceMi": null,
+      "calories": 81
+    },
+    {
+      "id": "garmin-20805344259",
+      "date": "2025-10-26",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20805344259",
+      "durationMin": 31.2,
+      "distanceMi": null,
+      "calories": 327
+    },
+    {
+      "id": "garmin-20793764240",
+      "date": "2025-10-25",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20793764240",
+      "durationMin": 45.6,
+      "distanceMi": null,
+      "calories": 667
+    },
+    {
+      "id": "garmin-20656950872",
+      "date": "2025-10-11",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "20656950872",
+      "durationMin": 268.5,
+      "distanceMi": 8.07,
+      "calories": 1690
+    },
+    {
+      "id": "garmin-20618108500",
+      "date": "2025-10-07",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20618108500",
+      "durationMin": 152.2,
+      "distanceMi": 22.69,
+      "calories": 993
+    },
+    {
+      "id": "garmin-20591198160",
+      "date": "2025-10-04",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20591198160",
+      "durationMin": 37.1,
+      "distanceMi": 4.14,
+      "calories": 481
+    },
+    {
+      "id": "garmin-20566972111",
+      "date": "2025-10-02",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20566972111",
+      "durationMin": 39.6,
+      "distanceMi": 4.54,
+      "calories": 510
+    },
+    {
+      "id": "garmin-20556590486",
+      "date": "2025-10-01",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20556590486",
+      "durationMin": 50.4,
+      "distanceMi": null,
+      "calories": 456
+    },
+    {
+      "id": "garmin-20545582655",
+      "date": "2025-09-30",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20545582655",
+      "durationMin": 11.8,
+      "distanceMi": 1.24,
+      "calories": 145
+    },
+    {
+      "id": "garmin-20545427555",
+      "date": "2025-09-30",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20545427555",
+      "durationMin": 19.0,
+      "distanceMi": 2.03,
+      "calories": 248
+    },
+    {
+      "id": "garmin-20542200287",
+      "date": "2025-09-29",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20542200287",
+      "durationMin": 30.1,
+      "distanceMi": 3.37,
+      "calories": 357
+    },
+    {
+      "id": "garmin-20517781080",
+      "date": "2025-09-27",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20517781080",
+      "durationMin": 75.2,
+      "distanceMi": null,
+      "calories": 1158
+    },
+    {
+      "id": "garmin-20495482379",
+      "date": "2025-09-25",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20495482379",
+      "durationMin": 33.2,
+      "distanceMi": 3.6,
+      "calories": 406
+    },
+    {
+      "id": "garmin-20490898860",
+      "date": "2025-09-24",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20490898860",
+      "durationMin": 34.1,
+      "distanceMi": null,
+      "calories": 315
+    },
+    {
+      "id": "garmin-20475407336",
+      "date": "2025-09-23",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20475407336",
+      "durationMin": 55.4,
+      "distanceMi": null,
+      "calories": 713
+    },
+    {
+      "id": "garmin-20457039265",
+      "date": "2025-09-21",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20457039265",
+      "durationMin": 52.1,
+      "distanceMi": 6.51,
+      "calories": 750
+    },
+    {
+      "id": "garmin-20446115303",
+      "date": "2025-09-20",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20446115303",
+      "durationMin": 30.3,
+      "distanceMi": null,
+      "calories": 356
+    },
+    {
+      "id": "garmin-20434019661",
+      "date": "2025-09-19",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20434019661",
+      "durationMin": 43.5,
+      "distanceMi": 4.4,
+      "calories": 502
+    },
+    {
+      "id": "garmin-20424276516",
+      "date": "2025-09-18",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20424276516",
+      "durationMin": 42.7,
+      "distanceMi": null,
+      "calories": 314
+    },
+    {
+      "id": "garmin-20413795833",
+      "date": "2025-09-17",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20413795833",
+      "durationMin": 29.2,
+      "distanceMi": 3.57,
+      "calories": 389
+    },
+    {
+      "id": "garmin-20413456235",
+      "date": "2025-09-17",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20413456235",
+      "durationMin": 42.3,
+      "distanceMi": null,
+      "calories": 479
+    },
+    {
+      "id": "garmin-20402898778",
+      "date": "2025-09-16",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20402898778",
+      "durationMin": 36.6,
+      "distanceMi": 4.02,
+      "calories": 404
+    },
+    {
+      "id": "garmin-20392591792",
+      "date": "2025-09-15",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20392591792",
+      "durationMin": 44.8,
+      "distanceMi": null,
+      "calories": 544
+    },
+    {
+      "id": "garmin-20384091886",
+      "date": "2025-09-14",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20384091886",
+      "durationMin": 69.9,
+      "distanceMi": 7.52,
+      "calories": 856
+    },
+    {
+      "id": "garmin-20376679027",
+      "date": "2025-09-13",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20376679027",
+      "durationMin": 32.0,
+      "distanceMi": null,
+      "calories": 409
+    },
+    {
+      "id": "garmin-20375835196",
+      "date": "2025-09-13",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20375835196",
+      "durationMin": 72.3,
+      "distanceMi": null,
+      "calories": 471
+    },
+    {
+      "id": "garmin-20366944700",
+      "date": "2025-09-12",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20366944700",
+      "durationMin": 29.8,
+      "distanceMi": 3.77,
+      "calories": 399
+    },
+    {
+      "id": "garmin-20362205518",
+      "date": "2025-09-12",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20362205518",
+      "durationMin": 60.7,
+      "distanceMi": null,
+      "calories": 685
+    },
+    {
+      "id": "garmin-20357767433",
+      "date": "2025-09-11",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20357767433",
+      "durationMin": 46.0,
+      "distanceMi": null,
+      "calories": 533
+    },
+    {
+      "id": "garmin-20352109385",
+      "date": "2025-09-11",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20352109385",
+      "durationMin": 25.5,
+      "distanceMi": 2.64,
+      "calories": 330
+    },
+    {
+      "id": "garmin-20341163464",
+      "date": "2025-09-10",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20341163464",
+      "durationMin": 68.9,
+      "distanceMi": null,
+      "calories": 824
+    },
+    {
+      "id": "garmin-20325609762",
+      "date": "2025-09-08",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20325609762",
+      "durationMin": 52.2,
+      "distanceMi": null,
+      "calories": 392
+    },
+    {
+      "id": "garmin-20319343758",
+      "date": "2025-09-08",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20319343758",
+      "durationMin": 42.2,
+      "distanceMi": 4.6,
+      "calories": 520
+    },
+    {
+      "id": "garmin-20315861874",
+      "date": "2025-09-07",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20315861874",
+      "durationMin": 29.1,
+      "distanceMi": null,
+      "calories": 266
+    },
+    {
+      "id": "garmin-20315861740",
+      "date": "2025-09-07",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20315861740",
+      "durationMin": 36.7,
+      "distanceMi": null,
+      "calories": 426
+    },
+    {
+      "id": "garmin-20309402750",
+      "date": "2025-09-07",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20309402750",
+      "durationMin": 52.0,
+      "distanceMi": 6.51,
+      "calories": 726
+    },
+    {
+      "id": "garmin-20298118586",
+      "date": "2025-09-06",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20298118586",
+      "durationMin": 30.0,
+      "distanceMi": 3.01,
+      "calories": 335
+    },
+    {
+      "id": "garmin-20288674453",
+      "date": "2025-09-05",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20288674453",
+      "durationMin": 63.0,
+      "distanceMi": null,
+      "calories": 834
+    },
+    {
+      "id": "garmin-20280814003",
+      "date": "2025-09-04",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20280814003",
+      "durationMin": 30.7,
+      "distanceMi": null,
+      "calories": 306
+    },
+    {
+      "id": "garmin-20280218207",
+      "date": "2025-09-04",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20280218207",
+      "durationMin": 24.1,
+      "distanceMi": 2.6,
+      "calories": 292
+    },
+    {
+      "id": "garmin-20271934100",
+      "date": "2025-09-03",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "20271934100",
+      "durationMin": 41.2,
+      "distanceMi": null,
+      "calories": 466
+    },
+    {
+      "id": "garmin-20267173073",
+      "date": "2025-09-03",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20267173073",
+      "durationMin": 34.0,
+      "distanceMi": 4.09,
+      "calories": 468
+    },
+    {
+      "id": "garmin-20260968258",
+      "date": "2025-09-02",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20260968258",
+      "durationMin": 45.4,
+      "distanceMi": null,
+      "calories": 543
+    },
+    {
+      "id": "garmin-20260550886",
+      "date": "2025-09-02",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20260550886",
+      "durationMin": 42.0,
+      "distanceMi": null,
+      "calories": 331
+    },
+    {
+      "id": "garmin-20259785252",
+      "date": "2025-09-02",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20259785252",
+      "durationMin": 18.0,
+      "distanceMi": null,
+      "calories": 153
+    },
+    {
+      "id": "garmin-20245895201",
+      "date": "2025-09-01",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20245895201",
+      "durationMin": 43.1,
+      "distanceMi": 4.71,
+      "calories": 541
+    },
+    {
+      "id": "garmin-20237372330",
+      "date": "2025-08-31",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20237372330",
+      "durationMin": 49.0,
+      "distanceMi": 5.4,
+      "calories": 628
+    },
+    {
+      "id": "garmin-20226169683",
+      "date": "2025-08-30",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20226169683",
+      "durationMin": 29.8,
+      "distanceMi": null,
+      "calories": 398
+    },
+    {
+      "id": "garmin-20219313854",
+      "date": "2025-08-29",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20219313854",
+      "durationMin": 30.0,
+      "distanceMi": null,
+      "calories": 353
+    },
+    {
+      "id": "garmin-20218934271",
+      "date": "2025-08-29",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20218934271",
+      "durationMin": 40.4,
+      "distanceMi": 4.05,
+      "calories": 495
+    },
+    {
+      "id": "garmin-20209965599",
+      "date": "2025-08-28",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20209965599",
+      "durationMin": 23.8,
+      "distanceMi": 2.55,
+      "calories": 293
+    },
+    {
+      "id": "garmin-20200100461",
+      "date": "2025-08-27",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20200100461",
+      "durationMin": 67.4,
+      "distanceMi": null,
+      "calories": 500
+    },
+    {
+      "id": "garmin-20199657964",
+      "date": "2025-08-27",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20199657964",
+      "durationMin": 35.2,
+      "distanceMi": 4.3,
+      "calories": 482
+    },
+    {
+      "id": "garmin-20189195338",
+      "date": "2025-08-26",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20189195338",
+      "durationMin": 60.4,
+      "distanceMi": null,
+      "calories": 690
+    },
+    {
+      "id": "garmin-20177458309",
+      "date": "2025-08-25",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20177458309",
+      "durationMin": 32.7,
+      "distanceMi": null,
+      "calories": 225
+    },
+    {
+      "id": "garmin-20177127855",
+      "date": "2025-08-25",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20177127855",
+      "durationMin": 31.8,
+      "distanceMi": 3.58,
+      "calories": 405
+    },
+    {
+      "id": "garmin-20173278791",
+      "date": "2025-08-24",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20173278791",
+      "durationMin": 39.3,
+      "distanceMi": 4.56,
+      "calories": 528
+    },
+    {
+      "id": "garmin-20173277548",
+      "date": "2025-08-23",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20173277548",
+      "durationMin": 13.7,
+      "distanceMi": null,
+      "calories": 146
+    },
+    {
+      "id": "garmin-20173277069",
+      "date": "2025-08-23",
+      "sport": "other",
+      "source": "garmin",
+      "garminId": "20173277069",
+      "durationMin": 4.2,
+      "distanceMi": 0.05,
+      "calories": 61
+    },
+    {
+      "id": "garmin-20173276588",
+      "date": "2025-08-23",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20173276588",
+      "durationMin": 26.1,
+      "distanceMi": 2.86,
+      "calories": 330
+    },
+    {
+      "id": "garmin-20173275792",
+      "date": "2025-08-22",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20173275792",
+      "durationMin": 49.4,
+      "distanceMi": null,
+      "calories": 399
+    },
+    {
+      "id": "garmin-20173275067",
+      "date": "2025-08-22",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20173275067",
+      "durationMin": 31.0,
+      "distanceMi": 3.62,
+      "calories": 413
+    },
+    {
+      "id": "garmin-20132431210",
+      "date": "2025-08-21",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20132431210",
+      "durationMin": 27.7,
+      "distanceMi": null,
+      "calories": 220
+    },
+    {
+      "id": "garmin-20125231256",
+      "date": "2025-08-20",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20125231256",
+      "durationMin": 51.8,
+      "distanceMi": null,
+      "calories": 614
+    },
+    {
+      "id": "garmin-20124108467",
+      "date": "2025-08-20",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20124108467",
+      "durationMin": 33.5,
+      "distanceMi": 3.95,
+      "calories": 455
+    },
+    {
+      "id": "garmin-20114504011",
+      "date": "2025-08-19",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20114504011",
+      "durationMin": 33.3,
+      "distanceMi": 3.62,
+      "calories": 404
+    },
+    {
+      "id": "garmin-20102818700",
+      "date": "2025-08-18",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20102818700",
+      "durationMin": 61.0,
+      "distanceMi": 19.8,
+      "calories": 747
+    },
+    {
+      "id": "garmin-20102197433",
+      "date": "2025-08-18",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20102197433",
+      "durationMin": 46.7,
+      "distanceMi": null,
+      "calories": 345
+    },
+    {
+      "id": "garmin-20089625229",
+      "date": "2025-08-17",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20089625229",
+      "durationMin": 61.8,
+      "distanceMi": null,
+      "calories": 270
+    },
+    {
+      "id": "garmin-20087655479",
+      "date": "2025-08-17",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20087655479",
+      "durationMin": 49.2,
+      "distanceMi": 5.33,
+      "calories": 609
+    },
+    {
+      "id": "garmin-20077924973",
+      "date": "2025-08-16",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20077924973",
+      "durationMin": 14.1,
+      "distanceMi": 1.68,
+      "calories": 192
+    },
+    {
+      "id": "garmin-20077575974",
+      "date": "2025-08-16",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20077575974",
+      "durationMin": 170.0,
+      "distanceMi": 40.78,
+      "calories": 1276
+    },
+    {
+      "id": "garmin-20070523361",
+      "date": "2025-08-15",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20070523361",
+      "durationMin": 36.9,
+      "distanceMi": 4.51,
+      "calories": 494
+    },
+    {
+      "id": "garmin-20066307533",
+      "date": "2025-08-15",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "20066307533",
+      "durationMin": 46.4,
+      "distanceMi": 1.1,
+      "calories": 394
+    },
+    {
+      "id": "garmin-20061395964",
+      "date": "2025-08-14",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20061395964",
+      "durationMin": 61.2,
+      "distanceMi": 19.1,
+      "calories": 721
+    },
+    {
+      "id": "garmin-20050597173",
+      "date": "2025-08-13",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20050597173",
+      "durationMin": 49.8,
+      "distanceMi": null,
+      "calories": 310
+    },
+    {
+      "id": "garmin-20045550146",
+      "date": "2025-08-13",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20045550146",
+      "durationMin": 44.2,
+      "distanceMi": 4.79,
+      "calories": 552
+    },
+    {
+      "id": "garmin-20039569192",
+      "date": "2025-08-12",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "20039569192",
+      "durationMin": 8.5,
+      "distanceMi": null,
+      "calories": 102
+    },
+    {
+      "id": "garmin-20039501947",
+      "date": "2025-08-12",
+      "sport": "other",
+      "source": "garmin",
+      "garminId": "20039501947",
+      "durationMin": 5.2,
+      "distanceMi": 0.04,
+      "calories": 48
+    },
+    {
+      "id": "garmin-20039462486",
+      "date": "2025-08-12",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "20039462486",
+      "durationMin": 10.2,
+      "distanceMi": null,
+      "calories": 123
+    },
+    {
+      "id": "garmin-20039387272",
+      "date": "2025-08-12",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20039387272",
+      "durationMin": 17.3,
+      "distanceMi": null,
+      "calories": 134
+    },
+    {
+      "id": "garmin-20033912008",
+      "date": "2025-08-12",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20033912008",
+      "durationMin": 61.3,
+      "distanceMi": 18.5,
+      "calories": 587
+    },
+    {
+      "id": "garmin-20028071151",
+      "date": "2025-08-11",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "20028071151",
+      "durationMin": 31.0,
+      "distanceMi": 3.38,
+      "calories": 388
+    },
+    {
+      "id": "garmin-20022632048",
+      "date": "2025-08-11",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "20022632048",
+      "durationMin": 31.0,
+      "distanceMi": null,
+      "calories": 188
+    },
+    {
+      "id": "garmin-20022012930",
+      "date": "2025-08-11",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "20022012930",
+      "durationMin": 66.5,
+      "distanceMi": 1.45,
+      "calories": 585
+    },
+    {
+      "id": "garmin-20017584100",
+      "date": "2025-08-10",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "20017584100",
+      "durationMin": 32.3,
+      "distanceMi": null,
+      "calories": 428
+    },
+    {
+      "id": "garmin-20013692571",
+      "date": "2025-08-10",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "20013692571",
+      "durationMin": 81.5,
+      "distanceMi": 0.32,
+      "calories": 901
+    },
+    {
+      "id": "garmin-19996233163",
+      "date": "2025-08-08",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19996233163",
+      "durationMin": 45.4,
+      "distanceMi": 6.02,
+      "calories": 675
+    },
+    {
+      "id": "garmin-19981220442",
+      "date": "2025-08-07",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19981220442",
+      "durationMin": 45.0,
+      "distanceMi": 13.5,
+      "calories": 476
+    },
+    {
+      "id": "garmin-19968569258",
+      "date": "2025-08-06",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19968569258",
+      "durationMin": 42.7,
+      "distanceMi": 4.58,
+      "calories": 527
+    },
+    {
+      "id": "garmin-19964147326",
+      "date": "2025-08-05",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19964147326",
+      "durationMin": 45.4,
+      "distanceMi": null,
+      "calories": 219
+    },
+    {
+      "id": "garmin-19958137565",
+      "date": "2025-08-05",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19958137565",
+      "durationMin": 70.0,
+      "distanceMi": 24.0,
+      "calories": 766
+    },
+    {
+      "id": "garmin-19952899458",
+      "date": "2025-08-04",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19952899458",
+      "durationMin": 30.1,
+      "distanceMi": 3.43,
+      "calories": 393
+    },
+    {
+      "id": "garmin-19947137734",
+      "date": "2025-08-04",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19947137734",
+      "durationMin": 61.3,
+      "distanceMi": 1.38,
+      "calories": 691
+    },
+    {
+      "id": "garmin-19941993544",
+      "date": "2025-08-03",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19941993544",
+      "durationMin": 221.3,
+      "distanceMi": 50.65,
+      "calories": 1749
+    },
+    {
+      "id": "garmin-19906016610",
+      "date": "2025-07-31",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19906016610",
+      "durationMin": 66.9,
+      "distanceMi": null,
+      "calories": 543
+    },
+    {
+      "id": "garmin-19901088901",
+      "date": "2025-07-30",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "19901088901",
+      "durationMin": 31.6,
+      "distanceMi": 0.4,
+      "calories": 438
+    },
+    {
+      "id": "garmin-19895192604",
+      "date": "2025-07-30",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19895192604",
+      "durationMin": 40.0,
+      "distanceMi": 4.41,
+      "calories": 525
+    },
+    {
+      "id": "garmin-19890057659",
+      "date": "2025-07-29",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19890057659",
+      "durationMin": 32.1,
+      "distanceMi": null,
+      "calories": 373
+    },
+    {
+      "id": "garmin-19889818514",
+      "date": "2025-07-29",
+      "sport": "other",
+      "source": "garmin",
+      "garminId": "19889818514",
+      "durationMin": 4.7,
+      "distanceMi": null,
+      "calories": 49
+    },
+    {
+      "id": "garmin-19889786273",
+      "date": "2025-07-29",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "19889786273",
+      "durationMin": 4.0,
+      "distanceMi": null,
+      "calories": 45
+    },
+    {
+      "id": "garmin-19889760543",
+      "date": "2025-07-29",
+      "sport": "other",
+      "source": "garmin",
+      "garminId": "19889760543",
+      "durationMin": 8.9,
+      "distanceMi": null,
+      "calories": 115
+    },
+    {
+      "id": "garmin-19889687412",
+      "date": "2025-07-29",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "19889687412",
+      "durationMin": 8.4,
+      "distanceMi": null,
+      "calories": 101
+    },
+    {
+      "id": "garmin-19877390643",
+      "date": "2025-07-28",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19877390643",
+      "durationMin": 31.3,
+      "distanceMi": 3.53,
+      "calories": 426
+    },
+    {
+      "id": "garmin-19855585968",
+      "date": "2025-07-26",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19855585968",
+      "durationMin": 46.3,
+      "distanceMi": null,
+      "calories": 267
+    },
+    {
+      "id": "garmin-19848736003",
+      "date": "2025-07-25",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19848736003",
+      "durationMin": 30.8,
+      "distanceMi": null,
+      "calories": 347
+    },
+    {
+      "id": "garmin-19833536913",
+      "date": "2025-07-24",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19833536913",
+      "durationMin": 44.1,
+      "distanceMi": 0.87,
+      "calories": 457
+    },
+    {
+      "id": "garmin-19829113984",
+      "date": "2025-07-23",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "19829113984",
+      "durationMin": 59.1,
+      "distanceMi": null,
+      "calories": 179
+    },
+    {
+      "id": "garmin-19828659675",
+      "date": "2025-07-23",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19828659675",
+      "durationMin": 61.6,
+      "distanceMi": null,
+      "calories": 421
+    },
+    {
+      "id": "garmin-19796385154",
+      "date": "2025-07-20",
+      "sport": "multi_sport",
+      "source": "garmin",
+      "garminId": "19796385154",
+      "durationMin": 329.1,
+      "distanceMi": 71.06,
+      "calories": 3383
+    },
+    {
+      "id": "garmin-19785092626",
+      "date": "2025-07-19",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19785092626",
+      "durationMin": 8.3,
+      "distanceMi": 0.85,
+      "calories": 95
+    },
+    {
+      "id": "garmin-19784264701",
+      "date": "2025-07-19",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19784264701",
+      "durationMin": 22.6,
+      "distanceMi": 1.4,
+      "calories": 252
+    },
+    {
+      "id": "garmin-19776323836",
+      "date": "2025-07-18",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19776323836",
+      "durationMin": 74.3,
+      "distanceMi": 16.33,
+      "calories": 580
+    },
+    {
+      "id": "garmin-19752088782",
+      "date": "2025-07-16",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19752088782",
+      "durationMin": 37.5,
+      "distanceMi": 4.24,
+      "calories": 444
+    },
+    {
+      "id": "garmin-19745314002",
+      "date": "2025-07-15",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19745314002",
+      "durationMin": 80.0,
+      "distanceMi": 17.92,
+      "calories": 600
+    },
+    {
+      "id": "garmin-19734752294",
+      "date": "2025-07-14",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19734752294",
+      "durationMin": 46.3,
+      "distanceMi": 1.01,
+      "calories": 309
+    },
+    {
+      "id": "garmin-19722298084",
+      "date": "2025-07-13",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19722298084",
+      "durationMin": 41.8,
+      "distanceMi": 4.7,
+      "calories": 557
+    },
+    {
+      "id": "garmin-19714925121",
+      "date": "2025-07-12",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19714925121",
+      "durationMin": 97.7,
+      "distanceMi": 22.62,
+      "calories": 806
+    },
+    {
+      "id": "garmin-19714195186",
+      "date": "2025-07-12",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "19714195186",
+      "durationMin": 168.7,
+      "distanceMi": 6.71,
+      "calories": 828
+    },
+    {
+      "id": "garmin-19704469617",
+      "date": "2025-07-11",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19704469617",
+      "durationMin": 21.5,
+      "distanceMi": 0.38,
+      "calories": 225
+    },
+    {
+      "id": "garmin-19704468955",
+      "date": "2025-07-11",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "19704468955",
+      "durationMin": 134.3,
+      "distanceMi": 5.21,
+      "calories": 675
+    },
+    {
+      "id": "garmin-19695108770",
+      "date": "2025-07-10",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19695108770",
+      "durationMin": 90.5,
+      "distanceMi": 20.32,
+      "calories": 843
+    },
+    {
+      "id": "garmin-19684979833",
+      "date": "2025-07-09",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19684979833",
+      "durationMin": 26.9,
+      "distanceMi": 3.0,
+      "calories": 363
+    },
+    {
+      "id": "garmin-19674352602",
+      "date": "2025-07-08",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "19674352602",
+      "durationMin": 49.1,
+      "distanceMi": 0.66,
+      "calories": 754
+    },
+    {
+      "id": "garmin-19668653502",
+      "date": "2025-07-08",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19668653502",
+      "durationMin": 56.5,
+      "distanceMi": 19.0,
+      "calories": 592
+    },
+    {
+      "id": "garmin-19664532736",
+      "date": "2025-07-07",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19664532736",
+      "durationMin": 54.7,
+      "distanceMi": null,
+      "calories": 314
+    },
+    {
+      "id": "garmin-19664532566",
+      "date": "2025-07-07",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19664532566",
+      "durationMin": 58.2,
+      "distanceMi": 1.25,
+      "calories": 575
+    },
+    {
+      "id": "garmin-19652046254",
+      "date": "2025-07-06",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "19652046254",
+      "durationMin": 79.8,
+      "distanceMi": null,
+      "calories": 719
+    },
+    {
+      "id": "garmin-19650362130",
+      "date": "2025-07-06",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19650362130",
+      "durationMin": 34.4,
+      "distanceMi": 3.96,
+      "calories": 450
+    },
+    {
+      "id": "garmin-19649948935",
+      "date": "2025-07-06",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19649948935",
+      "durationMin": 64.3,
+      "distanceMi": 19.6,
+      "calories": 681
+    },
+    {
+      "id": "garmin-19640960458",
+      "date": "2025-07-05",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "19640960458",
+      "durationMin": 75.2,
+      "distanceMi": 2.63,
+      "calories": 924
+    },
+    {
+      "id": "garmin-19630099846",
+      "date": "2025-07-04",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19630099846",
+      "durationMin": 47.5,
+      "distanceMi": 5.31,
+      "calories": 611
+    },
+    {
+      "id": "garmin-19625275282",
+      "date": "2025-07-03",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "19625275282",
+      "durationMin": 68.2,
+      "distanceMi": null,
+      "calories": 289
+    },
+    {
+      "id": "garmin-19619408557",
+      "date": "2025-07-03",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19619408557",
+      "durationMin": 49.1,
+      "distanceMi": 15.6,
+      "calories": 487
+    },
+    {
+      "id": "garmin-19618949135",
+      "date": "2025-07-01",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "19618949135",
+      "durationMin": 33.5,
+      "distanceMi": 0.65,
+      "calories": 508
+    },
+    {
+      "id": "garmin-19618948443",
+      "date": "2025-07-01",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19618948443",
+      "durationMin": 75.7,
+      "distanceMi": 26.0,
+      "calories": 778
+    },
+    {
+      "id": "garmin-19589049737",
+      "date": "2025-06-30",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19589049737",
+      "durationMin": 54.6,
+      "distanceMi": 1.22,
+      "calories": 593
+    },
+    {
+      "id": "garmin-19584281904",
+      "date": "2025-06-29",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19584281904",
+      "durationMin": 66.1,
+      "distanceMi": 6.92,
+      "calories": 808
+    },
+    {
+      "id": "garmin-19582220667",
+      "date": "2025-06-29",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "19582220667",
+      "durationMin": 101.2,
+      "distanceMi": 0.3,
+      "calories": 1028
+    },
+    {
+      "id": "garmin-19572404722",
+      "date": "2025-06-28",
+      "sport": "multi_sport",
+      "source": "garmin",
+      "garminId": "19572404722",
+      "durationMin": 244.0,
+      "distanceMi": 53.74,
+      "calories": 1958
+    },
+    {
+      "id": "garmin-19564172714",
+      "date": "2025-06-27",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19564172714",
+      "durationMin": 60.2,
+      "distanceMi": null,
+      "calories": 428
+    },
+    {
+      "id": "garmin-19560198070",
+      "date": "2025-06-27",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19560198070",
+      "durationMin": 53.5,
+      "distanceMi": 1.19,
+      "calories": 503
+    },
+    {
+      "id": "garmin-19555053753",
+      "date": "2025-06-26",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "19555053753",
+      "durationMin": 5.2,
+      "distanceMi": null,
+      "calories": 56
+    },
+    {
+      "id": "garmin-19555019916",
+      "date": "2025-06-26",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19555019916",
+      "durationMin": 32.3,
+      "distanceMi": null,
+      "calories": 310
+    },
+    {
+      "id": "garmin-19550986379",
+      "date": "2025-06-26",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19550986379",
+      "durationMin": 38.9,
+      "distanceMi": 4.12,
+      "calories": 480
+    },
+    {
+      "id": "garmin-19545569860",
+      "date": "2025-06-25",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19545569860",
+      "durationMin": 47.9,
+      "distanceMi": null,
+      "calories": 313
+    },
+    {
+      "id": "garmin-19536427363",
+      "date": "2025-06-24",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "19536427363",
+      "durationMin": 49.1,
+      "distanceMi": 0.61,
+      "calories": 623
+    },
+    {
+      "id": "garmin-19532027866",
+      "date": "2025-06-24",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19532027866",
+      "durationMin": 62.0,
+      "distanceMi": 21.2,
+      "calories": 579
+    },
+    {
+      "id": "garmin-19525273937",
+      "date": "2025-06-23",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19525273937",
+      "durationMin": 30.4,
+      "distanceMi": 3.34,
+      "calories": 391
+    },
+    {
+      "id": "garmin-19512874049",
+      "date": "2025-06-22",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "19512874049",
+      "durationMin": 60.9,
+      "distanceMi": null,
+      "calories": 203
+    },
+    {
+      "id": "garmin-19512086334",
+      "date": "2025-06-22",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19512086334",
+      "durationMin": 40.1,
+      "distanceMi": null,
+      "calories": 280
+    },
+    {
+      "id": "garmin-19502468169",
+      "date": "2025-06-21",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19502468169",
+      "durationMin": 39.0,
+      "distanceMi": 5.01,
+      "calories": 587
+    },
+    {
+      "id": "garmin-19501917351",
+      "date": "2025-06-21",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19501917351",
+      "durationMin": 189.3,
+      "distanceMi": 45.69,
+      "calories": 1413
+    },
+    {
+      "id": "garmin-19495490025",
+      "date": "2025-06-20",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19495490025",
+      "durationMin": 70.2,
+      "distanceMi": null,
+      "calories": 412
+    },
+    {
+      "id": "garmin-19490959180",
+      "date": "2025-06-20",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19490959180",
+      "durationMin": 52.6,
+      "distanceMi": 1.15,
+      "calories": 555
+    },
+    {
+      "id": "garmin-19482825199",
+      "date": "2025-06-19",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19482825199",
+      "durationMin": 45.1,
+      "distanceMi": 5.53,
+      "calories": 674
+    },
+    {
+      "id": "garmin-19475599829",
+      "date": "2025-06-18",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19475599829",
+      "durationMin": 61.4,
+      "distanceMi": 21.0,
+      "calories": 649
+    },
+    {
+      "id": "garmin-19462439071",
+      "date": "2025-06-17",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19462439071",
+      "durationMin": 32.0,
+      "distanceMi": 4.01,
+      "calories": 473
+    },
+    {
+      "id": "garmin-19457464527",
+      "date": "2025-06-16",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19457464527",
+      "durationMin": 74.0,
+      "distanceMi": 18.74,
+      "calories": 827
+    },
+    {
+      "id": "garmin-19457463360",
+      "date": "2025-06-16",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19457463360",
+      "durationMin": 22.8,
+      "distanceMi": null,
+      "calories": 209
+    },
+    {
+      "id": "garmin-19457463063",
+      "date": "2025-06-16",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19457463063",
+      "durationMin": 29.3,
+      "distanceMi": 0.72,
+      "calories": 366
+    },
+    {
+      "id": "garmin-19457462651",
+      "date": "2025-06-15",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "19457462651",
+      "durationMin": 188.0,
+      "distanceMi": 8.2,
+      "calories": 940
+    },
+    {
+      "id": "garmin-19434622360",
+      "date": "2025-06-14",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19434622360",
+      "durationMin": 40.1,
+      "distanceMi": 4.62,
+      "calories": 532
+    },
+    {
+      "id": "garmin-19434621857",
+      "date": "2025-06-14",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19434621857",
+      "durationMin": 72.6,
+      "distanceMi": 18.36,
+      "calories": 651
+    },
+    {
+      "id": "garmin-19434620914",
+      "date": "2025-06-13",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19434620914",
+      "durationMin": 47.9,
+      "distanceMi": 12.26,
+      "calories": 541
+    },
+    {
+      "id": "garmin-19434620458",
+      "date": "2025-06-13",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19434620458",
+      "durationMin": 55.8,
+      "distanceMi": 1.09,
+      "calories": 516
+    },
+    {
+      "id": "garmin-19434620205",
+      "date": "2025-06-13",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "19434620205",
+      "durationMin": 95.3,
+      "distanceMi": 4.67,
+      "calories": 420
+    },
+    {
+      "id": "garmin-19405844720",
+      "date": "2025-06-11",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19405844720",
+      "durationMin": 8.8,
+      "distanceMi": 1.05,
+      "calories": 110
+    },
+    {
+      "id": "garmin-19405788710",
+      "date": "2025-06-11",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "19405788710",
+      "durationMin": 88.7,
+      "distanceMi": null,
+      "calories": 628
+    },
+    {
+      "id": "garmin-19395658083",
+      "date": "2025-06-10",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "19395658083",
+      "durationMin": 156.9,
+      "distanceMi": 3.93,
+      "calories": 797
+    },
+    {
+      "id": "garmin-19385286040",
+      "date": "2025-06-09",
+      "sport": "walking",
+      "source": "garmin",
+      "garminId": "19385286040",
+      "durationMin": 60.0,
+      "distanceMi": 2.48,
+      "calories": 316
+    },
+    {
+      "id": "garmin-19384218645",
+      "date": "2025-06-09",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "19384218645",
+      "durationMin": 39.3,
+      "distanceMi": 0.33,
+      "calories": 471
+    },
+    {
+      "id": "garmin-19383932225",
+      "date": "2025-06-09",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19383932225",
+      "durationMin": 15.0,
+      "distanceMi": 0.23,
+      "calories": 140
+    },
+    {
+      "id": "garmin-19372115154",
+      "date": "2025-06-08",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19372115154",
+      "durationMin": 7.9,
+      "distanceMi": 0.91,
+      "calories": 97
+    },
+    {
+      "id": "garmin-19372023070",
+      "date": "2025-06-08",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19372023070",
+      "durationMin": 50.2,
+      "distanceMi": null,
+      "calories": 424
+    },
+    {
+      "id": "garmin-19371466155",
+      "date": "2025-06-08",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19371466155",
+      "durationMin": 7.6,
+      "distanceMi": 0.86,
+      "calories": 95
+    },
+    {
+      "id": "garmin-19361962181",
+      "date": "2025-06-07",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19361962181",
+      "durationMin": 34.2,
+      "distanceMi": null,
+      "calories": 167
+    },
+    {
+      "id": "garmin-19361615309",
+      "date": "2025-06-07",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "19361615309",
+      "durationMin": 12.8,
+      "distanceMi": null,
+      "calories": 94
+    },
+    {
+      "id": "garmin-19361091195",
+      "date": "2025-06-07",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19361091195",
+      "durationMin": 17.5,
+      "distanceMi": 2.01,
+      "calories": 244
+    },
+    {
+      "id": "garmin-19361088738",
+      "date": "2025-06-07",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19361088738",
+      "durationMin": 102.3,
+      "distanceMi": 25.02,
+      "calories": 944
+    },
+    {
+      "id": "garmin-19354686314",
+      "date": "2025-06-06",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "19354686314",
+      "durationMin": 82.1,
+      "distanceMi": 3.11,
+      "calories": 461
+    },
+    {
+      "id": "garmin-19354027083",
+      "date": "2025-06-06",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19354027083",
+      "durationMin": 30.8,
+      "distanceMi": 0.58,
+      "calories": 393
+    },
+    {
+      "id": "garmin-19353170425",
+      "date": "2025-06-06",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19353170425",
+      "durationMin": 27.5,
+      "distanceMi": 3.24,
+      "calories": 392
+    },
+    {
+      "id": "garmin-19345741717",
+      "date": "2025-06-05",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19345741717",
+      "durationMin": 104.4,
+      "distanceMi": 27.8,
+      "calories": 916
+    },
+    {
+      "id": "garmin-19323057693",
+      "date": "2025-06-03",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19323057693",
+      "durationMin": 23.8,
+      "distanceMi": 2.65,
+      "calories": 324
+    },
+    {
+      "id": "garmin-19323055689",
+      "date": "2025-06-02",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19323055689",
+      "durationMin": 18.1,
+      "distanceMi": 2.01,
+      "calories": 236
+    },
+    {
+      "id": "garmin-19323052729",
+      "date": "2025-06-01",
+      "sport": "hike",
+      "source": "garmin",
+      "garminId": "19323052729",
+      "durationMin": 158.8,
+      "distanceMi": 6.86,
+      "calories": 849
+    },
+    {
+      "id": "garmin-19291109890",
+      "date": "2025-05-31",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19291109890",
+      "durationMin": 17.8,
+      "distanceMi": 2.06,
+      "calories": 234
+    },
+    {
+      "id": "garmin-19286114914",
+      "date": "2025-05-30",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19286114914",
+      "durationMin": 49.5,
+      "distanceMi": 0.92,
+      "calories": 520
+    },
+    {
+      "id": "garmin-19274116589",
+      "date": "2025-05-29",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19274116589",
+      "durationMin": 25.0,
+      "distanceMi": 3.06,
+      "calories": 311
+    },
+    {
+      "id": "garmin-19262741943",
+      "date": "2025-05-28",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19262741943",
+      "durationMin": 51.5,
+      "distanceMi": null,
+      "calories": 608
+    },
+    {
+      "id": "garmin-19255386467",
+      "date": "2025-05-27",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "19255386467",
+      "durationMin": 33.8,
+      "distanceMi": 0.56,
+      "calories": 531
+    },
+    {
+      "id": "garmin-19242940153",
+      "date": "2025-05-26",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19242940153",
+      "durationMin": 35.3,
+      "distanceMi": 4.01,
+      "calories": 442
+    },
+    {
+      "id": "garmin-19232292605",
+      "date": "2025-05-25",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19232292605",
+      "durationMin": 47.8,
+      "distanceMi": 1.0,
+      "calories": 357
+    },
+    {
+      "id": "garmin-19226270970",
+      "date": "2025-05-24",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19226270970",
+      "durationMin": 264.8,
+      "distanceMi": 57.79,
+      "calories": 1795
+    },
+    {
+      "id": "garmin-19187492211",
+      "date": "2025-05-20",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "19187492211",
+      "durationMin": 30.3,
+      "distanceMi": 0.5,
+      "calories": 409
+    },
+    {
+      "id": "garmin-19181597711",
+      "date": "2025-05-20",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19181597711",
+      "durationMin": 53.8,
+      "distanceMi": 0.98,
+      "calories": 584
+    },
+    {
+      "id": "garmin-19177466157",
+      "date": "2025-05-19",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "19177466157",
+      "durationMin": 48.8,
+      "distanceMi": 0.5,
+      "calories": 645
+    },
+    {
+      "id": "garmin-19171378085",
+      "date": "2025-05-19",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19171378085",
+      "durationMin": 57.5,
+      "distanceMi": null,
+      "calories": 383
+    },
+    {
+      "id": "garmin-19153097255",
+      "date": "2025-05-17",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19153097255",
+      "durationMin": 53.7,
+      "distanceMi": null,
+      "calories": 701
+    },
+    {
+      "id": "garmin-19133012936",
+      "date": "2025-05-15",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19133012936",
+      "durationMin": 5.0,
+      "distanceMi": 0.52,
+      "calories": 62
+    },
+    {
+      "id": "garmin-19132937321",
+      "date": "2025-05-15",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19132937321",
+      "durationMin": 25.4,
+      "distanceMi": null,
+      "calories": 337
+    },
+    {
+      "id": "garmin-19132718207",
+      "date": "2025-05-15",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19132718207",
+      "durationMin": 34.4,
+      "distanceMi": null,
+      "calories": 272
+    },
+    {
+      "id": "garmin-19117441433",
+      "date": "2025-05-13",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "19117441433",
+      "durationMin": 49.5,
+      "distanceMi": 0.62,
+      "calories": 737
+    },
+    {
+      "id": "garmin-19111253933",
+      "date": "2025-05-13",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19111253933",
+      "durationMin": 55.3,
+      "distanceMi": null,
+      "calories": 343
+    },
+    {
+      "id": "garmin-19100418846",
+      "date": "2025-05-12",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19100418846",
+      "durationMin": 56.6,
+      "distanceMi": 0.92,
+      "calories": 540
+    },
+    {
+      "id": "garmin-19091992590",
+      "date": "2025-05-11",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19091992590",
+      "durationMin": 31.4,
+      "distanceMi": null,
+      "calories": 331
+    },
+    {
+      "id": "garmin-19091563143",
+      "date": "2025-05-11",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19091563143",
+      "durationMin": 33.9,
+      "distanceMi": 3.62,
+      "calories": 423
+    },
+    {
+      "id": "garmin-19083337341",
+      "date": "2025-05-10",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "19083337341",
+      "durationMin": 58.3,
+      "distanceMi": 0.65,
+      "calories": 784
+    },
+    {
+      "id": "garmin-19071327860",
+      "date": "2025-05-09",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19071327860",
+      "durationMin": 50.0,
+      "distanceMi": 0.77,
+      "calories": 486
+    },
+    {
+      "id": "garmin-19063747264",
+      "date": "2025-05-08",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "19063747264",
+      "durationMin": 18.2,
+      "distanceMi": 2.08,
+      "calories": 227
+    },
+    {
+      "id": "garmin-19051386580",
+      "date": "2025-05-07",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19051386580",
+      "durationMin": 63.2,
+      "distanceMi": null,
+      "calories": 676
+    },
+    {
+      "id": "garmin-19036336378",
+      "date": "2025-05-05",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19036336378",
+      "durationMin": 53.8,
+      "distanceMi": null,
+      "calories": 303
+    },
+    {
+      "id": "garmin-19031450340",
+      "date": "2025-05-05",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19031450340",
+      "durationMin": 42.4,
+      "distanceMi": 0.77,
+      "calories": 427
+    },
+    {
+      "id": "garmin-19023913785",
+      "date": "2025-05-04",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "19023913785",
+      "durationMin": 113.7,
+      "distanceMi": 0.46,
+      "calories": 1010
+    },
+    {
+      "id": "garmin-19014237559",
+      "date": "2025-05-03",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "19014237559",
+      "durationMin": 47.3,
+      "distanceMi": null,
+      "calories": 490
+    },
+    {
+      "id": "garmin-19014237004",
+      "date": "2025-05-03",
+      "sport": "other",
+      "source": "garmin",
+      "garminId": "19014237004",
+      "durationMin": 22.5,
+      "distanceMi": null,
+      "calories": null
+    },
+    {
+      "id": "garmin-19014236638",
+      "date": "2025-05-02",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "19014236638",
+      "durationMin": 49.2,
+      "distanceMi": 0.72,
+      "calories": 465
+    },
+    {
+      "id": "garmin-19014235942",
+      "date": "2025-05-01",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "19014235942",
+      "durationMin": 60.4,
+      "distanceMi": null,
+      "calories": 455
+    },
+    {
+      "id": "garmin-18981087941",
+      "date": "2025-04-30",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18981087941",
+      "durationMin": 44.8,
+      "distanceMi": null,
+      "calories": 424
+    },
+    {
+      "id": "garmin-18960340510",
+      "date": "2025-04-28",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "18960340510",
+      "durationMin": 47.9,
+      "distanceMi": 0.74,
+      "calories": 431
+    },
+    {
+      "id": "garmin-18954285485",
+      "date": "2025-04-27",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18954285485",
+      "durationMin": 98.0,
+      "distanceMi": 0.33,
+      "calories": 1038
+    },
+    {
+      "id": "garmin-18942645285",
+      "date": "2025-04-26",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18942645285",
+      "durationMin": 40.0,
+      "distanceMi": null,
+      "calories": 349
+    },
+    {
+      "id": "garmin-18941978704",
+      "date": "2025-04-26",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "18941978704",
+      "durationMin": 44.7,
+      "distanceMi": 0.65,
+      "calories": 2927
+    },
+    {
+      "id": "garmin-18921550919",
+      "date": "2025-04-24",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18921550919",
+      "durationMin": 16.0,
+      "distanceMi": null,
+      "calories": 214
+    },
+    {
+      "id": "garmin-18921395957",
+      "date": "2025-04-24",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18921395957",
+      "durationMin": 26.2,
+      "distanceMi": null,
+      "calories": 286
+    },
+    {
+      "id": "garmin-18906759170",
+      "date": "2025-04-22",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "18906759170",
+      "durationMin": 19.6,
+      "distanceMi": 2.04,
+      "calories": 216
+    },
+    {
+      "id": "garmin-18891995974",
+      "date": "2025-04-21",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18891995974",
+      "durationMin": 48.9,
+      "distanceMi": null,
+      "calories": 335
+    },
+    {
+      "id": "garmin-18886873159",
+      "date": "2025-04-20",
+      "sport": "swim",
+      "source": "garmin",
+      "garminId": "18886873159",
+      "durationMin": 40.1,
+      "distanceMi": 0.58,
+      "calories": 286
+    },
+    {
+      "id": "garmin-18883570735",
+      "date": "2025-04-20",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18883570735",
+      "durationMin": 45.3,
+      "distanceMi": null,
+      "calories": 361
+    },
+    {
+      "id": "garmin-18875538366",
+      "date": "2025-04-19",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18875538366",
+      "durationMin": 219.4,
+      "distanceMi": 42.55,
+      "calories": 1483
+    },
+    {
+      "id": "garmin-18863354643",
+      "date": "2025-04-18",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "18863354643",
+      "durationMin": 60.6,
+      "distanceMi": 6.18,
+      "calories": 727
+    },
+    {
+      "id": "garmin-18857849073",
+      "date": "2025-04-17",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18857849073",
+      "durationMin": 15.0,
+      "distanceMi": null,
+      "calories": 130
+    },
+    {
+      "id": "garmin-18843620024",
+      "date": "2025-04-16",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "18843620024",
+      "durationMin": 53.9,
+      "distanceMi": 6.1,
+      "calories": 755
+    },
+    {
+      "id": "garmin-18816573649",
+      "date": "2025-04-13",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18816573649",
+      "durationMin": 6.4,
+      "distanceMi": null,
+      "calories": 87
+    },
+    {
+      "id": "garmin-18816473055",
+      "date": "2025-04-13",
+      "sport": "other",
+      "source": "garmin",
+      "garminId": "18816473055",
+      "durationMin": 3.1,
+      "distanceMi": null,
+      "calories": 41
+    },
+    {
+      "id": "garmin-18816428058",
+      "date": "2025-04-13",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "18816428058",
+      "durationMin": 8.6,
+      "distanceMi": null,
+      "calories": 115
+    },
+    {
+      "id": "garmin-18816315184",
+      "date": "2025-04-13",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18816315184",
+      "durationMin": 15.0,
+      "distanceMi": null,
+      "calories": 196
+    },
+    {
+      "id": "garmin-18816134898",
+      "date": "2025-04-13",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18816134898",
+      "durationMin": 11.1,
+      "distanceMi": null,
+      "calories": 141
+    },
+    {
+      "id": "garmin-18797307221",
+      "date": "2025-04-11",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "18797307221",
+      "durationMin": 30.7,
+      "distanceMi": 3.31,
+      "calories": 407
+    },
+    {
+      "id": "garmin-18787424917",
+      "date": "2025-04-10",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18787424917",
+      "durationMin": 21.9,
+      "distanceMi": null,
+      "calories": 301
+    },
+    {
+      "id": "garmin-18787243529",
+      "date": "2025-04-10",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18787243529",
+      "durationMin": 35.3,
+      "distanceMi": null,
+      "calories": 363
+    },
+    {
+      "id": "garmin-18768043310",
+      "date": "2025-04-08",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "18768043310",
+      "durationMin": 21.2,
+      "distanceMi": 2.29,
+      "calories": 255
+    },
+    {
+      "id": "garmin-18757451118",
+      "date": "2025-04-07",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18757451118",
+      "durationMin": 47.4,
+      "distanceMi": null,
+      "calories": 355
+    },
+    {
+      "id": "garmin-18751857304",
+      "date": "2025-04-06",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18751857304",
+      "durationMin": 72.8,
+      "distanceMi": 1.1,
+      "calories": 876
+    },
+    {
+      "id": "garmin-18742865385",
+      "date": "2025-04-05",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18742865385",
+      "durationMin": 60.6,
+      "distanceMi": 0.15,
+      "calories": 798
+    },
+    {
+      "id": "garmin-18742123468",
+      "date": "2025-04-05",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18742123468",
+      "durationMin": 33.5,
+      "distanceMi": 0.11,
+      "calories": 463
+    },
+    {
+      "id": "garmin-18724846879",
+      "date": "2025-04-03",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18724846879",
+      "durationMin": 56.4,
+      "distanceMi": 0.14,
+      "calories": 651
+    },
+    {
+      "id": "garmin-18715136367",
+      "date": "2025-04-02",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18715136367",
+      "durationMin": 66.8,
+      "distanceMi": 0.22,
+      "calories": 766
+    },
+    {
+      "id": "garmin-18708725456",
+      "date": "2025-04-02",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18708725456",
+      "durationMin": 24.0,
+      "distanceMi": null,
+      "calories": 188
+    },
+    {
+      "id": "garmin-18708511088",
+      "date": "2025-04-02",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18708511088",
+      "durationMin": 25.0,
+      "distanceMi": null,
+      "calories": 318
+    },
+    {
+      "id": "garmin-18694217760",
+      "date": "2025-03-31",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "18694217760",
+      "durationMin": 57.2,
+      "distanceMi": null,
+      "calories": 221
+    },
+    {
+      "id": "garmin-18661797507",
+      "date": "2025-03-28",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "18661797507",
+      "durationMin": 31.8,
+      "distanceMi": 3.37,
+      "calories": 388
+    },
+    {
+      "id": "garmin-18650358537",
+      "date": "2025-03-27",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "18650358537",
+      "durationMin": 27.3,
+      "distanceMi": 3.03,
+      "calories": 324
+    },
+    {
+      "id": "garmin-18625950109",
+      "date": "2025-03-24",
+      "sport": "walking",
+      "source": "garmin",
+      "garminId": "18625950109",
+      "durationMin": 54.2,
+      "distanceMi": 1.96,
+      "calories": 305
+    },
+    {
+      "id": "garmin-18602075392",
+      "date": "2025-03-22",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "18602075392",
+      "durationMin": 29.8,
+      "distanceMi": 2.91,
+      "calories": 342
+    },
+    {
+      "id": "garmin-18582037659",
+      "date": "2025-03-19",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18582037659",
+      "durationMin": 80.0,
+      "distanceMi": 0.24,
+      "calories": 942
+    },
+    {
+      "id": "garmin-18551448773",
+      "date": "2025-03-16",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18551448773",
+      "durationMin": 16.9,
+      "distanceMi": 0.23,
+      "calories": 227
+    },
+    {
+      "id": "garmin-18551447779",
+      "date": "2025-03-16",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18551447779",
+      "durationMin": 83.4,
+      "distanceMi": 0.98,
+      "calories": 1112
+    },
+    {
+      "id": "garmin-18543306922",
+      "date": "2025-03-15",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18543306922",
+      "durationMin": 26.7,
+      "distanceMi": null,
+      "calories": 225
+    },
+    {
+      "id": "garmin-18543306696",
+      "date": "2025-03-15",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18543306696",
+      "durationMin": 27.1,
+      "distanceMi": null,
+      "calories": 363
+    },
+    {
+      "id": "garmin-18526566675",
+      "date": "2025-03-13",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18526566675",
+      "durationMin": 50.1,
+      "distanceMi": 0.14,
+      "calories": 525
+    },
+    {
+      "id": "garmin-18526332711",
+      "date": "2025-03-13",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18526332711",
+      "durationMin": 37.6,
+      "distanceMi": 0.12,
+      "calories": 421
+    },
+    {
+      "id": "garmin-18517707043",
+      "date": "2025-03-12",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18517707043",
+      "durationMin": 81.8,
+      "distanceMi": 0.28,
+      "calories": 629
+    },
+    {
+      "id": "garmin-18506714493",
+      "date": "2025-03-11",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18506714493",
+      "durationMin": 17.0,
+      "distanceMi": null,
+      "calories": 195
+    },
+    {
+      "id": "garmin-18487190689",
+      "date": "2025-03-09",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18487190689",
+      "durationMin": 124.1,
+      "distanceMi": 0.4,
+      "calories": 1158
+    },
+    {
+      "id": "garmin-18475816028",
+      "date": "2025-03-08",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18475816028",
+      "durationMin": 13.4,
+      "distanceMi": 0.09,
+      "calories": 192
+    },
+    {
+      "id": "garmin-18475815522",
+      "date": "2025-03-08",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18475815522",
+      "durationMin": 10.1,
+      "distanceMi": null,
+      "calories": 141
+    },
+    {
+      "id": "garmin-18475815010",
+      "date": "2025-03-08",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18475815010",
+      "durationMin": 31.4,
+      "distanceMi": 0.22,
+      "calories": 422
+    },
+    {
+      "id": "garmin-18468405254",
+      "date": "2025-03-07",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18468405254",
+      "durationMin": 25.2,
+      "distanceMi": null,
+      "calories": 312
+    },
+    {
+      "id": "garmin-18468262973",
+      "date": "2025-03-07",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "18468262973",
+      "durationMin": 10.5,
+      "distanceMi": null,
+      "calories": 143
+    },
+    {
+      "id": "garmin-18468204182",
+      "date": "2025-03-07",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "18468204182",
+      "durationMin": 15.0,
+      "distanceMi": null,
+      "calories": 211
+    },
+    {
+      "id": "garmin-18464132264",
+      "date": "2025-03-07",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18464132264",
+      "durationMin": 55.8,
+      "distanceMi": null,
+      "calories": 479
+    },
+    {
+      "id": "garmin-18455272138",
+      "date": "2025-03-06",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18455272138",
+      "durationMin": 43.3,
+      "distanceMi": null,
+      "calories": 488
+    },
+    {
+      "id": "garmin-18445839314",
+      "date": "2025-03-05",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18445839314",
+      "durationMin": 38.5,
+      "distanceMi": null,
+      "calories": 445
+    },
+    {
+      "id": "garmin-18423251192",
+      "date": "2025-03-02",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18423251192",
+      "durationMin": 64.9,
+      "distanceMi": 1.23,
+      "calories": 909
+    },
+    {
+      "id": "garmin-18423251021",
+      "date": "2025-03-02",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18423251021",
+      "durationMin": 116.3,
+      "distanceMi": 0.26,
+      "calories": 967
+    },
+    {
+      "id": "garmin-18423250803",
+      "date": "2025-03-01",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18423250803",
+      "durationMin": 15.9,
+      "distanceMi": null,
+      "calories": 155
+    },
+    {
+      "id": "garmin-18423250668",
+      "date": "2025-03-01",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18423250668",
+      "durationMin": 14.9,
+      "distanceMi": null,
+      "calories": 215
+    },
+    {
+      "id": "garmin-18423250577",
+      "date": "2025-03-01",
+      "sport": "other",
+      "source": "garmin",
+      "garminId": "18423250577",
+      "durationMin": 10.4,
+      "distanceMi": 0.08,
+      "calories": 147
+    },
+    {
+      "id": "garmin-18423250440",
+      "date": "2025-03-01",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "18423250440",
+      "durationMin": 10.2,
+      "distanceMi": null,
+      "calories": 145
+    },
+    {
+      "id": "garmin-18399958022",
+      "date": "2025-02-28",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "18399958022",
+      "durationMin": 5.6,
+      "distanceMi": null,
+      "calories": 87
+    },
+    {
+      "id": "garmin-18399904837",
+      "date": "2025-02-28",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18399904837",
+      "durationMin": 21.9,
+      "distanceMi": null,
+      "calories": 286
+    },
+    {
+      "id": "garmin-18382260957",
+      "date": "2025-02-26",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18382260957",
+      "durationMin": 44.6,
+      "distanceMi": null,
+      "calories": 446
+    },
+    {
+      "id": "garmin-18358296060",
+      "date": "2025-02-23",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18358296060",
+      "durationMin": 75.6,
+      "distanceMi": 0.21,
+      "calories": 821
+    },
+    {
+      "id": "garmin-18348311537",
+      "date": "2025-02-22",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18348311537",
+      "durationMin": 63.7,
+      "distanceMi": 0.68,
+      "calories": 883
+    },
+    {
+      "id": "garmin-18348310911",
+      "date": "2025-02-22",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18348310911",
+      "durationMin": 5.8,
+      "distanceMi": 0.1,
+      "calories": 99
+    },
+    {
+      "id": "garmin-18340924826",
+      "date": "2025-02-21",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "18340924826",
+      "durationMin": 5.3,
+      "distanceMi": null,
+      "calories": 79
+    },
+    {
+      "id": "garmin-18340897158",
+      "date": "2025-02-21",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "18340897158",
+      "durationMin": 10.4,
+      "distanceMi": null,
+      "calories": 142
+    },
+    {
+      "id": "garmin-18340843119",
+      "date": "2025-02-21",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18340843119",
+      "durationMin": 30.9,
+      "distanceMi": null,
+      "calories": 419
+    },
+    {
+      "id": "garmin-18340692394",
+      "date": "2025-02-21",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "18340692394",
+      "durationMin": 5.6,
+      "distanceMi": null,
+      "calories": 46
+    },
+    {
+      "id": "garmin-18313360475",
+      "date": "2025-02-18",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18313360475",
+      "durationMin": 48.6,
+      "distanceMi": null,
+      "calories": 598
+    },
+    {
+      "id": "garmin-18312853495",
+      "date": "2025-02-18",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "18312853495",
+      "durationMin": 8.1,
+      "distanceMi": 0.43,
+      "calories": 58
+    },
+    {
+      "id": "garmin-18300893735",
+      "date": "2025-02-09",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18300893735",
+      "durationMin": 62.2,
+      "distanceMi": null,
+      "calories": 442
+    },
+    {
+      "id": "garmin-18300893253",
+      "date": "2025-02-09",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18300893253",
+      "durationMin": 63.0,
+      "distanceMi": 0.82,
+      "calories": 784
+    },
+    {
+      "id": "garmin-18300892686",
+      "date": "2025-02-08",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "18300892686",
+      "durationMin": 75.9,
+      "distanceMi": 0.14,
+      "calories": 683
+    },
+    {
+      "id": "garmin-18300892100",
+      "date": "2025-02-08",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18300892100",
+      "durationMin": 57.8,
+      "distanceMi": null,
+      "calories": 526
+    },
+    {
+      "id": "garmin-18300891669",
+      "date": "2025-02-05",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18300891669",
+      "durationMin": 30.8,
+      "distanceMi": null,
+      "calories": 312
+    },
+    {
+      "id": "garmin-18300891133",
+      "date": "2025-02-01",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "18300891133",
+      "durationMin": 25.3,
+      "distanceMi": 2.73,
+      "calories": 332
+    },
+    {
+      "id": "garmin-18300890348",
+      "date": "2025-01-28",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18300890348",
+      "durationMin": 24.9,
+      "distanceMi": null,
+      "calories": 273
+    },
+    {
+      "id": "garmin-18300889967",
+      "date": "2025-01-28",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "18300889967",
+      "durationMin": 6.2,
+      "distanceMi": null,
+      "calories": 81
+    },
+    {
+      "id": "garmin-18300889679",
+      "date": "2025-01-28",
+      "sport": "other",
+      "source": "garmin",
+      "garminId": "18300889679",
+      "durationMin": 4.4,
+      "distanceMi": null,
+      "calories": 64
+    },
+    {
+      "id": "garmin-18300889384",
+      "date": "2025-01-28",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18300889384",
+      "durationMin": 18.3,
+      "distanceMi": null,
+      "calories": 226
+    },
+    {
+      "id": "garmin-18300889008",
+      "date": "2025-01-26",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18300889008",
+      "durationMin": 16.5,
+      "distanceMi": 0.19,
+      "calories": 258
+    },
+    {
+      "id": "garmin-18300888673",
+      "date": "2025-01-26",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18300888673",
+      "durationMin": 71.5,
+      "distanceMi": 0.73,
+      "calories": 856
+    },
+    {
+      "id": "garmin-18300888090",
+      "date": "2025-01-25",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18300888090",
+      "durationMin": 63.5,
+      "distanceMi": null,
+      "calories": 583
+    },
+    {
+      "id": "garmin-18302936601",
+      "date": "2025-01-24",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18302936601",
+      "durationMin": 11.1,
+      "distanceMi": null,
+      "calories": 137
+    },
+    {
+      "id": "garmin-18300883604",
+      "date": "2025-01-24",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "18300883604",
+      "durationMin": 15.1,
+      "distanceMi": null,
+      "calories": 198
+    },
+    {
+      "id": "garmin-18300883116",
+      "date": "2025-01-24",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "18300883116",
+      "durationMin": 60.3,
+      "distanceMi": null,
+      "calories": 212
+    },
+    {
+      "id": "garmin-18300882331",
+      "date": "2025-01-23",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "18300882331",
+      "durationMin": 10.6,
+      "distanceMi": null,
+      "calories": 140
+    },
+    {
+      "id": "garmin-18300881841",
+      "date": "2025-01-23",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18300881841",
+      "durationMin": 16.5,
+      "distanceMi": null,
+      "calories": 188
+    },
+    {
+      "id": "garmin-18300881207",
+      "date": "2025-01-22",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18300881207",
+      "durationMin": 56.5,
+      "distanceMi": null,
+      "calories": 288
+    },
+    {
+      "id": "garmin-18300880264",
+      "date": "2025-01-21",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18300880264",
+      "durationMin": 31.7,
+      "distanceMi": null,
+      "calories": 363
+    },
+    {
+      "id": "garmin-18300879813",
+      "date": "2025-01-20",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18300879813",
+      "durationMin": 86.8,
+      "distanceMi": 1.08,
+      "calories": 1190
+    },
+    {
+      "id": "garmin-18300878501",
+      "date": "2025-01-19",
+      "sport": "pilates",
+      "source": "garmin",
+      "garminId": "18300878501",
+      "durationMin": 60.4,
+      "distanceMi": null,
+      "calories": 506
+    },
+    {
+      "id": "garmin-18300877610",
+      "date": "2025-01-18",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18300877610",
+      "durationMin": 19.8,
+      "distanceMi": null,
+      "calories": 142
+    },
+    {
+      "id": "garmin-18300877045",
+      "date": "2025-01-18",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "18300877045",
+      "durationMin": 5.2,
+      "distanceMi": null,
+      "calories": 62
+    },
+    {
+      "id": "garmin-18300876732",
+      "date": "2025-01-18",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18300876732",
+      "durationMin": 8.7,
+      "distanceMi": null,
+      "calories": 79
+    },
+    {
+      "id": "garmin-18300876410",
+      "date": "2025-01-18",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "18300876410",
+      "durationMin": 11.1,
+      "distanceMi": null,
+      "calories": 152
+    },
+    {
+      "id": "garmin-18300875987",
+      "date": "2025-01-18",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "18300875987",
+      "durationMin": 5.6,
+      "distanceMi": null,
+      "calories": 67
+    },
+    {
+      "id": "garmin-18300875664",
+      "date": "2025-01-18",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18300875664",
+      "durationMin": 95.7,
+      "distanceMi": 0.81,
+      "calories": 1238
+    },
+    {
+      "id": "garmin-18300874712",
+      "date": "2025-01-17",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18300874712",
+      "durationMin": 11.1,
+      "distanceMi": null,
+      "calories": 87
+    },
+    {
+      "id": "garmin-18300874355",
+      "date": "2025-01-17",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "18300874355",
+      "durationMin": 5.5,
+      "distanceMi": null,
+      "calories": 65
+    },
+    {
+      "id": "garmin-18300874035",
+      "date": "2025-01-17",
+      "sport": "other",
+      "source": "garmin",
+      "garminId": "18300874035",
+      "durationMin": 10.3,
+      "distanceMi": null,
+      "calories": 124
+    },
+    {
+      "id": "garmin-18300873625",
+      "date": "2025-01-17",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "18300873625",
+      "durationMin": 16.2,
+      "distanceMi": null,
+      "calories": 224
+    },
+    {
+      "id": "garmin-18300873254",
+      "date": "2025-01-17",
+      "sport": "bike",
+      "source": "garmin",
+      "garminId": "18300873254",
+      "durationMin": 20.1,
+      "distanceMi": null,
+      "calories": 256
+    },
+    {
+      "id": "garmin-18300927836",
+      "date": "2025-01-15",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18300927836",
+      "durationMin": 43.0,
+      "distanceMi": null,
+      "calories": 346
+    },
+    {
+      "id": "garmin-18300872798",
+      "date": "2025-01-14",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "18300872798",
+      "durationMin": 16.3,
+      "distanceMi": 1.0,
+      "calories": 57
+    },
+    {
+      "id": "garmin-18300927373",
+      "date": "2025-01-14",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18300927373",
+      "durationMin": 27.7,
+      "distanceMi": null,
+      "calories": 277
+    },
+    {
+      "id": "garmin-18300872111",
+      "date": "2025-01-14",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "18300872111",
+      "durationMin": 15.7,
+      "distanceMi": null,
+      "calories": 205
+    },
+    {
+      "id": "garmin-18300871697",
+      "date": "2025-01-12",
+      "sport": "basketball",
+      "source": "garmin",
+      "garminId": "18300871697",
+      "durationMin": 103.1,
+      "distanceMi": 0.94,
+      "calories": 1251
+    },
+    {
+      "id": "garmin-18300870549",
+      "date": "2025-01-11",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18300870549",
+      "durationMin": 66.5,
+      "distanceMi": null,
+      "calories": 547
+    },
+    {
+      "id": "garmin-18300869576",
+      "date": "2025-01-10",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18300869576",
+      "durationMin": 10.2,
+      "distanceMi": null,
+      "calories": 96
+    },
+    {
+      "id": "garmin-18300869121",
+      "date": "2025-01-10",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "18300869121",
+      "durationMin": 4.2,
+      "distanceMi": null,
+      "calories": 48
+    },
+    {
+      "id": "garmin-18300868767",
+      "date": "2025-01-10",
+      "sport": "stair_climbing",
+      "source": "garmin",
+      "garminId": "18300868767",
+      "durationMin": 11.1,
+      "distanceMi": null,
+      "calories": 165
+    },
+    {
+      "id": "garmin-18300868428",
+      "date": "2025-01-09",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18300868428",
+      "durationMin": 49.1,
+      "distanceMi": null,
+      "calories": 493
+    },
+    {
+      "id": "garmin-18300867935",
+      "date": "2025-01-08",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "18300867935",
+      "durationMin": 39.1,
+      "distanceMi": null,
+      "calories": 358
+    },
+    {
+      "id": "garmin-18300867410",
+      "date": "2025-01-08",
+      "sport": "indoor_rowing",
+      "source": "garmin",
+      "garminId": "18300867410",
+      "durationMin": 10.4,
+      "distanceMi": null,
+      "calories": 139
+    },
+    {
+      "id": "garmin-18300867072",
+      "date": "2025-01-08",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "18300867072",
+      "durationMin": 13.6,
+      "distanceMi": null,
+      "calories": 159
+    },
+    {
+      "id": "garmin-17939130070",
+      "date": "2025-01-07",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "17939130070",
+      "durationMin": 43.5,
+      "distanceMi": null,
+      "calories": 454
+    },
+    {
+      "id": "garmin-17923703985",
+      "date": "2025-01-05",
+      "sport": "pilates",
+      "source": "garmin",
+      "garminId": "17923703985",
+      "durationMin": 47.8,
+      "distanceMi": null,
+      "calories": 364
+    },
+    {
+      "id": "garmin-17918005409",
+      "date": "2025-01-04",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "17918005409",
+      "durationMin": 84.0,
+      "distanceMi": null,
+      "calories": 718
+    },
+    {
+      "id": "garmin-17904855103",
+      "date": "2025-01-03",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "17904855103",
+      "durationMin": 16.1,
+      "distanceMi": 1.66,
+      "calories": 212
+    },
+    {
+      "id": "garmin-17891957923",
+      "date": "2025-01-01",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "17891957923",
+      "durationMin": 74.7,
+      "distanceMi": null,
+      "calories": 712
+    },
+    {
+      "id": "garmin-17891957512",
+      "date": "2025-01-01",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "17891957512",
+      "durationMin": 10.4,
+      "distanceMi": 1.09,
+      "calories": 116
+    },
+    {
+      "id": "garmin-17883866128",
+      "date": "2024-12-31",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "17883866128",
+      "durationMin": 70.4,
+      "distanceMi": null,
+      "calories": 619
+    },
+    {
+      "id": "garmin-17873974507",
+      "date": "2024-12-30",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "17873974507",
+      "durationMin": 66.2,
+      "distanceMi": null,
+      "calories": 722
+    },
+    {
+      "id": "garmin-17866736346",
+      "date": "2024-12-29",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "17866736346",
+      "durationMin": 77.2,
+      "distanceMi": null,
+      "calories": 658
+    },
+    {
+      "id": "garmin-17858181829",
+      "date": "2024-12-28",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "17858181829",
+      "durationMin": 70.0,
+      "distanceMi": null,
+      "calories": 676
+    },
+    {
+      "id": "garmin-17850838870",
+      "date": "2024-12-27",
+      "sport": "hiit",
+      "source": "garmin",
+      "garminId": "17850838870",
+      "durationMin": 76.1,
+      "distanceMi": null,
+      "calories": 802
+    }
   ]
 }
