@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Field Log</title>
+<title>Activity Tracker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -248,6 +248,9 @@
     border-bottom:1px solid var(--hairline);
   }
   .avg-table th.num, .avg-table td.num{text-align:right;}
+  .avg-table-wrap{overflow-x:auto;}
+  .avg-table th.sortable{cursor:pointer; user-select:none; white-space:nowrap;}
+  .avg-table th.sortable:hover{color:var(--ink);}
   .avg-table td{
     padding:7px 0;
     border-bottom:1px solid var(--hairline);
@@ -294,6 +297,35 @@
     margin:4px 0 0;
   }
 
+  /* ---- Main tabs ---- */
+  .main-tabs{
+    display:flex;
+    gap:24px;
+    border-bottom:1px solid var(--hairline);
+    margin-bottom:28px;
+  }
+  .main-tabs button{
+    font-family:'Bebas Neue', sans-serif;
+    font-size:19px;
+    letter-spacing:0.03em;
+    background:none;
+    border:none;
+    color:var(--ink-soft);
+    padding:6px 2px 10px;
+    cursor:pointer;
+    position:relative;
+  }
+  .main-tabs button.active{color:var(--ink);}
+  .main-tabs button.active::after{
+    content:'';
+    position:absolute;
+    left:0; right:0; bottom:-1px;
+    height:2px;
+    background:var(--ink);
+  }
+  .tab-panel{display:none;}
+  .tab-panel.active{display:block;}
+
   footer{
     text-align:center;
     font-size:12px;
@@ -325,42 +357,63 @@
     </div>
   </header>
 
-  <section>
-    <div class="section-head">
-      <h2>Frequency</h2>
-      <div class="period-toggle" id="periodToggle">
-        <button data-p="7">7d</button>
-        <button data-p="30">30d</button>
-        <button data-p="365">365d</button>
-        <button data-p="all">All</button>
+  <div class="main-tabs" id="mainTabs">
+    <button data-tab="tracking" class="active">Tracking</button>
+    <button data-tab="analysis">Analysis</button>
+  </div>
+
+  <div class="tab-panel active" id="tabTracking">
+
+    <section>
+      <div class="section-head">
+        <h2>Frequency</h2>
+        <div class="period-toggle" id="periodToggle">
+          <button data-p="7">7d</button>
+          <button data-p="30">30d</button>
+          <button data-p="365">365d</button>
+          <button data-p="all">All</button>
+        </div>
       </div>
-    </div>
-    <div id="freqList"></div>
-  </section>
+      <div id="freqList"></div>
+    </section>
 
-  <section>
-    <div class="section-head"><h2>Averages</h2></div>
-    <div id="avgTable"></div>
-  </section>
+    <section>
+      <div class="section-head"><h2>Recent activity</h2></div>
+      <div class="log-list" id="logList"></div>
+      <button class="backdate-toggle" id="backdateToggle">+ add manual entry</button>
+      <div class="backdate-row" id="backdateRow">
+        <select id="backdateSport"></select>
+        <input type="date" id="backdateDate">
+        <input type="number" id="backdateDuration" placeholder="min" min="0" step="1">
+        <input type="number" id="backdateDistance" placeholder="miles" min="0" step="0.1">
+        <input type="number" id="backdateCalories" placeholder="cal" min="0" step="1">
+        <button class="add" id="backdateAdd">Add</button>
+      </div>
+    </section>
 
-  <section>
-    <div class="section-head"><h2>Recent activity</h2></div>
-    <div class="log-list" id="logList"></div>
-    <button class="backdate-toggle" id="backdateToggle">+ add manual entry</button>
-    <div class="backdate-row" id="backdateRow">
-      <select id="backdateSport"></select>
-      <input type="date" id="backdateDate">
-      <input type="number" id="backdateDuration" placeholder="min" min="0" step="1">
-      <input type="number" id="backdateDistance" placeholder="miles" min="0" step="0.1">
-      <input type="number" id="backdateCalories" placeholder="cal" min="0" step="1">
-      <button class="add" id="backdateAdd">Add</button>
-    </div>
-  </section>
+    <section>
+      <div class="section-head"><h2>Due for a comeback</h2></div>
+      <div id="comebackList"></div>
+    </section>
 
-  <section>
-    <div class="section-head"><h2>Due for a comeback</h2></div>
-    <div id="comebackList"></div>
-  </section>
+  </div>
+
+  <div class="tab-panel" id="tabAnalysis">
+
+    <section>
+      <div class="section-head">
+        <h2>Averages</h2>
+        <div class="period-toggle" id="avgPeriodToggle">
+          <button data-p="7">7d</button>
+          <button data-p="30">30d</button>
+          <button data-p="365">365d</button>
+          <button data-p="all">All</button>
+        </div>
+      </div>
+      <div id="avgTable"></div>
+    </section>
+
+  </div>
 
   <footer id="footerNote"></footer>
 </div>
@@ -414,6 +467,9 @@ let manualEntries = [];   // read/write, stored in this browser only
 let entries = [];         // garminEntries + manualEntries, merged
 let lastSync = null;
 let period = '30';
+let avgPeriod = '30';
+let avgSortKey = 'count';
+let avgSortDir = 'desc';
 
 function todayStr(){
   const d = new Date();
@@ -543,13 +599,15 @@ function buildComeback(){
   }).join('');
 }
 
+function filterByPeriod(periodVal){
+  if(periodVal === 'all') return entries;
+  const cutoff = parseInt(periodVal,10);
+  return entries.filter(e=>daysAgo(e.date) < cutoff);
+}
+
 function buildFrequency(){
   const el = document.getElementById('freqList');
-  let filtered = entries;
-  if(period !== 'all'){
-    const cutoff = parseInt(period,10);
-    filtered = entries.filter(e=>daysAgo(e.date) < cutoff);
-  }
+  const filtered = filterByPeriod(period);
   const sportDefs = allSportIds().map(getSportDef);
   const counts = {};
   sportDefs.forEach(s=>counts[s.id]=0);
@@ -571,48 +629,112 @@ function buildFrequency(){
   });
 }
 
+const AVG_COLUMNS = [
+  {key:'label',        label:'Sport',          numeric:false},
+  {key:'count',        label:'Activities',     numeric:true},
+  {key:'totalDuration',label:'Total time',     numeric:true},
+  {key:'avgDuration',  label:'Avg duration',   numeric:true},
+  {key:'totalDistance',label:'Total miles',    numeric:true},
+  {key:'avgDistance',  label:'Avg distance',   numeric:true},
+  {key:'avgCalories',  label:'Avg calories',   numeric:true},
+  {key:'calPerMin',    label:'Cal/min',        numeric:true},
+];
+
+function formatMinutes(mins){
+  if(mins===null) return null;
+  const h = Math.floor(mins/60);
+  const m = Math.round(mins%60);
+  return h>0 ? `${h}h ${m}m` : `${m}m`;
+}
+
 function buildAverages(){
   const el = document.getElementById('avgTable');
+  const filtered = filterByPeriod(avgPeriod);
   const sportDefs = allSportIds().map(getSportDef);
-  const rows = sportDefs.map(s=>{
-    const matches = entries.filter(e=>e.sport===s.id);
+
+  let rows = sportDefs.map(s=>{
+    const matches = filtered.filter(e=>e.sport===s.id);
     const durations = matches.map(e=>e.durationMin).filter(v=>typeof v==='number');
     const distances = matches.map(e=>e.distanceMi).filter(v=>typeof v==='number');
     const calorieVals = matches.map(e=>e.calories).filter(v=>typeof v==='number');
-    const avg = arr => arr.length ? arr.reduce((a,b)=>a+b,0)/arr.length : null;
+    const sum = arr => arr.reduce((a,b)=>a+b,0);
+    const avg = arr => arr.length ? sum(arr)/arr.length : null;
+
+    // cal/min uses only activities that have BOTH fields, so the ratio
+    // is well-defined rather than mixing mismatched sets of entries
+    const both = matches.filter(e=>typeof e.durationMin==='number' && typeof e.calories==='number');
+    const calPerMin = both.length ? sum(both.map(e=>e.calories)) / sum(both.map(e=>e.durationMin)) : null;
+
     return {
-      s,
+      id: s.id, label: s.label, color: s.color,
       count: matches.length,
+      totalDuration: durations.length ? sum(durations) : null,
       avgDuration: avg(durations),
+      totalDistance: distances.length ? sum(distances) : null,
       avgDistance: avg(distances),
       avgCalories: avg(calorieVals),
+      calPerMin,
     };
-  }).filter(r => r.count>0 && (r.avgDuration!==null || r.avgDistance!==null || r.avgCalories!==null))
-    .sort((a,b)=>b.count-a.count);
+  }).filter(r => r.count>0);
 
   if(rows.length===0){
-    el.innerHTML = '<div class="empty-note">No duration, distance, or calorie data yet — this fills in as Garmin activities sync (or you fill it in on a manual entry).</div>';
+    el.innerHTML = '<div class="empty-note">No activity data in this period yet.</div>';
     return;
   }
 
-  const fmt = (v, unit, decimals=0) => v===null ? '<span class="avg-muted">—</span>' : v.toFixed(decimals)+' '+unit;
+  // sort: nulls always sink to the bottom regardless of direction
+  const key = avgSortKey;
+  const dir = avgSortDir === 'asc' ? 1 : -1;
+  rows.sort((a,b)=>{
+    const av = a[key], bv = b[key];
+    if(av===null && bv===null) return 0;
+    if(av===null) return 1;
+    if(bv===null) return -1;
+    if(typeof av === 'string') return dir * av.localeCompare(bv);
+    return dir * (av - bv);
+  });
 
-  el.innerHTML = `<table class="avg-table">
-    <thead><tr>
-      <th>Sport</th>
-      <th class="num">Avg duration</th>
-      <th class="num">Avg distance</th>
-      <th class="num">Avg calories</th>
-    </tr></thead>
+  const fmtNum = (v, unit, decimals=0) => v===null ? '<span class="avg-muted">—</span>' : v.toFixed(decimals)+(unit?' '+unit:'');
+
+  const headerCells = AVG_COLUMNS.map(col=>{
+    const isSorted = col.key===avgSortKey;
+    const arrow = isSorted ? (avgSortDir==='asc' ? ' ▲' : ' ▼') : '';
+    const cls = col.numeric ? 'num' : '';
+    return `<th class="${cls} sortable" data-key="${col.key}">${col.label}${arrow}</th>`;
+  }).join('');
+
+  el.innerHTML = `<div class="avg-table-wrap"><table class="avg-table">
+    <thead><tr>${headerCells}</tr></thead>
     <tbody>
       ${rows.map(r => `<tr>
-        <td><div class="avg-sport"><span class="dot" style="background:${r.s.color}"></span>${r.s.label}</div></td>
-        <td class="num">${fmt(r.avgDuration, 'min')}</td>
-        <td class="num">${fmt(r.avgDistance, 'mi', 1)}</td>
-        <td class="num">${fmt(r.avgCalories, 'cal')}</td>
+        <td><div class="avg-sport"><span class="dot" style="background:${r.color}"></span>${r.label}</div></td>
+        <td class="num">${r.count}</td>
+        <td class="num">${r.totalDuration===null ? '<span class="avg-muted">—</span>' : formatMinutes(r.totalDuration)}</td>
+        <td class="num">${r.avgDuration===null ? '<span class="avg-muted">—</span>' : formatMinutes(r.avgDuration)}</td>
+        <td class="num">${fmtNum(r.totalDistance, 'mi', 1)}</td>
+        <td class="num">${fmtNum(r.avgDistance, 'mi', 1)}</td>
+        <td class="num">${fmtNum(r.avgCalories, 'cal')}</td>
+        <td class="num">${fmtNum(r.calPerMin, '', 1)}</td>
       </tr>`).join('')}
     </tbody>
-  </table>`;
+  </table></div>`;
+
+  document.querySelectorAll('#avgPeriodToggle button').forEach(b=>{
+    b.classList.toggle('active', b.dataset.p===avgPeriod);
+  });
+
+  el.querySelectorAll('th.sortable').forEach(th=>{
+    th.addEventListener('click', ()=>{
+      const k = th.dataset.key;
+      if(avgSortKey === k){
+        avgSortDir = avgSortDir === 'desc' ? 'asc' : 'desc';
+      }else{
+        avgSortKey = k;
+        avgSortDir = 'desc';
+      }
+      buildAverages();
+    });
+  });
 }
 
 function buildLogList(){
@@ -717,6 +839,22 @@ document.getElementById('periodToggle').addEventListener('click', (ev)=>{
   if(!btn) return;
   period = btn.dataset.p;
   buildFrequency();
+});
+
+document.getElementById('mainTabs').addEventListener('click', (ev)=>{
+  const btn = ev.target.closest('button');
+  if(!btn) return;
+  document.querySelectorAll('#mainTabs button').forEach(b=>b.classList.toggle('active', b===btn));
+  const showTracking = btn.dataset.tab === 'tracking';
+  document.getElementById('tabTracking').classList.toggle('active', showTracking);
+  document.getElementById('tabAnalysis').classList.toggle('active', !showTracking);
+});
+
+document.getElementById('avgPeriodToggle').addEventListener('click', (ev)=>{
+  const btn = ev.target.closest('button');
+  if(!btn) return;
+  avgPeriod = btn.dataset.p;
+  buildAverages();
 });
 
 (async function init(){
