@@ -2139,7 +2139,7 @@
     {
       "id": "garmin-22028300187",
       "date": "2026-03-01",
-      "sport": "resort_skiing",
+      "sport": "ski",
       "source": "garmin",
       "garminId": "22028300187"
     },
@@ -2202,14 +2202,14 @@
     {
       "id": "garmin-22019700033",
       "date": "2026-02-22",
-      "sport": "skate_skiing_ws",
+      "sport": "ski",
       "source": "garmin",
       "garminId": "22019700033"
     },
     {
       "id": "garmin-22019699593",
       "date": "2026-02-22",
-      "sport": "resort_skiing",
+      "sport": "ski",
       "source": "garmin",
       "garminId": "22019699593"
     },
@@ -2286,7 +2286,7 @@
     {
       "id": "garmin-21879718201",
       "date": "2026-02-15",
-      "sport": "resort_skiing",
+      "sport": "ski",
       "source": "garmin",
       "garminId": "21879718201"
     },
@@ -2545,21 +2545,21 @@
     {
       "id": "garmin-21589846637",
       "date": "2026-01-05",
-      "sport": "resort_skiing",
+      "sport": "ski",
       "source": "garmin",
       "garminId": "21589846637"
     },
     {
       "id": "garmin-21589841856",
       "date": "2026-01-04",
-      "sport": "resort_skiing",
+      "sport": "ski",
       "source": "garmin",
       "garminId": "21589841856"
     },
     {
       "id": "garmin-21584263710",
       "date": "2026-01-03",
-      "sport": "resort_skiing",
+      "sport": "ski",
       "source": "garmin",
       "garminId": "21584263710"
     },
@@ -2573,7 +2573,7 @@
     {
       "id": "garmin-21584258422",
       "date": "2026-01-02",
-      "sport": "resort_skiing",
+      "sport": "ski",
       "source": "garmin",
       "garminId": "21584258422"
     },
@@ -4540,7 +4540,7 @@
     {
       "id": "garmin-19014237004",
       "date": "2025-05-03",
-      "sport": "stop_watch",
+      "sport": "other",
       "source": "garmin",
       "garminId": "19014237004"
     },
