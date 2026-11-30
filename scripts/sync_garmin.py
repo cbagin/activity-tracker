@@ -48,8 +48,11 @@ SPORT_ALIASES = {
     "indoor_cardio": "weightlifting",
     "hiking": "hike",
     "resort_skiing_snowboarding_ws": "ski",
+    "resort_skiing": "ski",
+    "skate_skiing_ws": "ski",
     "backcountry_skiing": "ski",
     "cross_country_skiing": "ski",
+    "stop_watch": "other",
 }
 
 
@@ -159,3 +162,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
