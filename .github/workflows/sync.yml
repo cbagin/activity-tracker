@@ -3,8 +3,8 @@ name: Sync Garmin activities
 on:
   # schedule temporarily disabled while debugging the sport mapping --
   # re-enable the two lines below once manual runs are pushing cleanly
-  # schedule:
-  #   - cron: '*/30 * * * *'
+  schedule:
+    - cron: '0 */2 * * *'
   workflow_dispatch: {}   # lets you trigger it manually from the Actions tab
 
 permissions:
