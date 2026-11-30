@@ -393,6 +393,24 @@ const SPORTS = [
 const SPORT_MAP = Object.fromEntries(SPORTS.map(s=>[s.id,s]));
 const MANUAL_KEY = 'fieldlog_manual_entries';
 
+// Garmin can introduce sports that aren't in the fixed SPORTS list above
+// (anything new it reports becomes its own sport rather than being
+// dropped). These two helpers make those presentable without needing a
+// manual color/label added every time -- getSportDef() is the single
+// place everything else should look sports up through.
+function prettifySportId(id){
+  return id.split('_').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+}
+function colorForSportId(id){
+  let hash = 0;
+  for(let i=0;i<id.length;i++){ hash = (hash*31 + id.charCodeAt(i)) >>> 0; }
+  const hue = hash % 360;
+  return `hsl(${hue}, 45%, 38%)`;
+}
+function getSportDef(id){
+  return SPORT_MAP[id] || {id, label: prettifySportId(id), color: colorForSportId(id)};
+}
+
 let garminEntries = [];   // read-only, written by the GitHub Action
 let manualEntries = [];   // read/write, stored in this browser only
 let entries = [];         // garminEntries + manualEntries, merged
@@ -489,6 +507,12 @@ function lastDoneMap(){
   return map;
 }
 
+function allSportIds(){
+  const ids = new Set(SPORTS.map(s=>s.id));
+  entries.forEach(e => ids.add(e.sport));
+  return Array.from(ids);
+}
+
 function buildSportGrid(){
   const grid = document.getElementById('sportGrid');
   grid.innerHTML = '';
@@ -514,7 +538,7 @@ function buildBackdateSelect(){
 
 function buildComeback(){
   const last = lastDoneMap();
-  const rows = SPORTS.map(s=>{
+  const rows = allSportIds().map(getSportDef).map(s=>{
     const d = last[s.id];
     const gap = d ? daysAgo(d) : null;
     return {s, gap};
@@ -549,11 +573,12 @@ function buildFrequency(){
     const cutoff = parseInt(period,10);
     filtered = entries.filter(e=>daysAgo(e.date) < cutoff);
   }
+  const sportDefs = allSportIds().map(getSportDef);
   const counts = {};
-  SPORTS.forEach(s=>counts[s.id]=0);
+  sportDefs.forEach(s=>counts[s.id]=0);
   filtered.forEach(e=>{ if(counts[e.sport]!==undefined) counts[e.sport]++; });
   const max = Math.max(1, ...Object.values(counts));
-  const sorted = SPORTS.slice().sort((a,b)=>counts[b.id]-counts[a.id]);
+  const sorted = sportDefs.slice().sort((a,b)=>counts[b.id]-counts[a.id]);
   el.innerHTML = sorted.map(s=>{
     const c = counts[s.id];
     const pct = Math.round((c/max)*100);
@@ -577,7 +602,7 @@ function buildLogList(){
   }
   const sorted = entries.slice().sort((a,b)=> b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
   el.innerHTML = sorted.slice(0,20).map(e=>{
-    const s = SPORT_MAP[e.sport];
+    const s = getSportDef(e.sport);
     const action = e.source==='manual'
       ? `<button class="del-btn" data-id="${e.id}" title="Remove">×</button>`
       : `<span class="sync-tag" title="Synced from Garmin">garmin</span>`;
@@ -642,7 +667,7 @@ document.getElementById('exportBtn').addEventListener('click', ()=>{
   }
   const sorted = entries.slice().sort((a,b)=> a.date.localeCompare(b.date));
   const header = 'date,sport,source\n';
-  const rows = sorted.map(e => `${e.date},${SPORT_MAP[e.sport].label},${e.source || 'manual'}`).join('\n');
+  const rows = sorted.map(e => `${e.date},${getSportDef(e.sport).label},${e.source || 'manual'}`).join('\n');
   const csv = header + rows;
   const blob = new Blob([csv], {type:'text/csv;charset=utf-8;'});
   const url = URL.createObjectURL(blob);
@@ -671,3 +696,4 @@ document.getElementById('periodToggle').addEventListener('click', (ev)=>{
 </script>
 </body>
 </html>
+
