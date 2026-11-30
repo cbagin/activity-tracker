@@ -1,11 +1,10 @@
 name: Sync Garmin activities
 
 on:
-  schedule:
-    # Runs every 30 minutes. Garmin has no webhooks, so this poll is as
-    # close to "automatic" as it gets. Tighten to */15 if you want it
-    # checked more often (GitHub's scheduler can lag a few minutes anyway).
-    - cron: '*/30 * * * *'
+  # schedule temporarily disabled while debugging the sport mapping --
+  # re-enable the two lines below once manual runs are pushing cleanly
+  # schedule:
+  #   - cron: '*/30 * * * *'
   workflow_dispatch: {}   # lets you trigger it manually from the Actions tab
 
 permissions:
