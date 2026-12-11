@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-10T07:19:03.913797+00:00",
+  "lastSync": "2026-12-11T17:33:07.507178+00:00",
   "entries": [
     {
       "id": "garmin-25239067298",
@@ -7900,6 +7900,16 @@
       "durationMin": 67.3,
       "distanceMi": 1.0,
       "calories": 579
+    },
+    {
+      "id": "garmin-25353968827",
+      "date": "2026-12-10",
+      "sport": "tennis",
+      "source": "garmin",
+      "garminId": "25353968827",
+      "durationMin": 55.7,
+      "distanceMi": 1.48,
+      "calories": 351
     }
   ]
 }
