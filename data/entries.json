@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-17T23:19:07.121850+00:00",
+  "lastSync": "2026-12-18T10:16:25.394167+00:00",
   "entries": [
     {
       "id": "garmin-25239067298",
@@ -7910,6 +7910,16 @@
       "durationMin": 55.7,
       "distanceMi": 1.48,
       "calories": 351
+    },
+    {
+      "id": "garmin-25429350173",
+      "date": "2026-12-13",
+      "sport": "run",
+      "source": "garmin",
+      "garminId": "25429350173",
+      "durationMin": 34.3,
+      "distanceMi": 3.71,
+      "calories": 429
     }
   ]
 }
