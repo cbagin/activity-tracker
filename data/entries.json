@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-26T23:21:06.177246+00:00",
+  "lastSync": "2026-12-27T03:59:18.534528+00:00",
   "entries": [
     {
       "id": "garmin-25239067298",
@@ -7950,6 +7950,16 @@
       "durationMin": 41.7,
       "distanceMi": 4.74,
       "calories": 539
+    },
+    {
+      "id": "garmin-25516446605",
+      "date": "2026-12-26",
+      "sport": "weightlifting",
+      "source": "garmin",
+      "garminId": "25516446605",
+      "durationMin": 70.4,
+      "distanceMi": null,
+      "calories": 546
     }
   ]
 }
