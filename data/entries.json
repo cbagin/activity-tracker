@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-29T14:27:12.389609+00:00",
+  "lastSync": "2026-12-29T21:59:39.764639+00:00",
   "entries": [
     {
       "id": "garmin-25239067298",
@@ -7980,6 +7980,26 @@
       "durationMin": 203.8,
       "distanceMi": 18.67,
       "calories": 817
+    },
+    {
+      "id": "garmin-25548228849",
+      "date": "2026-12-29",
+      "sport": "ski",
+      "source": "garmin",
+      "garminId": "25548228849",
+      "durationMin": 42.0,
+      "distanceMi": 3.27,
+      "calories": 272
+    },
+    {
+      "id": "garmin-25544992357",
+      "date": "2026-12-29",
+      "sport": "yoga",
+      "source": "garmin",
+      "garminId": "25544992357",
+      "durationMin": 70.7,
+      "distanceMi": null,
+      "calories": 428
     }
   ]
 }
